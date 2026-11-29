@@ -1,339 +1,276 @@
 {
-  "updated_at": "2026-11-28T07:09:32.510664+00:00",
-  "date": "2026-11-28",
-  "count": 37,
+  "updated_at": "2026-11-29T06:41:08.973155+00:00",
+  "date": "2026-11-29",
+  "count": 30,
   "items": [
     {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "summary_raw": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "published": "2026-11-28T06:00:01+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "link": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "summary_raw": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-      "published": "2026-11-28T06:00:01+00:00",
-      "summary_th": ""
-    },
-    {
       "source": "Dezeen",
       "category": "design",
-      "title": "This week the highly anticipated London Museum opened",
-      "link": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/",
-      "summary_raw": "This week on Dezeen, we revealed the transformation of London's 1880s Smithfield General Market into the London Museum, completed by architecture studios Stanton Williams, Asif Khan and Julian Harrap Architects. The post This week the highly anticipated London Museum opened appeared first on Dezeen .",
-      "published": "2026-11-28T06:00:00+00:00",
+      "title": "Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\"",
+      "link": "https://www.dezeen.com/2026/11/29/studio-roam-expand-cottage-home/",
+      "summary_raw": "Curved render, stone flooring and indoor-to-outdoor living spaces are brought together to evoke the ease of a \"permanent summer holiday\" in Doug's House, a renovated cottage home by Australian architecture practice Studio Roam. The post Studio Roam expands modest cottage home to accommodate &quot;the rituals of coastal living&quot; appeared first on Dezeen .",
+      "published": "2026-11-29T06:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary_raw": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 13 # Comments: 0",
+      "published": "2026-11-29T05:43:28+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "ตลท. ชู Jump+ ปลุกเสน่ห์หุ้นไทย ดัน 142 บจ. เปิดแผนโต–โชว์ความโปร่งใส",
+      "link": "https://www.prachachat.net/finance/news-2104045",
+      "summary_raw": "ตลาดหลักทรัพย์ฯ เดินหน้ายกระดับปัจจัยพื้นฐาน 142 บริษัทจดทะเบียนผ่านโครงการ Jump+ ชู 3 มิติ “เติบโต–ธรรมาภิบาล–ยั่งยืน” พร้อมเปิดเวที Investor Day เชื่อมบริษัทจดทะเบียนกับนักลงทุน หนุนเปิดแผนธุรกิจ 3 ปี สื่อสารทั้งข่าวดีและข่าวร้ายอย่างโปร่งใส หวังเพ &#8230; อ่านข่าวต้นฉบับ: ตลท. ชู Jump+ ปลุกเสน่ห์หุ้นไทย ดัน 142 บจ. เปิดแผนโต–โชว์ความโปร่งใส",
+      "published": "2026-11-29T05:31:23+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "An Update from Lapham's Quarterly",
+      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "summary_raw": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 14 # Comments: 0",
+      "published": "2026-11-29T05:08:56+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "link": "https://github.com/petabyt/clanker-rkqemu",
+      "summary_raw": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 15 # Comments: 3",
+      "published": "2026-11-29T04:52:21+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: Interactive model benchmarks from routing real development work",
+      "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "summary_raw": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models. I’m impressed with SWE-2.1 so far. Comments URL: https://news.ycombinator.com/item?id=50684905 Points: 5 # Comments: 0",
+      "published": "2026-11-29T04:07:39+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "เปิดวิสัยทัศน์ซีอีโอ FWD คนใหม่ จัดทัพ-ปรับองค์กร วางรากฐานระยะยาว",
+      "link": "https://www.prachachat.net/finance/news-2103620",
+      "summary_raw": "ท่ามกลางการแข่งขันที่เข้มข้นของธุรกิจประกันชีวิต ทั้งพฤติกรรมผู้บริโภคที่เปลี่ยนไป เทคโนโลยีที่เข้ามาพลิกโฉมการให้บริการ และความท้าทายในการสร้างความแตกต่างจากคู่แข่ง สำหรับบริษัท เอฟดับบลิวดี ประกันชีวิต จำกัด (มหาชน) หรือ FWD ที่ล่าสุด “ณัฐพิสิษฐ์ ค &#8230; อ่านข่าวต้นฉบับ: เปิดวิสัยทัศน์ซีอีโอ FWD คนใหม่ จัดทัพ-ปรับองค์กร วางรากฐานระยะยาว",
+      "published": "2026-11-29T03:55:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "summary_raw": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 13 # Comments: 2",
+      "published": "2026-11-29T03:42:13+00:00",
       "summary_th": ""
     },
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "บริษัทไหนทำตัวดีๆ ก็จะรู้ว่า คนไทยรักองค์กรมาก เกิน 90% ยินดีทำงานหนักขึ้น และจะแนะนำให้เพื่อน-ครอบครัว มาทำงานที่เดียวกันด้วย",
-      "link": "https://brandinside.asia/best-workplaces-in-thailand-2026/",
-      "summary_raw": "เมื่อไม่นานมานี้ ‘Great Place To Work’ ได้เผยรายชื่อ 30 บริษัทที่คว้ารางวัล ‘Best Workplaces™’ หรือ ‘องค์กรที่น่าทำงานด้วยมากที่สุด’ ของประเทศไทยประจำปี 2026 ไป The post บริษัทไหนทำตัวดีๆ ก็จะรู้ว่า คนไทยรักองค์กรมาก เกิน 90% ยินดีทำงานหนักขึ้น และจะแนะนำให้เพื่อน-ครอบครัว มาทำงานที่เดียวกันด้วย first appeared on Brand Inside .",
-      "published": "2026-11-28T05:00:41+00:00",
+      "title": "ละครสั้น AI ล้นตลาดจีน คนดูเบื่อ พล็อตซ้ำจนเดาตอนจบได้ตั้งแต่ต้น",
+      "link": "https://brandinside.asia/quality-over-quantity-chinas-ai-microdrama-producers-battle-viewer-fatigue/",
+      "summary_raw": "อุตสาหกรรมละครสั้นในจีนเติบโตอย่างรวดเร็ว เพราะ AI ทำให้ใครๆ ก็สามารถผลิตวิดีโอได้ง่ายขึ้น แต่เมื่อมีผู้ผลิตหน้าใหม่เข้ามาในตลาดมากขึ้น โจทย์ที่ตามมาคือ จะทำอย่างไรให้คนดูสนใจ The post ละครสั้น AI ล้นตลาดจีน คนดูเบื่อ พล็อตซ้ำจนเดาตอนจบได้ตั้งแต่ต้น first appeared on Brand Inside .",
+      "published": "2026-11-29T03:13:13+00:00",
       "summary_th": ""
     },
     {
       "source": "ประชาชาติธุรกิจ",
       "category": "stock",
-      "title": "จี้ SET ทบทวน “ขายชอร์ต” 9 วันมาร์เก็ตแคปวูบ 1.2 ล้านล้าน",
-      "link": "https://www.prachachat.net/finance/news-2103595",
-      "summary_raw": "หลังจากตลาดหลักทรัพย์แห่งประเทศไทย (ตลท.) เริ่มใช้มาตรการซื้อขายใหม่ 8 มาตรการ ตั้งแต่วันที่ 16 พ.ย. 2569 โดยเฉพาะการปรับเกณฑ์การขายชอร์ต (Short Selling) จาก Uptick Rule เป็น Zero-Plus Tick พบว่าธุรกรรมขายชอร์ตเพิ่มขึ้นอย่างมีนัยสำคัญ โดยข้อมูล ณ วัน &#8230; อ่านข่าวต้นฉบับ: จี้ SET ทบทวน “ขายชอร์ต” 9 วันมาร์เก็ตแคปวูบ 1.2 ล้านล้าน",
-      "published": "2026-11-28T04:40:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary_raw": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 145 # Comments: 11",
-      "published": "2026-11-28T03:19:20+00:00",
+      "title": "เปิดมุมมอง 2 นักเศรษฐศาสตร์ เตือนรับมือความเสี่ยงเศรษฐกิจปีหน้า",
+      "link": "https://www.prachachat.net/finance/news-2103632",
+      "summary_raw": "เศรษฐกิจไทยปี 2570 ถูกนิยามกันว่าฟื้นตัวแบบ K-shape ไม่ทั่วถึง ไม่เท่าเทียม โดยมีมุมมองของ 2 นักเศรษฐศาสตร์ในเวทีสัมมนาของ “สมาคมเศรษฐศาสตร์ธรรมศาสตร์” ล่าสุดได้สะท้อนปัจจัยเสี่ยงที่น่าสนใจเอาไว้ เริ่มจาก ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้จัดการใหญ่ &#8230; อ่านข่าวต้นฉบับ: เปิดมุมมอง 2 นักเศรษฐศาสตร์ เตือนรับมือความเสี่ยงเศรษฐกิจปีหน้า",
+      "published": "2026-11-29T01:32:17+00:00",
       "summary_th": ""
     },
     {
       "source": "ประชาชาติธุรกิจ",
       "category": "stock",
-      "title": "ราคาทองวันนี้ (28 พ.ย. 69) ปรับลง 200 บาท ทองรูปพรรณบาทละ 59,550 บาท",
-      "link": "https://www.prachachat.net/finance/news-2103835",
-      "summary_raw": "ราคาทองคำวันนี้ (28 พ.ย. 2569) ปรับลง 200 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,550 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 09.10 น. ที่ผ่านมา ทองคำแท่งมีราคารับซื้อในประเทศอยู่ที่บาทละ 58,550 &#8230; อ่านข่าวต้นฉบับ: ราคาทองวันนี้ (28 พ.ย. 69) ปรับลง 200 บาท ทองรูปพรรณบาทละ 59,550 บาท",
-      "published": "2026-11-28T02:14:19+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "รับมือพายุลงทุน 2027 เศรษฐกิจโลกเปลี่ยนทิศ จัดพอร์ตอย่างไรให้เติบโตระยะยาว",
-      "link": "https://www.prachachat.net/finance/news-2102821",
-      "summary_raw": "ผู้เขียน : ตราวุทธิ์ เหลืองสมบูรณ์ประธานเจ้าหน้าที่บริหาร (CEO)บริษัทหลักทรัพย์จัดการกองทุน จิตตะ เวลธ์ จำกัด (Jitta Wealth) ช่วงปลายปี 2026 นี้ หนึ่งในเหตุการณ์ที่สร้างแรงสั่นสะเทือนให้กับแวดวงการลงทุนและเทคโนโลยีโลก คงหนีไม่พ้นกรณีของ “เจนเซน หวง” &#8230; อ่านข่าวต้นฉบับ: รับมือพายุลงทุน 2027 เศรษฐกิจโลกเปลี่ยนทิศ จัดพอร์ตอย่างไรให้เติบโตระยะยาว",
-      "published": "2026-11-28T02:05:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Atari Homebrew Awards Cancelled",
-      "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "summary_raw": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ Comments URL: https://news.ycombinator.com/item?id=50673688 Points: 167 # Comments: 157",
-      "published": "2026-11-28T02:03:25+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "summary_raw": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 149 # Comments: 114",
-      "published": "2026-11-28T01:32:56+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ผ่าโจทย์ใหญ่เศรษฐกิจไทยปี’70 ‘แสนสิริ’ การ์ดสูง-รีดไขมัน",
-      "link": "https://www.prachachat.net/no1/news-2103678",
-      "summary_raw": "บิ๊กธุรกิจผ่าโจทย์เศรษฐกิจปี’70 “ชาติศิริ-แบงก์กรุงเทพ” รับมือโลกผันผวน พร้อมคลื่นลงทุนใหญ่เข้าสู่ภูมิภาคอาเซียน ชี้ไทยต้องเร่งปรับตัว-ปรับเกมดึงดูดลงทุน ประเมินเศรษฐกิจปี 2570 ต้องบริหารความเสี่ยงดูแลลูกค้าอย่างใกล้ชิด CEO แสนสิริมองปีหน้ายังไม่มีข่ &#8230; อ่านข่าวต้นฉบับ: ผ่าโจทย์ใหญ่เศรษฐกิจไทยปี’70 ‘แสนสิริ’ การ์ดสูง-รีดไขมัน",
-      "published": "2026-11-28T01:31:24+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ธุรกิจใหญ่ถอนทัพกัมพูชา เซเว่น-มาม่าปิดหมด-OR ยอดหด 70%",
-      "link": "https://www.prachachat.net/no1/news-2103744",
-      "summary_raw": "ธุรกิจเอกชนยักษ์ใหญ่-ปั๊มน้ำมัน ร้านค้าปลีก ทยอยถอยทัพจากกัมพูชา ร้านสะดวกซื้อ 7-Eleven ประกาศยุติการดำเนินธุรกิจทั้งหมด ธ.ค. นี้ “มาม่า” ทนพิษกระแสต้านไม่ไหวปิดฉากโรงงาน 20 ปี เฉือนกำไรหาย 2% OR-เหลือบริการปั๊ม ปตท. ร้านค้าปลีกไม่ถึงครึ่ง ยอดขายหดตั &#8230; อ่านข่าวต้นฉบับ: ธุรกิจใหญ่ถอนทัพกัมพูชา เซเว่น-มาม่าปิดหมด-OR ยอดหด 70%",
-      "published": "2026-11-28T00:05:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary_raw": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 294 # Comments: 113",
-      "published": "2026-11-27T23:06:29+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "link": "https://tabernet.es/",
-      "summary_raw": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 83 # Comments: 30",
-      "published": "2026-11-27T23:00:30+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "jean couvreur transforms iconic train emergency hammers into bookends, wall hooks, and candlesticks",
-      "link": "https://www.designboom.com/design/jean-couvreur-iconic-tgv-train-emergency-hammers-bookends-wall-hooks-candlesticks/",
-      "summary_raw": "to celebrate the 45th anniversary of the TGV, designer jean couvreur composes new objects using iconic parts salvaged from the train. The post jean couvreur transforms iconic train emergency hammers into bookends, wall hooks, and candlesticks appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-11-27T22:35:33+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "summary_raw": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest [&#8230;]",
-      "published": "2026-11-27T22:30:00-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "The absolute best Black Friday deals you can still get",
-      "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "summary_raw": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through Cyber [&#8230;]",
-      "published": "2026-11-27T22:28:32-05:00",
+      "title": "ราคาบิตคอยน์วันนี้ (29 พ.ย. 69) ปรับลง 1.25% อยู่ที่ 59,138 เหรียญสหรัฐ",
+      "link": "https://www.prachachat.net/finance/news-2104006",
+      "summary_raw": "ราคาบิตคอยน์วันนี้ (29 พ.ย. 69) ปรับลง -1.25% ในช่วง 24 ชั่วโมงที่ผ่านมา ราคาอยู่ที่ 59,138 เหรียญสหรัฐ หรือราว 2,007,615.89 บาท เปลี่ยนแปลง 1.75% ในช่วงเวลา 7 วัน ตามข้อมูลอัพเดต เมื่อเวลา 7.29 น. สรุปราคาเหรียญคริปโตเคอร์เรนซี หมายเหตุ : ข้อมูลข้าง &#8230; อ่านข่าวต้นฉบับ: ราคาบิตคอยน์วันนี้ (29 พ.ย. 69) ปรับลง 1.25% อยู่ที่ 59,138 เหรียญสหรัฐ",
+      "published": "2026-11-29T00:33:38+00:00",
       "summary_th": ""
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "summary_raw": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "published": "2026-11-27T22:00:57+00:00",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "summary_raw": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "published": "2026-11-28T21:25:53+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary_raw": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Almost every great Black Friday deal is still available",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary_raw": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]",
+      "published": "2026-11-28T19:29:18-05:00",
       "summary_th": ""
     },
     {
       "source": "Dezeen",
       "category": "design",
-      "title": "Programa extension brings SketchUp models and product schedules into one workflow",
-      "link": "https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/",
-      "summary_raw": "Studio operations software Programa has introduced a SketchUp extension that connects 3D models with its product Schedules, freeing designers from duplicating information and giving them more creative time. According to Programa, the extension is designed to reduce duplicate data entry by connecting a 3D model in SketchUp with a project’s Schedule in Programa. Programa’s Schedules [&#8230;] The post Programa extension brings SketchUp models and product schedules into one workflow appeared first ",
-      "published": "2026-11-27T21:00:00+00:00",
+      "title": "Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach",
+      "link": "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach/",
+      "summary_raw": "At the newly reopened Delano Miami Beach, global firm Elastic Architects designed the hotel's penthouse interiors to further elevate the \"cinematic\" approach taken to renovating the art deco icon. The post Elastic Architects designs &quot;theatrical&quot; penthouse suites for Delano Miami Beach appeared first on Dezeen .",
+      "published": "2026-11-28T18:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary_raw": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28T17:46:47+00:00",
       "summary_th": ""
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary_raw": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve rounded up a range of great stuff [&#8230;]",
-      "published": "2026-11-27T20:30:00-05:00",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "summary_raw": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
+      "published": "2026-11-28T16:15:00-05:00",
       "summary_th": ""
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "pliavo’s portable piano folds 84 keys accordion-style into a compact block",
-      "link": "https://www.designboom.com/technology/pliavo-folding-piano-84-keys-accordion-style-compact-kickstarter/",
-      "summary_raw": "an accordion-like system of hinges allows musicians to compress an entire seven-octave keyboard into a block just over 6 inches long. The post pliavo&#8217;s portable piano folds 84 keys accordion-style into a compact block appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-11-27T20:05:45+00:00",
+      "title": "nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial",
+      "link": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
+      "summary_raw": "referencing the region's classic dhow, ward’s new public artwork responds to the maritime history of abu dhabi’s historic port. The post nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-11-28T15:15:57+00:00",
       "summary_th": ""
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "summary_raw": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on electricity. It's called [&#8230;]",
-      "published": "2026-11-27T19:02:49-05:00",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "summary_raw": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]",
+      "published": "2026-11-28T15:15:00-05:00",
       "summary_th": ""
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-      "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "summary_raw": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised [&#8230;]",
-      "published": "2026-11-27T18:53:19-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Estúdio 41 wraps coastal Brazilian house in white brise-soleil",
-      "link": "https://www.dezeen.com/2026/11/27/guaratuba-house-brazil-estudio-41/",
-      "summary_raw": "Estúdio 41 has completed the Guaratuba House, which features exterior screens and a structural system that \"explores the architectural expression of exposed precast concrete\". The post Estúdio 41 wraps coastal Brazilian house in white brise-soleil appeared first on Dezeen .",
-      "published": "2026-11-27T18:00:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia",
-      "link": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro/",
-      "summary_raw": "lavvu introduces a transportable modular home that combines automotive-inspired engineering, panoramic glazing and a carefully crafted interior to create a more flexible way of living close to nature. The post aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-11-27T17:15:48+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "The best Black Friday deals Ars could find",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "summary_raw": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-      "published": "2026-11-27T17:05:37+00:00",
+      "title": "People are pissed about Shrek 5’s new look",
+      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "summary_raw": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even [&#8230;]",
+      "published": "2026-11-28T15:04:57-05:00",
       "summary_th": ""
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "summary_raw": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-      "published": "2026-11-27T15:52:00+00:00",
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "summary_raw": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+      "published": "2026-11-28T14:34:51+00:00",
       "summary_th": ""
     },
     {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Texas reveals proposal for US Space Academy in Houston",
-      "link": "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
-      "summary_raw": "The Texas Space Commission has published a proposal for the newly created United States Space Academy, which would be built in Houston. The post Texas reveals proposal for US Space Academy in Houston appeared first on Dezeen .",
-      "published": "2026-11-27T15:00:00+00:00",
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "summary_raw": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from [&#8230;]",
+      "published": "2026-11-28T14:15:00-05:00",
       "summary_th": ""
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "summary_raw": "The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-      "published": "2026-11-27T13:21:56+00:00",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "summary_raw": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+      "published": "2026-11-28T14:06:43+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "summary_raw": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "published": "2026-11-28T14:00:01+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary_raw": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "published": "2026-11-28T14:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "โบรกฯ มองบวก Uptick Rule คัมแบ็ก! ลุ้นลดแรงกดดันหุ้นไทย แต่ไม่การันตีแรงซื้อคืน",
+      "link": "https://www.prachachat.net/finance/news-2103973",
+      "summary_raw": "CGSI มองบวก ตลท. ดึง Uptick Rule กลับมาใช้ หลังแรงขายชอร์ตหุ้นใหญ่กดดัน SET หลุด 1,450 จุด จับตา 1 เดือนมาตรการจะลดแรงขายและความผันผวนได้แค่ไหน พร้อมเตือนชอร์ตหนักไม่ได้การันตีว่าจะเกิดแรงซื้อคืน (Short Covering) นักวิเคราะห์บริษัทหลักทรัพย์ ซีจีเอส &#8230; อ่านข่าวต้นฉบับ: โบรกฯ มองบวก Uptick Rule คัมแบ็ก! ลุ้นลดแรงกดดันหุ้นไทย แต่ไม่การันตีแรงซื้อคืน",
+      "published": "2026-11-28T12:22:19+00:00",
       "summary_th": ""
     },
     {
       "source": "Ars Technica",
       "category": "tech",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "summary_raw": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "published": "2026-11-27T12:05:01+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "a review of midcentury kinetic environments: when artists turned entire rooms into moving machines",
-      "link": "https://www.designboom.com/art/review-midcentury-kinetic-environments-artist-rooms-moving-machines/",
-      "summary_raw": "in the 1960s, artists began using motors, elastic structures, and pneumatic systems to transform the spaces we inhabit. The post a review of midcentury kinetic environments: when artists turned entire rooms into moving machines appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-11-27T11:50:12+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-      "summary_raw": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-      "published": "2026-11-27T11:30:04+00:00",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "summary_raw": "Kindles are getting costlier faster than they're getting better.",
+      "published": "2026-11-28T12:00:20+00:00",
       "summary_th": ""
     },
     {
       "source": "Dezeen",
       "category": "design",
-      "title": "Ambidestro clads coastal home in Brazil with rough local stone",
-      "link": "https://www.dezeen.com/2026/11/27/casa-los-cobos-ambidestro-brazil/",
-      "summary_raw": "Contrasting volumes of smooth plaster and rough local Morelo stone define this coastal home in Brazil, designed by local architecture practice Ambidestro. The post Ambidestro clads coastal home in Brazil with rough local stone appeared first on Dezeen .",
-      "published": "2026-11-27T11:30:00+00:00",
+      "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+      "link": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+      "summary_raw": "French architecture studio PCA-Stream has completed Centre Pompidou Francilien in Massy, a storage and exhibition space fronted by a gridded timber deck and external stair that echo the high-tech character of the iconic original Centre Pompidou in Paris. The post Timber grid and external stair offer &quot;a wink&quot; to Centre Pompidou at its annexe in Massy appeared first on Dezeen .",
+      "published": "2026-11-28T11:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Five novelty streetwear products that add a touch of fun to the everyday",
+      "link": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday/",
+      "summary_raw": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos in to Crocs shaped like giant Lego bricks. The post Five novelty streetwear products that add a touch of fun to the everyday appeared first on Dezeen .",
+      "published": "2026-11-28T10:00:00+00:00",
       "summary_th": ""
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "singapore’s artscience museum shows design beyond the human realm",
-      "link": "https://www.designboom.com/design/artscience-museum-singapore-more-than-human-exhibition/",
-      "summary_raw": "discover how design goes beyond humans to include animals and ecosystems as active collaborators in this expanded exhibition The post singapore’s artscience museum shows design beyond the human realm appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-11-27T11:00:57+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-      "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-      "summary_raw": "There’s just one thing we still don’t know: How much will they cost?",
-      "published": "2026-11-27T08:00:53+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "SCB WEALTH เปิดเวที XCELERATE ให้นักลงทุนรุ่นใหม่ เรียนรู้กลยุทธ์ลงทุนจาก Rick Rieder ผู้เชี่ยวชาญระดับโลก",
-      "link": "https://brandinside.asia/scb-wealth-blackrock-2027/",
-      "summary_raw": "ท่ามกลางความผันผวนของเศรษฐกิจและตลาดการเงิน ทั้งจากความตึงเครียดทางภูมิรัฐศาสตร์ ราคาพลังงาน ค่าครองชีพ และการเปลี่ยนแปลงที่ขับเคลื่อนด้วย AI โจทย์สำคัญของหลายครอบครัวคือ จะรักษา ต่อยอด และส่งต่อความมั่งคั่งที่สร้างมาให้คนรุ่นถัดไปได้อย่างไร ศรชัย สุเนต์ตา, CFA Deputy Head of Wealth Business ธนาคารไทยพาณิชย์ มองว่า การส่งต่อความมั่งคั่งในยุคนี้ครอบคลุมทั้งทรัพย์สิน องค์ความรู้ ประสบการณ์ และวิธีคิด ควบคู่กับการสร้างเครือข่ายให้ผู้นำรุ่นใหม่ได้แลกเปลี่ยนมุมมองและเรียนรู้จากกัน เพื่อให้พร้อมรับมือ",
-      "published": "2026-11-27T08:00:30+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "เปิด 5 ทักษะที่นายจ้างไทยตามหามากที่สุดในปี 70 หมดยุค ‘เป็ด’ องค์กรมองหาผู้เชี่ยวชาญตัวจริง",
-      "link": "https://brandinside.asia/top-5-most-in-demand-skills-in-thailand-for-2027/",
-      "summary_raw": "โรเบิร์ต วอลเทอร์ส ประเทศไทย เผยข้อมูลอินไซต์จากฝั่งนายจ้างทั่วประเทศ ทำให้เห็นภาพชัดว่า สเปกของคนทำงานที่องค์กรอยากได้ตัวมากที่สุดในปี 2570 ไม่ใช่คนที่เก่งแค่เรื่องเทคนิคเพียงอย่างเดียวอีกต่อไป The post เปิด 5 ทักษะที่นายจ้างไทยตามหามากที่สุดในปี 70 หมดยุค ‘เป็ด’ องค์กรมองหาผู้เชี่ยวชาญตัวจริง first appeared on Brand Inside .",
-      "published": "2026-11-27T07:57:24+00:00",
+      "title": "radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio",
+      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "summary_raw": "what if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key? The post radio ga ga replaces smartphone screens with analog dials and e-ink display for AI audio appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-11-28T08:45:43+00:00",
       "summary_th": ""
     }
   ]
