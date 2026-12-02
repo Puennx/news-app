@@ -1,430 +1,448 @@
 {
-  "updated_at": "2026-12-01T15:16:38.801358+00:00",
-  "date": "2026-12-01",
-  "count": 47,
+  "updated_at": "2026-12-02T20:53:31.971767+00:00",
+  "date": "2026-12-02",
+  "count": 49,
   "items": [
     {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "summary_raw": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "published": "2026-12-01T15:08:29+00:00",
-      "summary_th": ""
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary_raw": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "published": "2026-12-02T20:46:53+00:00",
+      "summary_th": "วุฒิสมาชิก Bernie Sanders ประกาศให้ปัญญาประดิษฐ์เป็นภาวะฉุกเฉินระดับชาติ พร้อมเรียกร้องให้สภาคองเกรสเร่งออกกฎหมายป้องกันหายนะที่อาจเกิดขึ้นกับมนุษยชาติ ท่ามกลางการพิจารณาของสภาและคำให้การของ Jensen Huang ซีอีโอ Nvidia"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "summary_raw": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-      "published": "2026-12-01T15:07:46+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "MSCHF fits the iconic monobloc chair with swivel wheels at design miami",
-      "link": "https://www.designboom.com/design/mschf-iconic-monobloc-chair-swivel-wheels-design-miami/",
-      "summary_raw": "by adding swivel caster wheels, MSCHF redesigns the familiar monobloc chair through the lens of skate culture. The post MSCHF fits the iconic monobloc chair with swivel wheels at design miami appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-01T14:49:30+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
-      "link": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
-      "summary_raw": "animated by the ocean breeze, christopher joshua benton's kinetic sculpture explores how music travels and evolves through human migration. The post 7,000 flickering mirrors set a giant disco ball in motion on miami beach appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-01T14:48:45+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-      "summary_raw": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-      "published": "2026-12-01T14:32:54+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
-      "summary_raw": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
-      "published": "2026-12-01T14:20:23+00:00",
-      "summary_th": ""
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "summary_raw": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+      "published": "2026-12-02T20:37:27+00:00",
+      "summary_th": "NSA ออกโรงเตือนภาคธุรกิจและองค์กรต่างๆ ให้เร่งอัปเกรดระบบเข้ารหัสข้อมูลให้มีความปลอดภัยสูงขึ้นทันที หลังความก้าวหน้างานวิจัย AI ยุคใหม่เริ่มสร้างความเสี่ยงต่อความปลอดภัยของการเข้ารหัสระยะยาว"
     },
     {
       "source": "Ars Technica",
       "category": "tech",
-      "title": "Earth just spent a full week above 2° C of warming for the first time",
-      "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-      "summary_raw": "A warming planet crosses a troubling new temperature milestone.",
-      "published": "2026-12-01T14:15:12+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "link": "https://hugo0.com/micromorts",
-      "summary_raw": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 25 # Comments: 11",
-      "published": "2026-12-01T14:13:59+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "summary_raw": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "published": "2026-12-01T14:00:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Advent of Code 2026",
-      "link": "https://adventofcode.com/2026",
-      "summary_raw": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 217 # Comments: 95",
-      "published": "2026-12-01T13:47:57+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "link": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "summary_raw": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 126 # Comments: 50",
-      "published": "2026-12-01T13:36:15+00:00",
-      "summary_th": ""
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "summary_raw": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "published": "2026-12-02T20:35:19+00:00",
+      "summary_th": "ศาลมีคำสั่งบังคับให้แพลตฟอร์ม Kalshi ยุติการให้บริการพนันกีฬาสำหรับเยาวชนที่มีอายุต่ำกว่าเกณฑ์ในนิวยอร์ก หลังพบสถิติชาวนิวยอร์กอายุ 18-20 ปี เสียเงินไปกับการพนันนี้ราว 9 ล้านดอลลาร์ในปีนี้"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-      "summary_raw": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
-      "published": "2026-12-01T13:19:09+00:00",
-      "summary_th": ""
+      "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+      "summary_raw": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+      "published": "2026-12-02T20:26:52+00:00",
+      "summary_th": "Dan Clancy ซีอีโอแพลตฟอร์มสตรีมมิ่ง Twitch ประกาศเตรียมลาออกจากตำแหน่งหลังดำรงตำแหน่งมานานเกือบ 4 ปี โดยจะยังคงปฏิบัติหน้าที่ต่อไปจนกว่าจะได้ผู้มารับตำแหน่งสืบทอด"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary_raw": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 163 # Comments: 105",
-      "published": "2026-12-01T12:13:00+00:00",
-      "summary_th": ""
+      "title": "How we secure Figma's multiplayer agent platform",
+      "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "summary_raw": "Article URL: https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/ Comments URL: https://news.ycombinator.com/item?id=50735274 Points: 5 # Comments: 0",
+      "published": "2026-12-02T20:11:39+00:00",
+      "summary_th": "บทความจาก Figma เผยแพร่แนวทางการรักษาความปลอดภัยสำหรับแพลตฟอร์มเอเจนต์แบบผู้เล่นหลายคน (Multiplayer Agent Platform) เพื่อปกป้องข้อมูลผู้ใช้งานจากการคุกคามทางไซเบอร์"
     },
     {
-      "source": "Designboom",
-      "category": "design",
-      "title": "designboom readers mark 2026: meet 36 nominees in architecture, art, design & technology",
-      "link": "https://www.designboom.com/design/designboom-readers-mark-2026-meet-36-nominees-in-architecture-art-design-technology/",
-      "summary_raw": "public voting is open from december 1 to 14, 2026; cast your ballot and support your favorite creators ahead of the official winner announcements. The post designboom readers mark 2026: meet 36 nominees in architecture, art, design &#038; technology appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-01T11:53:37+00:00",
-      "summary_th": ""
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "summary_raw": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
+      "published": "2026-12-02T20:08:44+00:00",
+      "summary_th": "วุฒิสมาชิก Elizabeth Warren และ Ron Wyden ยื่นเรื่องตรวจสอบบริษัท Nvidia ว่ามีการเปลี่ยนแปลงกระบวนการทางบัญชีเพื่อปกปิดยอดขายชิปที่อาจเกี่ยวข้องกับการลักลอบส่งออกไปยังประเทศจีนหรือไม่"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "summary_raw": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "published": "2026-12-02T19:35:11+00:00",
+      "summary_th": "ข้อมูลรั่วไหลจากบริษัท Anthropic ส่งผลให้เกิดความตื่นตัวในอุตสาหกรรมการเข้ารหัสข้อมูล เนื่องจากอาจส่งผลกระทบและภัยคุกคามเชิงทฤษฎีต่อมาตรฐานการเข้ารหัสลับรุ่นใหม่ในอนาคต"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary_raw": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "published": "2026-12-02T19:29:16+00:00",
+      "summary_th": "แพลตฟอร์ม Perplexity ตรวจจับการโจมตีทางไซเบอร์จาก AI แฮกเกอร์อัตโนมัติที่พยายามขโมยโทเคน โดยใช้เครื่องมือโอเพนซอร์สชื่อ Cairn ซึ่งมีลักษณะคล้ายกับเครื่องมือแฮก Artex ที่นิยมใช้กันทั่วไป"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Baggins End",
-      "link": "https://www.bagginsend.net/",
-      "summary_raw": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 39 # Comments: 13",
-      "published": "2026-12-01T11:48:09+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "เจาะลึกการลงทุนปี 2569 ของ Beacon VC ที่ขอสร้าง Trust Layer รับยุค AI ครองเมือง พร้อมปักหมุดทั้งสหรัฐฯ-จีน ก่อนปิดดีล Exit สร้างผลตอบแทนจริง",
-      "link": "https://brandinside.asia/beacon-vc-trust-layer-2026/",
-      "summary_raw": "สร้าง ‘Trust Layer’ รับมือยุค AI รุกหนัก! Beacon VC เปิดพอร์ตลงทุนปี 2569 รวบ 3 ดีลตรงอุดช่องโหว่ไซเบอร์-ข้อมูล ปักหมุด 2 กองทุนสหรัฐฯ-จีน พร้อมปิด 1 M&#038;A Exit The post เจาะลึกการลงทุนปี 2569 ของ Beacon VC ที่ขอสร้าง Trust Layer รับยุค AI ครองเมือง พร้อมปักหมุดทั้งสหรัฐฯ-จีน ก่อนปิดดีล Exit สร้างผลตอบแทนจริง first appeared on Brand Inside .",
-      "published": "2026-12-01T11:30:15+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop",
-      "link": "https://www.dezeen.com/2026/12/01/baillie-baillie-anordain-workshop/",
-      "summary_raw": "Scottish architecture studio Baillie Baillie Architects has transformed a former warehouse in Glasgow into a watchmaking workshop, dividing its interior with Douglas fir partitions modelled on traditional shopfronts. The post Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop appeared first on Dezeen .",
-      "published": "2026-12-01T11:30:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "thibault drutel on staying still in a place built for movement",
-      "link": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/",
-      "summary_raw": "the french photographer reveals the architectural character of metro stations, turning everyday transit spaces into studies of geometry, color, and movement. The post thibault drutel on staying still in a place built for movement appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-01T11:15:26+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Dezeen’s top five houses of November 2026",
-      "link": "https://www.dezeen.com/2026/12/01/dezeens-top-five-houses-of-november-2026/",
-      "summary_raw": "Dezeen’s houses of the month for November include a Chinese residence crafted from stainless-steel offcuts and an offbeat British home that draws on a wide range of visual references. The post Dezeen’s top five houses of November 2026 appeared first on Dezeen .",
-      "published": "2026-12-01T11:15:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Pantone Colour of the Year 2027 announced as \"motivating and sharpening\" Aqua Splash",
-      "link": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
-      "summary_raw": "Colour specialist Pantone has named Aqua Splash, a blue and green blend intended as an antidote to \"screen-based culture and AI \", as its 2027 colour of the year. The post Pantone Colour of the Year 2027 announced as &quot;motivating and sharpening&quot; Aqua Splash appeared first on Dezeen .",
-      "published": "2026-12-01T11:01:20+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "pantone reveals aqua splash as its 2027 color of the year",
-      "link": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
-      "summary_raw": "the blue-green shade will take over miami’s rubell museum for a public exhibition, while collaborations with brands across fashion, interiors, and lifestyle translate the color into everyday objects. The post pantone reveals aqua splash as its 2027 color of the year appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-01T11:00:31+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
-      "link": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20/",
-      "summary_raw": "With a shared love for biomimicry, Dutch fashion designer Iris van Herpen has selected Chilean architect Pablo Luna as a key name to watch over the next two decades for Dezeen’s 20×20 project, sponsored by Kohler. The post Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years appeared first on Dezeen .",
-      "published": "2026-12-01T10:45:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "ขายในไทยที่แรกของโลก! ‘ฮอนด้า’ เปิดตัว ‘Honda Avancier’ รถ SUV ไฮบริดรุ่นใหม่ ราคา 1.889 ล้านบาท",
-      "link": "https://brandinside.asia/all-new-honda-avancier/",
-      "summary_raw": "ฮอนด้า เปิดตัว Honda Avancier รถยนต์ SUV ระดับพรีเมียม 3 แถว 6 ที่นั่ง อย่างเป็นทางการในประเทศไทย พร้อมตั้งราคา 1,889,000 บาท นับเป็นตลาดแรกของโลกที่เปิดตัว และวางจำหน่ายรถรุ่นนี้ The post ขายในไทยที่แรกของโลก! ‘ฮอนด้า’ เปิดตัว ‘Honda Avancier’ รถ SUV ไฮบริดรุ่นใหม่ ราคา 1.889 ล้านบาท first appeared on Brand Inside .",
-      "published": "2026-12-01T10:40:17+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP",
-      "link": "https://www.prachachat.net/finance/news-2105409",
-      "summary_raw": "ก.ล.ต. กล่าวโทษ “แคทรียา บีเวอร์” ต่อ บก.ปอศ. กรณีไม่รายงานการได้มาและจำหน่ายหุ้น BCP ทั้งส่วนที่ถือครองโดยตรงและส่วนที่เป็นเจ้าของหุ้นที่แท้จริงผ่านบัญชีซื้อขายหลักทรัพย์ 11 บัญชี เมื่อสัดส่วนการถือหุ้นถึงหรือข้ามจุดทุก 5% ของสิทธิออกเสียงทั้งหมด เข &#8230; อ่านข่าวต้นฉบับ: ก.ล.ต. กล่าวโทษ &#8216;แคทรียา บีเวอร์&#8217; ปมไม่รายงานซื้อ-ขายหุ้น BCP",
-      "published": "2026-12-01T10:36:07+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด",
-      "link": "https://www.prachachat.net/finance/news-2105398",
-      "summary_raw": "บล.เคจีไอ ประเมินผลกระทบกลุ่มนอนแบงก์ หลัง ธปท. เปิด Roadmap ปี 70 เร่งแก้หนี้ครัวเรือน เพิ่มโอกาส SMEs เข้าถึงสินเชื่อ พร้อมยกระดับการกำกับดูแล Non-Bank มองเกณฑ์คุมเข้ม BNPL กระทบหุ้นในกลุ่มจำกัด ขณะที่สินเชื่อจำนำทะเบียนยังไร้มาตรการเพิ่มเติม ส่วนธ &#8230; อ่านข่าวต้นฉบับ: KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี&#8217;70 ชี้ BNPL กระทบจำกัด",
-      "published": "2026-12-01T10:32:47+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Five architecture and design events in December from Dezeen Events Guide",
-      "link": "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/",
-      "summary_raw": "Biennale dello Stretto and Share Architecture Festival are among the key architecture, design and art events featured in Dezeen Events Guide this December. The post Five architecture and design events in December from Dezeen Events Guide appeared first on Dezeen .",
-      "published": "2026-12-01T10:30:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "TTB ปิดดีลซื้อหุ้นคืน 3.5 หมื่นล้าน ครบเป้าเร็วกว่าแผน 2 ปี หนุนศักยภาพจ่ายปันผล",
-      "link": "https://www.prachachat.net/finance/news-2105401",
-      "summary_raw": "ธนาคารทหารไทยธนชาต (TTB) แจ้งสิ้นสุดโครงการซื้อหุ้นคืนครั้งที่ 5 มูลค่า 14,000 ล้านบาท ดันยอดซื้อหุ้นคืนสะสมแตะ 15.81% ของหุ้นที่จำหน่ายได้แล้วทั้งหมด มูลค่ารวม 35,000 ล้านบาท บรรลุเป้าหมายเร็วกว่าแผน 2 ปี พร้อมประเมินอัตราส่วนเงินกองทุนรวมยังสูงกว่า &#8230; อ่านข่าวต้นฉบับ: TTB ปิดดีลซื้อหุ้นคืน 3.5 หมื่นล้าน ครบเป้าเร็วกว่าแผน 2 ปี หนุนศักยภาพจ่ายปันผล",
-      "published": "2026-12-01T10:29:21+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ธอส. จัดสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่ม 3.50% ดูแลผู้ประกอบการอสังหาฯ",
-      "link": "https://www.prachachat.net/finance/news-2105393",
-      "summary_raw": "ธอส. ดูแลผู้ประกอบการอสังหาฯ จัดทำสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่มต้นเพียง 3.50% ต่อปี ช่วยกระตุ้นการลงทุน ขับเคลื่อนเศรษฐกิจไทย ดร.มหัทธนะ อัมพรพิสิฏฐ์ กรรมการผู้จัดการธนาคารอาคารสงเคราะห์ (ธอส.) เปิดเผยว่า ธอส. ในฐานะสถาบันการเงินเ &#8230; อ่านข่าวต้นฉบับ: ธอส. จัดสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่ม 3.50% ดูแลผู้ประกอบการอสังหาฯ",
-      "published": "2026-12-01T10:26:04+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ราคาทองวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท ทองรูปพรรณบาทละ 59,350 บาท",
-      "link": "https://www.prachachat.net/finance/news-2104671",
-      "summary_raw": "อัพเดตล่าสุด 1 ธ.ค. 2569 เวลา 17.07 น. ราคาทองคำวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,350 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.07 น. ที่ผ่านมา ทองคำแท่งมีราค &#8230; อ่านข่าวต้นฉบับ: ราคาทองวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท ทองรูปพรรณบาทละ 59,350 บาท",
-      "published": "2026-12-01T10:25:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
-      "link": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
-      "summary_raw": "Insta360 announced its new Ace Pro 3 action camera in China today with some major upgrades over the Ace Pro 2 that launched two years ago. The Ace Pro 3 carries forward features like an 8K sensor and a 2.5-inch hinged touchscreen on the back, but adds new functionality including swappable lenses, autofocus, and a [&#8230;]",
-      "published": "2026-12-01T10:07:39-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "summary_raw": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
-      "published": "2026-12-01T09:55:32-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "GTA VI is so big that I keep discovering new things even after beating it",
-      "link": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
-      "summary_raw": "Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn't technically a weapon, the booze didn't immediately alert the guards, and the player was able to use this lax security to pounce, tossing bottles at [&#8230;]",
-      "published": "2026-12-01T09:15:00-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
-      "link": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
-      "summary_raw": "YouTube has brought back its annual review of your video-watching habits, and this year it's letting you look back to see how your tastes have changed since 2020. The 2026 YouTube Recap includes a \"scrapbook\" that provides a six-year visual timeline of your video history, alongside a \"scratch-off card style\" trivia experience with three questions [&#8230;]",
-      "published": "2026-12-01T09:00:00-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "summary_raw": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "published": "2026-12-01T08:30:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "summary_raw": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "แม้แต่เครื่องใช้ไฟฟ้า ก็ยังต้อง AI? POWER MALL บอก สินค้ากว่า 60% เป็น AI หมดแล้ว เจอได้แทบทุกหมวด แถมยังโตขึ้นเรื่อยๆ",
-      "link": "https://brandinside.asia/powermall-home-appliances-market/",
-      "summary_raw": "ในยุคนี้เราคงคุ้นชินกันดีกับการมี AI เข้ามาอยู่ในชีวิตประจำวัน แต่ถึงแม้จะเบื่อแค่ไหนก็คงปฏิเสธไม่ได้ว่า AI ได้กลายมาเป็นกำลังขับเคลื่อนที่มาแรงมากของยุคนี้ และยังรวมไปถึงการเข้ามาอยู่ใน 'เครื่องใช้ไฟฟ้าในบ้าน' The post แม้แต่เครื่องใช้ไฟฟ้า ก็ยังต้อง AI? POWER MALL บอก สินค้ากว่า 60% เป็น AI หมดแล้ว เจอได้แทบทุกหมวด แถมยังโตขึ้นเรื่อยๆ first appeared on Brand Inside .",
-      "published": "2026-12-01T07:36:47+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "This car really sucks",
-      "link": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
-      "summary_raw": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a \"multi-mode fan and ground sealing system\" capable [&#8230;]",
-      "published": "2026-12-01T07:00:00-05:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "รวมเก้าอี้สำนักงาน Okamura สำหรับออฟฟิศและโฮมออฟฟิศ",
-      "link": "https://brandinside.asia/okamura-office-chairs/",
-      "summary_raw": "คัดมาให้แล้ว! เก้าอี้สำนักงานจาก Okamura 5 รุ่นยอดนิยม ที่โดดเด่นทั้งเรื่องการซัพพอร์ตสรีระและดีไซน์ระดับพรีเมียม ช่วยให้คุณนั่งทำงานได้อย่างมีความสุข The post รวมเก้าอี้สำนักงาน Okamura สำหรับออฟฟิศและโฮมออฟฟิศ first appeared on Brand Inside .",
-      "published": "2026-12-01T05:47:50+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "กสิกรไทยชู Green Transition จากแรงกดดันสู่โอกาสทางธุรกิจ เปิดทิศทาง Climate และ Nature Finance บนเวที COP31",
-      "link": "https://brandinside.asia/kbank-green-transition-for-business/",
-      "summary_raw": "ธนาคารกสิกรไทยร่วมสะท้อนวิสัยทัศน์เพื่อความยั่งยืนบนเวทีสิ่งแวดล้อมระดับโลกโดยชี้ว่า Green Transition กำลังเปลี่ยนจาก “แรงกดดัน” สู่ “โอกาส” ในการสร้างมูลค่าธุรกิจ ทั้งการเพิ่มประสิทธิภาพการดำเนินงาน ลดต้นทุน เพิ่มขีดความสามารถในการแข่งขัน และการเข้าถึงแหล่งเงินทุน The post กสิกรไทยชู Green Transition จากแรงกดดันสู่โอกาสทางธุรกิจ เปิดทิศทาง Climate และ Nature Finance บนเวที COP31 first appeared on Brand Inside .",
-      "published": "2026-12-01T05:12:58+00:00",
-      "summary_th": ""
+      "title": "What to Make of the NSA Advisory",
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "summary_raw": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 57 # Comments: 14",
+      "published": "2026-12-02T19:24:41+00:00",
+      "summary_th": "บทความวิเคราะห์ข้อแนะนำและความปลอดภัยไซเบอร์จากสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) เกี่ยวกับแนวทางการรับมือและป้องกันภัยคุกคามทางดิจิทัลยุคใหม่"
     },
     {
       "source": "Ars Technica",
       "category": "tech",
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "summary_raw": "\"We made our accounting folks extremely ecstatic.\"",
-      "published": "2026-11-30T23:29:26+00:00",
-      "summary_th": ""
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "summary_raw": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "published": "2026-12-02T19:21:36+00:00",
+      "summary_th": "Google ประกาศเปิดตัว Gemini 4 Live และ Gemini 4 Live Translate พร้อมยกระดับความเร็วในการประมวลผลเสียงครั้งใหญ่ เพื่อประสิทธิภาพการแปลภาษาและสนทนาที่ลื่นไหลยิ่งขึ้น"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "summary_raw": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "published": "2026-12-02T19:06:14+00:00",
+      "summary_th": "Jensen Huang ซีอีโอ Nvidia ขึ้นเวทีงาน GTC DC กล่าวติดตลกระหว่างงานถึงช่วงเวลาที่ตนต้องขาดหายไปจากงานประชุมเพื่อไปให้ปากคำต่อสภาคองเกรสวอชิงตัน ดี.ซี. นานเกือบสองสัปดาห์"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Dezeen Showroom New Releases newsletter includes lamp with magnetic bulbs",
+      "link": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026/",
+      "summary_raw": "The autumn 2026 edition of our Dezeen Showroom New Releases newsletter includes a table lamp by a Hong Kong studio with detachable bulbs. Subscribe to Dezeen Showroom New Releases now! Hong Kong-based Canalside Studio's most recent release is a table lamp with five orb-like bulbs attached magnetically, allowing them to be used independently of the [&#8230;] The post Dezeen Showroom New Releases newsletter includes lamp with magnetic bulbs appeared first on Dezeen .",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary_th": "สตูดิโอ Canalside จากฮ่องกง เปิดตัวโคมไฟตั้งโต๊ะดีไซน์ใหม่ในนิตยสาร Dezeen Showroom ฤดูใบไม้ร่วง 2026 โดยมาพร้อมหลอดไฟทรงกลม 5 ดวงที่ยึดติดด้วยระบบแม่เหล็ก ทำให้สามารถถอดแยกชิ้นส่วนไปใช้งานได้อย่างอิสระ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "link": "https://github.com/finiteloop/truss",
+      "summary_raw": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 48 # Comments: 22",
+      "published": "2026-12-02T18:51:35+00:00",
+      "summary_th": "การเปิดตัวภาษาโปรแกรม 'Truss' บน GitHub ซึ่งได้รับการออกแบบและปรับแต่งเป็นพิเศษให้เหมาะสมสำหรับชุดซอฟต์แวร์ที่เขียนและพัฒนาโดยเอเจนต์ AI โดยเฉพาะ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "link": "https://jonchurch.com/npm-global-trend/",
+      "summary_raw": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 27 # Comments: 8",
+      "published": "2026-12-02T18:45:29+00:00",
+      "summary_th": "สถิติการดาวน์โหลดแพ็กเกจบน NPM พุ่งทะยานทำสถิติจำนวนการดาวน์โหลดรายเดือนทะลุ 1 ล้านล้านครั้งเป็นครั้งแรกในเดือนกันยายนที่ผ่านมา สะท้อนการเติบโตของการพัฒนาซอฟต์แวร์"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Zig gets improved float parser/formatter",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "summary_raw": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 78 # Comments: 10",
+      "published": "2026-12-02T18:42:21+00:00",
+      "summary_th": "ภาษาโปรแกรม Zig ได้รับการอัปเดตปรับปรุงระบบแยกวิเคราะห์และจัดรูปแบบเลขทศนิยม (Float Parser/Formatter) ให้มีประสิทธิภาพและความเสถียรในการทำงานดียิ่งขึ้น"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "summary_raw": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+      "published": "2026-12-02T17:39:37+00:00",
+      "summary_th": "ราคาหุ้นของห้างสรรพสินค้า Macy's ดิ่งลง 15% หลังผลประกอบการและการคาดการณ์รายได้อนาคตต่ำกว่าตัวเลขที่ตลาดวอลล์สตรีทคาดการณ์ไว้ แม้บริษัทจะรายงานยอดขายเติบโตติดต่อกันเป็นไตรมาสที่ 6 แล้วก็ตาม"
     },
     {
       "source": "Ars Technica",
       "category": "tech",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "summary_raw": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "published": "2026-11-30T22:19:21+00:00",
-      "summary_th": ""
+      "title": "How new materials can beat copper for internal chip wiring",
+      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "summary_raw": "Wiring connections between transistors is a major bottleneck on chip performance.",
+      "published": "2026-12-02T17:05:18+00:00",
+      "summary_th": "การศึกษาวัสดุทางเลือกใหม่เพื่อใช้แทนทองแดงในการเดินสายไฟภายในชิปประมวลผล ถือเป็นกุญแจสำคัญในการแก้ปัญหาคอขวดที่ช่วยปลดล็อกประสิทธิภาพความเร็วของชิปให้สูงขึ้น"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary_raw": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-02T17:02:00+00:00",
+      "summary_th": "Tariq Shaukat ซีอีโอของ Sonar ระบุว่าซอฟต์แวร์โรงงาน AI ยังคงต้องพึ่งพาความช่วยเหลือจากมนุษย์ในอนาคตอันใกล้นี้ เพื่อทำหน้าที่ป้อนข้อมูลและบริบทที่ถูกต้องแม่นยำให้กับตัวแทนโค้ด AI"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary_raw": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "published": "2026-12-02T16:55:23+00:00",
+      "summary_th": "Jensen Huang ซีอีโอ Nvidia ยอมรับระหว่างการให้ปากคำลับนาน 12 ชั่วโมงต่อสภาคองเกรสว่ามีการเบี่ยงเบนชิปไปยังประเทศจีน พร้อมเปิดเผยว่า JD Vance เคยบีบบังคับคณะกรรมการบริษัทให้คืนตำแหน่งแก่ตน"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "summary_raw": "State spent years digging through Amazon's trash to prevent pollution.",
+      "published": "2026-12-02T16:32:33+00:00",
+      "summary_th": "Amazon ตกลงยอมรับข้อเสนอหยุดทิ้งขยะอันตรายในรัฐแคลิฟอร์เนีย พร้อมยินยอมจ่ายค่าปรับเป็นเงิน 20 ล้านดอลลาร์สหรัฐ หลังหน่วยงานรัฐใช้เวลาตรวจสอบปัญหาการจัดการขยะของบริษัทมานานหลายปี"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary_raw": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary_th": "Instagram เริ่มมาตรการกวาดล้างคอนเทนต์ที่สร้างจาก AI เสมือนจริงแต่ไม่มีการติดป้ายกำกับ โดยกำหนดให้เนื้อหาใดก็ตามที่อาจทำให้ผู้คนเข้าใจผิดว่าเป็นภาพถ่ายจริง จำเป็นต้องระบุการเปิดเผยข้อมูล AI ให้ชัดเจน"
     },
     {
       "source": "Hugging Face Blog",
       "category": "ai",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
       "summary_raw": "",
-      "published": "2026-11-30T22:15:02+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "summary_raw": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "published": "2026-11-30T22:07:30+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Apple launches its first (RED) products in three years",
-      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "summary_raw": "(RED) Apple products return for World AIDS day.",
-      "published": "2026-11-30T21:27:12+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary_raw": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "published": "2026-11-30T21:17:40+00:00",
-      "summary_th": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary_raw": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "published": "2026-11-30T20:09:28+00:00",
-      "summary_th": ""
+      "published": "2026-12-02T15:59:23+00:00",
+      "summary_th": "การเปิดตัว MolmoWeb 2 มุ่งเน้นการพัฒนาเว็บเอเจนต์ด้านการมองเห็นแบบโอเพนซอร์สให้ก้าวหน้ายิ่งขึ้นด้วยเทคโนโลยีการเรียนรู้แบบเสริมแรง (Reinforcement Learning) เพื่อประสิทธิภาพการทำงานบนเว็บไซต์ที่ดีขึ้น"
     },
     {
       "source": "Hugging Face Blog",
       "category": "ai",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "summary_raw": "",
-      "published": "2026-11-30T16:17:39+00:00",
-      "summary_th": ""
+      "published": "2026-12-02T15:06:47+00:00",
+      "summary_th": "การพัฒนา EVA-Bench สู่ระบบหลายภาษา (Multilingual) เผยให้เห็นข้อจำกัดและมุมมองที่คะแนนทดสอบในภาษาอังกฤษอย่างเดียวไม่สามารถสะท้อนประสิทธิภาพที่แท้จริงของโมเดล AI ออกมาได้ทั้งหมด"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "electric blue punctuates ale estudio’s madrid apartment with two equal bedrooms",
+      "link": "https://www.designboom.com/architecture/ale-estudio-casa-ricardos-madrid-apartment-twin-bedrooms/",
+      "summary_raw": "casa ricardos challenges conventional domestic hierarchies, allowing its occupants to negotiate intimacy, independence, and everyday routines through a flexible floor plan. The post electric blue punctuates ale estudio&#8217;s madrid apartment with two equal bedrooms appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-02T14:56:39+00:00",
+      "summary_th": "Ale Estudio ออกแบบอพาร์ตเมนต์ Casa Ricardos ในมาดริด โดยใช้โทนสีฟ้าครามตัดกับห้องนอนขนาดเท่ากันสองห้อง พร้อมแปลนห้องที่ยืดหยุ่นช่วยให้ผู้อยู่อาศัยปรับเปลี่ยนพื้นที่ใช้สอยและความเป็นส่วนตัวได้อย่างอิสระ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary_raw": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
+      "published": "2026-12-02T14:01:43-05:00",
+      "summary_th": "Google เปิดตัว Gemini 4 Live โมเดลเสียง AI รุ่นล่าสุดที่ทำงานเร็วขึ้นกว่าเดิมถึง 3 เท่า พร้อมฟีเจอร์วิดีโอเชิงรุกให้เหล่านักพัฒนาใช้งาน เพื่อให้แชทบอตสามารถวิเคราะห์ฟีดกล้องสดหรือหน้าจอได้ทันที"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "summary_raw": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "published": "2026-12-02T14:01:21+00:00",
+      "summary_th": "อาจารย์มหาวิทยาลัยทหาร West Point ยื่นฟ้องร้องสถาบันข้อหาเลิกจ้างอย่างไม่เป็นธรรม ละเมิดสิทธิเสรีภาพในการแสดงออก และเซนเซอร์ข้อมูลงานวิจัยด้านวิทยาศาสตร์ภูมิอากาศ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Xbox is cracking down on achievement stacking",
+      "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "summary_raw": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]",
+      "published": "2026-12-02T14:00:00-05:00",
+      "summary_th": "Xbox ประกาศมาตรการคุมเข้มการทำ Achievement Stacking เพื่อป้องกันไม่ให้ผู้เล่นสามารถปลดล็อกรางวัลซ้ำซ้อนจากเกมเวอร์ชันต่างๆ ที่เหมือนกัน พร้อมย้ำว่าความสำเร็จของผู้เล่นควรมีความหมายและสะท้อนทักษะจริง"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "summary_raw": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, [&#8230;]",
+      "published": "2026-12-02T13:52:33-05:00",
+      "summary_th": "ลำโพงบลูทูธ Bose SoundLink Max ขนาดใหญ่กันน้ำได้ จัดโปรโมชั่นลดราคาพิเศษลงเหลือ 279 ดอลลาร์สหรัฐฯ (ประหยัดกว่า 120 ดอลลาร์) พร้อมจุดเด่นแบตเตอรี่ใช้งานนาน 20 ชั่วโมงและมาตรฐานกันฝุ่นกันน้ำ IP67"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "summary_raw": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [&#8230;]",
+      "published": "2026-12-02T13:23:07-05:00",
+      "summary_th": "การให้การนาน 11 ชั่วโมงของ Jensen Huang ซีอีโอ Nvidia ต่อสภาสหรัฐฯ ไม่สามารถสร้างความพึงพอใจให้กับ สส. ฝ่ายวิจารณ์ได้ โดยเฉพาะประเด็นการปฏิบัติตามมาตรการควบคุมการส่งออกและปัญหาความมั่นคงแห่งชาติ"
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "ออมสิน ผนึกแบงก์รัฐ–Ari AMC ปลดล็อกหนี้เสีย เดินหน้าช่วยรายย่อย",
+      "link": "https://www.prachachat.net/finance/news-2106028",
+      "summary_raw": "ออมสิน ผนึกแบงก์รัฐ–Ari AMC ขานรับนโยบายคลัง เดินหน้าบริหารหนี้รายย่อย ปลดล็อกหนี้เสีย เปิดทางประชาชนตั้งหลักทางการเงิน นายทรงพล ชีวะปัญญาโรจน์ ผู้อำนวยการธนาคารออมสิน ร่วมพิธีลงนามบันทึกข้อตกลงความร่วมมือ (MOU) ระหว่างสมาคมสถาบันการเงินของรัฐ สถาบัน &#8230; อ่านข่าวต้นฉบับ: ออมสิน ผนึกแบงก์รัฐ–Ari AMC ปลดล็อกหนี้เสีย เดินหน้าช่วยรายย่อย",
+      "published": "2026-12-02T13:04:04+00:00",
+      "summary_th": "ธนาคารออมสินผนึกกำลังสถาบันการเงินของรัฐและ Ari AMC ลงนามบันทึกข้อตกลง (MOU) เดินหน้ามาตรการแก้ไขและบริหารจัดการหนี้เสียรายย่อย ขานรับนโยบายรัฐบาลเพื่อช่วยให้ประชาชนตั้งหลักทางการเงินได้"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Want to do your own peptide research? There’s a data problem",
+      "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "summary_raw": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. [&#8230;]",
+      "published": "2026-12-02T13:00:00-05:00",
+      "summary_th": "บทความวิเคราะห์ปัญหาด้านข้อมูลในการศึกษาวิจัยเปปไทด์ด้วยตนเอง โดยชี้ให้เห็นว่าข้อมูลเชิงประจักษ์และการตรวจสอบความถูกต้องยังคงเป็นอุปสรรคสำคัญในการประเมินสรรพคุณผลิตภัณฑ์ด้านสุขภาพต่างๆ ในปัจจุบัน"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "objects of common interest dots miami streets with floating sculptures and moving marble",
+      "link": "https://www.designboom.com/design/objects-of-common-interest-dots-miami-streets-with-floating-sculptures-and-moving-marble/",
+      "summary_raw": "designboom joins eleni petaloti and leonidas trampoukis to explore a playful landscape of marble sculptures and handmade lucite pendants. The post objects of common interest dots miami streets with floating sculptures and moving marble appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-02T12:43:41+00:00",
+      "summary_th": "Objects of Common Interest โดย Eleni Petaloti และ Leonidas Trampoukis เนรมิตถนนในไมอามีให้เต็มไปด้วยประติมากรรมหินอ่อนลอยได้และจี้ลูไซต์ทำมือ สร้างบรรยากาศศิลปะกลางแจ้งที่สนุกสนาน"
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "ราคาทองวันนี้ (2 ธ.ค. 69) ปิดตลาด ลดลง 100 บาท รูปพรรณขายออก 59,250 บาท",
+      "link": "https://www.prachachat.net/finance/news-2105584",
+      "summary_raw": "ราคาทองวันนี้ (2 ธ.ค. 69) ปิดตลาดร่วง 100 บาท ทองรูปพรรณขายออก 59,250 บาท ราคาทองคำในประเทศวันนี้ (2 ธ.ค. 2569) ปิดตลาดร่วงลง 100 บาท เมื่อเทียบกับราคาปิดวานนี้ (หลังเปิดตลาดเช้านี้ร่วงแรง 850 บาท ก่อนผันผวนตลอดทั้งวันรวม 31 ครั้ง และทยอยฟื้นตัวขึ้นใ &#8230; อ่านข่าวต้นฉบับ: ราคาทองวันนี้ (2 ธ.ค. 69) ปิดตลาด ลดลง 100 บาท รูปพรรณขายออก 59,250 บาท",
+      "published": "2026-12-02T12:12:15+00:00",
+      "summary_th": "ราคาทองคำในประเทศปิดตลาดวันที่ 2 ธันวาคม 2569 ลดลง 100 บาท ส่งผลให้ทองคำรูปพรรณมีราคาขายออกอยู่ที่ 59,250 บาท หลังเผชิญภาวะผันผวนและปรับราคาขึ้นลงระหว่างวันหลายครั้ง"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "who gets to move freely through the city?",
+      "link": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
+      "summary_raw": "from accessible public spaces and pedestrian networks to transport infrastructure and wildlife corridors, a different approach to urban mobility questions who cities are designed for and how different forms of life can coexist. The post who gets to move freely through the city? appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-02T11:50:31+00:00",
+      "summary_th": "บทความสำรวจการเดินทางในเมืองผ่านแนวคิดการออกแบบพื้นที่สาธารณะ โครงข่ายคนเดินเท้า และโครงสร้างพื้นฐานด้านการขนส่ง เพื่อตั้งคำถามว่าเมืองถูกสร้างขึ้นมาเพื่อใครและสิ่งมีชีวิตรูปแบบต่างๆ จะอยู่ร่วมกันได้อย่างไร"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Grimshaw expands biome-building legacy with Oman Botanic Garden",
+      "link": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/",
+      "summary_raw": "A pair of crescent-shaped greenhouses feature at Oman Botanic Garden, an expansive ecological destination by architecture studio Grimshaw in collaboration with engineering firm Arup. The post Grimshaw expands biome-building legacy with Oman Botanic Garden appeared first on Dezeen .",
+      "published": "2026-12-02T11:30:00+00:00",
+      "summary_th": "สตูดิโอออกแบบ Grimshaw ร่วมมือกับบริษัทวิศวกรรม Arup รังสรรค์สวนพฤกษศาสตร์โอมาน ซึ่งโดดเด่นด้วยเรือนกระจกรูปทรงพระจันทร์เสี้ยวสองหลัง สะท้อนผลงานการออกแบบเชิงนิเวศวิทยาที่ก้าวล้ำ"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "AVATR เลือก ‘ไทย’ ฐานผลิตรถพวงมาลัยขวาแห่งแรกของโลก เริ่มปี 2570 พร้อมดันเป็นฮับอาเซียน",
+      "link": "https://brandinside.asia/avatr-picks-thailand-as-first-global-right-hand-drive-ev-hub-for-2027/",
+      "summary_raw": "AVATR แบรนด์รถยนต์ไฟฟ้าพรีเมียมจากจีน ประกาศเดินหน้าผลิตรถยนต์ในประเทศไทยภายในปี 2570 โดยจะทำให้ไทยเป็นฐานการผลิตรถพวงมาลัยขวาแห่งแรกของแบรนด์ทั่วโลก The post AVATR เลือก ‘ไทย’ ฐานผลิตรถพวงมาลัยขวาแห่งแรกของโลก เริ่มปี 2570 พร้อมดันเป็นฮับอาเซียน first appeared on Brand Inside .",
+      "published": "2026-12-02T11:26:37+00:00",
+      "summary_th": "AVATR แบรนด์รถยนต์ไฟฟ้าพรีเมียมจากจีน ปักหมุดเลือกประเทศไทยเป็นฐานการผลิตรถยนต์พวงมาลัยขวาแห่งแรกนอกประเทศ เริ่มสายพานการผลิตภายในปี 2570 พร้อมตั้งเป้าผลักดันไทยสู่การเป็นฮับยานยนต์ EV ประจำภูมิภาคอาเซียน"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "Cold Stone ไม่ได้มีแค่ไอศกรีมแล้ว! พร้อมเสิร์ฟรสชาติใหม่-เบเกอรี่-เครื่องดื่ม ของหวานแบบ ‘Beyond’ สาขาแรก ที่เซ็นทรัลลาดพร้าว",
+      "link": "https://brandinside.asia/cold-stone-creamery-beyond/",
+      "summary_raw": "ใครว่าร้านไอศกรีม จะต้องขายแค่ไอศกรีมเพียงอย่างเดียว เพราะ Cold Stone ปรับคอนเซปต์ใหม่ ‘Cold Stone Creamery Beyond’ ยกเบเกอรี่และเครื่องดื่ม มาไว้ในร้านด้วย The post Cold Stone ไม่ได้มีแค่ไอศกรีมแล้ว! พร้อมเสิร์ฟรสชาติใหม่-เบเกอรี่-เครื่องดื่ม ของหวานแบบ ‘Beyond’ สาขาแรก ที่เซ็นทรัลลาดพร้าว first appeared on Brand Inside .",
+      "published": "2026-12-02T11:22:43+00:00",
+      "summary_th": "Cold Stone Creamery พลิกโฉมร้านไอศกรีมรูปแบบใหม่ 'Beyond' ประเดิมสาขาแรกที่เซ็นทรัลลาดพร้าว เพิ่มทางเลือกความอร่อยด้วยเมนูเบเกอรี่ เครื่องดื่ม และของหวานหลากหลายสไตล์ตอบโจทย์ทุกไลฟ์สไตล์"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "wind chimes, bone conduction robots and dozens more installations headline DESIGNART TOKYO",
+      "link": "https://www.designboom.com/design/designart-tokyo-2026/",
+      "summary_raw": "under the theme resonance, DESIGNART TOKYO 2026 turns ginza and yurakucho into an urban exhibition trail filled with material experimentation and interactive installations. The post wind chimes, bone conduction robots and dozens more installations headline DESIGNART TOKYO appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-02T11:00:27+00:00",
+      "summary_th": "งาน DESIGNART TOKYO 2026 จัดขึ้นภายใต้แนวคิด 'Resonance' เปลี่ยนย่านกินซ่าและยูราคุโชให้เป็นเส้นทางจัดแสดงงานศิลปะในเมือง พร้อมผลงานการทดลองวัสดุและงานอินเตอร์แอคทีฟนับสิบรายการ"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
+      "link": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
+      "summary_raw": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen .",
+      "published": "2026-12-02T11:00:00+00:00",
+      "summary_th": "สำนักงานสถาปัตยกรรม Herzog & de Meuron เปิดเผยแผนการสร้างปีกอาคารกรุไม้สไตล์ชาเลต์สองหลัง เพิ่มเติมให้กับอาคารเก่าแก่ยุค 1910 เพื่อเนรมิตเป็นโรงแรม Grand Hotel Sonnenhof แห่งใหม่ในเทือกเขาแอลป์ประเทศสวิตเซอร์แลนด์"
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "MTL พลิกเกมสุขภาพ ผนึก iClaim เปิดทางรักษา รพ.รัฐ ไม่ต้องสำรองจ่าย",
+      "link": "https://www.prachachat.net/finance/news-2105991",
+      "summary_raw": "เมืองไทยประกันชีวิต (MTL) ยกระดับบทบาทจากผู้ให้ความคุ้มครองสู่ Longevity Partner รับสังคมสูงวัย เดินหน้า MTL Smile Hospital Network ปีที่ 2 เชื่อมเครือข่ายโรงพยาบาลรัฐและเอกชน เพิ่มวงเงินค่ารักษาสูงสุด 20% พร้อมผนึก iClaim ยกระดับระบบเคลมไม่ต้องสำรอง &#8230; อ่านข่าวต้นฉบับ: MTL พลิกเกมสุขภาพ ผนึก iClaim เปิดทางรักษา รพ.รัฐ ไม่ต้องสำรองจ่าย",
+      "published": "2026-12-02T10:51:11+00:00",
+      "summary_th": "เมืองไทยประกันชีวิต (MTL) ขยายโครงการ MTL Smile Hospital Network ปีที่ 2 ผนึกกำลังกับ iClaim และเครือข่ายโรงพยาบาลรัฐ-เอกชน ยกระดับบริการรักษาพยาบาลโรงพยาบาลรัฐโดยไม่ต้องสำรองจ่าย และเพิ่มวงเงินคุ้มครองสูงสุด 20%"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio",
+      "link": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/",
+      "summary_raw": "This year, YSG Studio was named emerging interior designer of the year at the Dezeen Awards. Here, the studio's director, Yasmine Ghoniem, selects four projects that showcase its work. The post Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio appeared first on Dezeen .",
+      "published": "2026-12-02T10:45:00+00:00",
+      "summary_th": "Yasmine Ghoniem ผู้อำนวยการ YSG Studio คัดเลือก 4 ผลงานเด่นที่สะท้อนเอกลักษณ์การออกแบบ หลังคว้ารางวัลนักออกแบบภายในหน้าใหม่ยอดเยี่ยมแห่งปีจากเวที Dezeen Awards ประจำปีนี้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "a swimming pool of oversized pills fills Cj hendry’s pharmacy in miami design district",
+      "link": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+      "summary_raw": "thousands of collectible 'pills' fill a swimming pool-sized installation that explores our appetite for consumption during miami art week. The post a swimming pool of oversized pills fills Cj hendry&#8217;s pharmacy in miami design district appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-02T10:44:09+00:00",
+      "summary_th": "Cj Hendry จัดแสดงผลงานศิลปะชิ้นใหญ่จำลองสระว่ายน้ำที่เต็มไปด้วยเม็ดยาขนาดใหญ่ ในย่านดีไซน์ดริฟต์เมืองไมอามี เพื่อสะท้อนพฤติกรรมการบริโภคของมนุษย์ในช่วงสัปดาห์ศิลปะไมอามี"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "กัลเดอร์มา ชี้เทรนด์ ‘Healthy Glowing Skin’ ผิวดีไม่ใช่ขาวที่สุดหรือตึงที่สุด จัดงาน GLOWderma BY GALDERMA ชูแคมเปญ “3 เช็ก เช็กก่อนฉีด” ให้ผู้บริโภคเช็กความปลอดภัยได้เองด้วยมือถือ",
+      "link": "https://brandinside.asia/galderma-glowderma-2026/",
+      "summary_raw": "เขย่าตลาดความงามไทย! กัลเดอร์มา เปิดงาน GLOWderma เชื่อมหัตถการคลินิกสู่สกินแคร์ที่บ้าน พร้อมส่งแคมเปญ 3 เช็ก เช็กก่อนฉีด ดึงความเชื่อมั่นสู่ยอดขาย The post กัลเดอร์มา ชี้เทรนด์ ‘Healthy Glowing Skin’ ผิวดีไม่ใช่ขาวที่สุดหรือตึงที่สุด จัดงาน GLOWderma BY GALDERMA ชูแคมเปญ “3 เช็ก เช็กก่อนฉีด” ให้ผู้บริโภคเช็กความปลอดภัยได้เองด้วยมือถือ first appeared on Brand Inside .",
+      "published": "2026-12-02T10:30:40+00:00",
+      "summary_th": "กัลเดอร์มา (ประเทศไทย) ปลุกกระแสความงามยุคใหม่ชูเทรนด์ 'Healthy Glowing Skin' พร้อมเปิดแคมเปญ “3 เช็ก เช็กก่อนฉีด” เปิดโอกาสให้ผู้บริโภคสามารถตรวจสอบความปลอดภัยของผลิตภัณฑ์เสริมความงามได้ด้วยตนเองผ่านมือถือ"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ซื้อรถสะดวก รู้ผลอนุมัติวงเงินใน 3 นาที* ที่ GO by Krungsri Auto  เปลี่ยนทุกขั้นตอนให้สะดวกขึ้นแค่ปลายนิ้ว",
+      "link": "https://brandinside.asia/krungsri-auto-promptstart-loan/",
+      "summary_raw": "รู้กำลังซื้อก่อนออกรถใน 3 นาที! กรุงศรี ออโต้ ส่งหนังโฆษณาชุดใหม่ของแอป GO by Krungsri Auto ชูแนวคิด “GO” Solution รวมสินเชื่อ-รถมือสอง-ประกันครบในแอปเดียว The post ซื้อรถสะดวก รู้ผลอนุมัติวงเงินใน 3 นาที* ที่ GO by Krungsri Auto เปลี่ยนทุกขั้นตอนให้สะดวกขึ้นแค่ปลายนิ้ว first appeared on Brand Inside .",
+      "published": "2026-12-02T10:30:01+00:00",
+      "summary_th": "กรุงศรี ออโต้ เปิดตัวแคมเปญใหม่สำหรับแอปพลิเคชัน GO by Krungsri Auto ชูจุดเด่นบริการสินเชื่อและรู้ผลอนุมัติวงเงินซื้อรถยนต์ได้สะดวกรวดเร็วภายใน 3 นาที รวมบริการครบวงจรจบในแอปเดียว"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
+      "link": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong/",
+      "summary_raw": "Humour, fun and experimentation are central to the work of Xing Xiong, the Chinese architect that MAD founder Ma Yansong has selected as the one to watch over the next 20 years. The post Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years appeared first on Dezeen .",
+      "published": "2026-12-02T10:00:00+00:00",
+      "summary_th": "Ma Yansong ผู้ก่อตั้งสำนักงานสถาปัตยกรรม MAD ยกย่อง Xing Xiong สถาปัตยกรรมจีนผู้ชื่นชอบความสนุกสนานและการทดลอง ให้เป็นสถาปนิกผู้ทรงอิทธิพลที่สุดที่น่าจับตามองที่สุดในช่วง 20 ปีข้างหน้า"
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ",
+      "link": "https://www.prachachat.net/finance/news-2105946",
+      "summary_raw": "SCB FM มองเงินบาทช่วงปลายปี 69 มีโอกาสทรงตัวหรือแข็งค่าเล็กน้อย อยู่ในกรอบ 33.50-34.00 บาทต่อดอลลาร์สหรัฐ จากปัจจัยฤดูกาล ดุลบริการฟื้นจากท่องเที่ยว ตลาดรับรู้ทิศทางดอกเบี้ย Fed ไปแล้ว ส่วนครึ่งแรกปี 2570 มีแนวโน้มกลับมาอ่อนค่าในช่วงครึ่งแรกของปี จาก &#8230; อ่านข่าวต้นฉบับ: SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ",
+      "published": "2026-12-02T09:59:11+00:00",
+      "summary_th": "SCB Financial Markets ประเมินค่าเงินบาทช่วงปลายปี 2569 มีแนวโน้มทรงตัวในกรอบ 33.50-34.00 บาทต่อดอลลาร์สหรัฐฯ ได้รับแรงหนุนจากภาคการท่องเที่ยวและการฟื้นตัวตามฤดูกาล ก่อนอาจกลับมาอ่อนค่าในช่วงครึ่งแรกของปี 2570"
+    },
+    {
+      "source": "ประชาชาติธุรกิจ",
+      "category": "stock",
+      "title": "สคร. โชว์ยอดเบิกจ่าย ต.ค. 69 โต 9% แตะ 2.2 หมื่นล้านบาท ดันการลงทุนรัฐวิสาหกิจ",
+      "link": "https://www.prachachat.net/finance/news-2105920",
+      "summary_raw": "สคร. โชว์ยอดเบิกจ่าย ต.ค. 69 แตะ 2.2 หมื่นล้านบาท โต 9% ของเป้าหมายปีงบ’70 ดันการลงทุนรัฐวิสาหกิจ แก้การลงทุนติดขัด หนุนตัวเลขเศรษฐกิจโต นายพลจักร นิ่มวัฒนา ผู้อำนวยการสำนักงานคณะกรรมการนโยบายรัฐวิสาหกิจ (สคร.) เปิดเผยว่า ในปีงบประมาณ พ.ศ. 2570 (ตุลา &#8230; อ่านข่าวต้นฉบับ: สคร. โชว์ยอดเบิกจ่าย ต.ค. 69 โต 9% แตะ 2.2 หมื่นล้านบาท ดันการลงทุนรัฐวิสาหกิจ",
+      "published": "2026-12-02T09:02:22+00:00",
+      "summary_th": "สำนักงานคณะกรรมการนโยบายรัฐวิสาหกิจ (สคร.) เผยยอดเบิกจ่ายลงทุนรัฐวิสาหกิจในเดือนตุลาคม 2569 แตะ 2.2 หมื่นล้านบาท เติบโต 9% ของเป้าหมายปีงบประมาณ 2570 ช่วยกระตุ้นและขับเคลื่อนเศรษฐกิจในภาพรวม"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "คนไทยมากกว่า 6 ล้านคน กำลังป่วยโรค ‘เบาหวาน’ มากสุดคือชนิดที่ 2 เสี่ยงได้ตั้งแต่อายุน้อย สาเหตุหลัก กินเกินจำเป็น-ไม่ออกกำลัง-น้ำหนักเกิน",
+      "link": "https://brandinside.asia/over-6-million-thais-diabetes/",
+      "summary_raw": "ปัจจุบันมีคนไทยจำนวนไม่น้อยที่กำลังเป็นเบาหวาน จากสถิติในปี 2567-2568 พบว่าคนไทยที่อายุ 20-79 ปี ป่วยด้วยโรคเบาหวานมากถึง 6.36 ล้านคน และในอนาคตยังคาดว่าจะเพิ่มขึ้นอีกด้วย The post คนไทยมากกว่า 6 ล้านคน กำลังป่วยโรค ‘เบาหวาน’ มากสุดคือชนิดที่ 2 เสี่ยงได้ตั้งแต่อายุน้อย สาเหตุหลัก กินเกินจำเป็น-ไม่ออกกำลัง-น้ำหนักเกิน first appeared on Brand Inside .",
+      "published": "2026-12-02T08:52:01+00:00",
+      "summary_th": "สถิติปี 2567-2568 เผยคนไทยป่วยเป็นโรคเบาหวานแล้วกว่า 6.36 ล้านคน โดยส่วนใหญ่เป็นโรคเบาหวานชนิดที่ 2 และมีแนวโน้มพบผู้ป่วยตั้งแต่อายุน้อย มีสาเหตุหลักจากพฤติกรรมการกิน น้ำหนักเกิน และขาดการออกกำลังกาย"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "summary_raw": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+      "published": "2026-12-01T21:33:05+00:00",
+      "summary_th": "หุ้น Okta ร่วงลง 8% แม้ผลประกอบการไตรมาส 3 จะออกมาสูงกว่าคาด แต่การคาดการณ์รายได้ในอนาคตกลับต่ำกว่าเป้า ท่ามกลางกระแสความต้องการระบบรักษาความปลอดภัยไซเบอร์สำหรับ AI ที่กำลังพุ่งสูงขึ้นในปีนี้"
     }
   ]
 }
