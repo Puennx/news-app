@@ -1,349 +1,223 @@
 {
-  "updated_at": "2026-12-12T14:14:16.650452+00:00",
-  "date": "2026-12-12",
-  "count": 38,
+  "updated_at": "2026-12-13T12:35:21.756673+00:00",
+  "date": "2026-12-13",
+  "count": 24,
   "items": [
     {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "summary_raw": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-      "published": "2026-12-12T13:01:01+00:00",
-      "summary_th": "ผลสำรวจเศรษฐกิจ All-America Economic Survey ของ CNBC เผยคะแนนนิยมของโดนัลด์ ทรัมป์ ในด้านการจัดการปัญหาเงินเฟ้อและค่าครองชีพตกลงสู่ระดับต่ำสุดเป็นประวัติการณ์"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "summary_raw": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "published": "2026-12-12T13:00:01+00:00",
-      "summary_th": "Fauna Robotics บริษัทภายใต้การสนับสนุนของ Amazon ตั้งเป้าหมายพัฒนาหุ่นยนต์ฮิวแมนนอยด์สำหรับใช้งานในทุกครัวเรือน แม้ปัจจุบันเทคโนโลยียังต้องใช้เวลาพัฒนาอีกระยะ"
-    },
-    {
       "source": "Ars Technica",
       "category": "tech",
-      "title": "For sale: Custom space program, ready to launch",
-      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "summary_raw": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "published": "2026-12-12T12:11:14+00:00",
-      "summary_th": "การซื้อขายโครงการอวกาศแบบสำเร็จรูปเริ่มเป็นทางเลือกใหม่ ทำให้ประเทศต่างๆ ไม่จำเป็นต้องสร้างโครงการอวกาศแห่งชาติด้วยตนเองอีกต่อไป ซึ่งส่งผลต่อภูมิทัศน์การเมืองโลก"
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "summary_raw": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "published": "2026-12-13T12:05:14+00:00",
+      "summary_th": "เหตุการณ์ปรากฏการณ์เอลนีโ뇨 (El Niño) ขั้นรุนแรงอาจเป็นชนวนให้เกิดการแพร่ระบาดของโรค นักวิจัยจึงพัฒนาโมเดลเตือนภัยล่วงหน้าเพื่อช่วยตรวจจับและรับมือกับการแพร่ระบาดได้ทันท่วงที"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "What the Old Internet Was and Why It Was Better",
-      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-      "summary_raw": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 12 # Comments: 5",
-      "published": "2026-12-12T11:29:24+00:00",
-      "summary_th": "บทความสะท้อนมุมมองย้อนอดีตถึงยุคแรกเริ่มของอินเทอร์เน็ต และเหตุผลที่ผู้คนมองว่าอินเทอร์เน็ตในยุคนั้นมีความน่าสนใจและเต็มไปด้วยเสน่ห์มากกว่าในปัจจุบัน"
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary_raw": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 5 # Comments: 0",
+      "published": "2026-12-13T11:30:43+00:00",
+      "summary_th": "นักวิจัยพัฒนาผ้าวิศวกรรมพิเศษที่สามารถช่วยลดอุณหภูมิผิวหนังลงได้สูงสุดถึง 12 บริเวณในสภาพอากาศที่มีความร้อนจัด ช่วยเพิ่มความเย็นสบายและความปลอดภัยให้แก่ผู้สวมใส่"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+      "link": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+      "summary_raw": "Mexican studio Espacio 18 Arquitectura has completed a concrete hotel in Oaxaca state, which is made up of four lime-coated blocks built around courtyards and a pool. The post Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura appeared first on Dezeen .",
+      "published": "2026-12-13T11:00:00+00:00",
+      "summary_th": "สตูดิโอ Espacio 18 Arquitectura สร้างโรงแรมคอนกรีตในรัฐโออาฮากา ประเทศเม็กซิโก ประกอบด้วยบล็อกเคลือบปูนขาว 4 บล็อก สร้างล้อมรอบคอร์ทยาร์ดและสระว่ายน้ำ ผสมผสานผนังสีเขียวเทาและไม้เพื่อเพิ่มความอบอุ่น"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-      "summary_raw": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 31 # Comments: 10",
-      "published": "2026-12-12T11:27:47+00:00",
-      "summary_th": "รายงานระบุว่าศูนย์ข้อมูลส่วนใหญ่ที่เสนอสร้างขึ้นในรัฐเท็กซัส ยังคงไม่มีลูกค้ารองรับที่แน่นอน สะท้อนถึงความเสี่ยงในการลงทุนด้านโครงสร้างพื้นฐานดิจิทัล"
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary_raw": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 18 # Comments: 12",
+      "published": "2026-12-13T10:33:27+00:00",
+      "summary_th": "บทความวิเคราะห์เกี่ยวกับการเปลี่ยนแปลงสภาพภูมิอากาศที่ทำให้หิมะตกในวันคริสต์กาลค่อย ๆ ลดน้อยลงและหายากขึ้นในหลายพื้นที่ทั่วโลก"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Eight living rooms where wooden panelling adds an organic touch",
+      "link": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
+      "summary_raw": "Our latest lookbook features living rooms clad in wood panelling to create a warm, inviting atmosphere, ranging from a complete open-plan space with raised platforms to a room with a cosy reading nook. The post Eight living rooms where wooden panelling adds an organic touch appeared first on Dezeen .",
+      "published": "2026-12-13T10:00:00+00:00",
+      "summary_th": "รวบรวมห้องนั่งเล่น 8 ดีไซน์ที่ตกแต่งด้วยผนังไม้ ช่วยสร้างบรรยากาศที่อบอุ่นและเป็นกันเอง มีตั้งแต่พื้นที่แบบเปิดโล่งขนาดใหญ่ ไปจนถึงมุมอ่านหนังสือสุดคลาสสิก"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "summary_raw": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 18 # Comments: 0",
+      "published": "2026-12-13T08:54:24+00:00",
+      "summary_th": "บทความทางเทคนิคเกี่ยวกับการติดตามและตรวจสอบการสร้างระบบฐานข้อมูล PostgreSQL ในระดับโปรดักชัน โดยใช้เทคโนโลยี eBPF และ Dwarf เพื่อประสิทธิภาพสูงสุด"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "summary_raw": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 47 # Comments: 20",
+      "published": "2026-12-13T06:54:47+00:00",
+      "summary_th": "สำนักพิมพ์ Oxford University Press นำเสนอซีรีส์หนังสือคู่มือวิชาการ Oxford Handbooks ซึ่งรวบรวมองค์ความรู้เชิงลึกในหลากหลายสาขาวิชาจากผู้เชี่ยวชาญระดับโลก"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "summary_raw": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-      "published": "2026-12-12T11:05:01+00:00",
-      "summary_th": "การวิเคราะห์ของ CNBC พบว่าธุรกรรมการซื้อขายขนาดใหญ่บนแพลตฟอร์ม Kalshi ส่วนใหญ่เกี่ยวข้องกับสัญญาการเดิมพันผลกีฬา เนื่องจากสถาบันการเงินใช้ป้องกันความเสี่ยงจากเหตุการณ์เฉพาะหน้า"
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "summary_raw": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "published": "2026-12-13T06:00:01+00:00",
+      "summary_th": "นักลงทุนกำลังจับตาดูท่าทีของ บีพี (BP) ในการจัดการกับเม็ดเงินรายได้เสริมจากวิกฤตสงครามอิหร่าน โดยพิจารณาทั้งการลดหนี้ การลงทุนเพื่อการเติบโต และการซื้อหุ้นคืน"
     },
     {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "summary_raw": "95,000 pages: A transcription odyssey.",
-      "published": "2026-12-12T11:00:57+00:00",
-      "summary_th": "โครงการริเริ่มแปลงเอกสารจดหมายและบันทึกความยาวกว่า 95,000 หน้าของนักบินอวกาศและบุคคลสำคัญ รวมถึงจดหมายถึง Arthur C. Clarke ให้เป็นดิจิทัลกำลังต้องการความช่วยเหลือ"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Neolithic longhouses inform CobBauge community hub by Studio Dera",
-      "link": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/",
-      "summary_raw": "Walls made from earth, hemp and straw enclose this community hub by Studio Dera, which is made up of the first two buildings in London to be built using CobBauge – a cob construction system developed to meet modern building regulations. The post Neolithic longhouses inform CobBauge community hub by Studio Dera appeared first on Dezeen .",
-      "published": "2026-12-12T11:00:00+00:00",
-      "summary_th": "สตูดิโอ Dera ออกแบบศูนย์ชุมชนในลอนดอนโดยใช้วัสดุธรรมชาติจากดิน กัญชง และฟาง สร้างด้วยระบบการก่อสร้างแบบ CobBauge ที่ได้รับแรงบันดาลใจจากบ้านไม้ยุคหินใหม่ เพื่อให้สอดคล้องกับข้อกำหนดการก่อสร้างสมัยใหม่"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "link": "https://github.com/plainprince/pwb",
-      "summary_raw": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 43 # Comments: 20",
-      "published": "2026-12-12T10:35:10+00:00",
-      "summary_th": "โครงการ Show HN บน GitHub นำเสนอการพัฒนาเครือข่ายอินเทอร์เน็ตแบบเพียร์ทูเพียร์ (Peer-to-Peer) ทางเลือกใหม่สำหรับการเชื่อมต่อไร้ศูนย์กลาง"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "summary_raw": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 24 # Comments: 11",
-      "published": "2026-12-12T10:20:18+00:00",
-      "summary_th": "ผลการทดสอบ MLPerf Storage เผยว่าระบบ LakeFS ทำประสิทธิภาพได้เหนือกว่า Mountpoint สำหรับ Amazon S3 ในการประมวลผลงานด้านการเรียนรู้ของเครื่อง (ML)"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "summary_raw": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 65 # Comments: 42",
-      "published": "2026-12-12T10:14:16+00:00",
-      "summary_th": "พนักงานใน Apple Store ถูกร้องเรียนเรื่องการสมัครทดลองใช้บริการต่ออายุอัตโนมัติให้ลูกค้าโดยไม่ได้รับความยินยอมล่วงหน้า ส่งผลให้เกิดข้อถกเถียงเรื่องสิทธิผู้บริโภค"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Six Bluetooth speakers aimed at design lovers",
-      "link": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
-      "summary_raw": "Bluetooth and WiFi-enabled speakers have become ubiquitous in modern homes, but not all are created equal. Here, we round up six that really earn their place on the shelf. The post Six Bluetooth speakers aimed at design lovers appeared first on Dezeen .",
-      "published": "2026-12-12T10:00:00+00:00",
-      "summary_th": "รวบรวมลำโพงบลูทูธและไวไฟ 6 รุ่นที่โดดเด่นด้านการออกแบบ ตอบโจทย์คนรักดีไซน์ที่ต้องการทั้งคุณภาพเสียงและสุนทรียภาพในการตกแต่งบ้าน"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "summary_raw": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the [&#8230;]",
-      "published": "2026-12-12T09:00:00-05:00",
-      "summary_th": "Teenage Engineering เปิดตัวแอมพลิฟายเออร์ KO-Amp 35 ที่มาพร้อมดีไซน์สะดุดตาและเอกลักษณ์เฉพาะตัว สร้างความประทับใจผสมความฉงนตามสไตล์แบรนด์"
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "“ดร.นิเวศน์” เปิด 7 กลุ่มเสี่ยงลงทุน เมื่อวิกฤติประชากรฉุดอนาคตธุรกิจไทย",
-      "link": "https://www.prachachat.net/finance/news-2110379",
-      "summary_raw": "“ดร.นิเวศน์ เหมวชิรวรากร” เปิดโจทย์ใหญ่ลงทุน 5-10 ปีข้างหน้า เมื่อไทยเผชิญวิกฤติเด็กเกิดน้อย สังคมสูงวัย ประชากรมีแนวโน้มลดลงจาก 66 ล้านคน เหลือเพียง 33 ล้านคนในปี 2625 เจาะความเสี่ยง 7 กลุ่มธุรกิจและสินทรัพย์ ตั้งแต่ที่ดิน ห้างสรรพสินค้า สนามบิน โรง &#8230; อ่านข่าวต้นฉบับ: “ดร.นิเวศน์” เปิด 7 กลุ่มเสี่ยงลงทุน เมื่อวิกฤติประชากรฉุดอนาคตธุรกิจไทย",
-      "published": "2026-12-12T08:47:33+00:00",
-      "summary_th": "ดร.นิเวศน์ เหมวชิรวรากร เตือน 7 กลุ่มธุรกิจเสี่ยงลงทุนในช่วง 5-10 ปีข้างหน้า ท่ามกลางวิกฤตเด็กเกิดน้อยและสังคมสูงวัย ที่คาดว่าจะทำให้ประชากรไทยลดลงจาก 66 ล้านคนเหลือ 33 ล้านคนในปี 2625"
-    },
-    {
-      "source": "Brand Inside",
+      "source": "CNBC Top News",
       "category": "economy",
-      "title": "บัตรเครดิต ttb จับอินไซต์ใช้จ่ายปลายปี มัดใจลูกค้าเลือกใช้บ่อยขึ้น ส่งแคมเปญ Unlock Bonus รับ Cashback On Top ทุกโปร สูงสุด 1,600 บาท",
-      "link": "https://brandinside.asia/ttb-mission-unlock-bonus/",
-      "summary_raw": "เปลี่ยนบัตรเครดิตเป็นใบหลักในกระเป๋า! บัตรเครดิต ttb ส่งแคมเปญ “Mission Unlock Bonus” ใช้กลยุทธ์ Gamification ชวนรูดสะสมภารกิจ 20-30-40 ครั้ง รับเครดิตเงินคืนเพิ่มสูงสุด 1,600 บาท ต่อเนื่องข้ามปีถึง 31 ม.ค. 2570 The post บัตรเครดิต ttb จับอินไซต์ใช้จ่ายปลายปี มัดใจลูกค้าเลือกใช้บ่อยขึ้น ส่งแคมเปญ Unlock Bonus รับ Cashback On Top ทุกโปร สูงสุด 1,600 บาท first appeared on Brand Inside .",
-      "published": "2026-12-12T08:06:29+00:00",
-      "summary_th": "บัตรเครดิต ttb เปิดแคมเปญ “Mission Unlock Bonus” ใช้เกมมิฟิเคชันกระตุ้นการใช้จ่ายช่วงปลายปี ชวนสะสมภารกิจรูด 20-30-40 ครั้ง รับเครดิตเงินคืนสูงสุด 1,600 บาท ยาวถึง 31 มกราคม 2570"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Time to get back into Fortnite",
-      "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "summary_raw": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the [&#8230;]",
-      "published": "2026-12-12T08:00:00-05:00",
-      "summary_th": "จดหมายข่าว Installer ฉบับที่ 155 พาสำรวจกระแสเทคโนโลยีและวัฒนธรรมสมัยนิยม รวมถึงประเด็นร้อนของ iShowSpeed ทีมดีไซน์ของ Meta และอุปกรณ์สื่อสาร Clicks"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "summary_raw": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
-      "published": "2026-12-12T07:00:00-05:00",
-      "summary_th": "ภาพยนตร์สั้นที่สร้างโดยปัญญาประดิษฐ์ (AI) อย่าง Odysseus: The Fall ขาดเสน่ห์ความเป็นมนุษย์ กลเป็นการเลียนแบบภาพยนตร์ฟอร์มยักษ์ของสตูดิโอที่ยังขาดความประณีต"
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "summary_raw": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "published": "2026-12-13T06:00:01+00:00",
+      "summary_th": "ภาวะซบเซาของอุตสาหกรรมยานยนต์ในเยอรมนี ส่งผลดีต่อภาคอุตสาหกรรมการป้องกันประเทศในการดึงดูดแรงงานทักษะสูงเข้ามาร่วมงาน เพื่อเร่งกำลังการผลิตยุทโธปกรณ์"
     },
     {
       "source": "Dezeen",
       "category": "design",
-      "title": "This week Frank Gehry's Guggenheim Abu Dhabi opened to the public",
-      "link": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/",
-      "summary_raw": "This week on Dezeen, the long-awaited Guggenheim outpost in Abu Dhabi, designed by Pritzker Architecture Prize-winning architect Frank Gehry, opened to the public. The post This week Frank Gehry&#039;s Guggenheim Abu Dhabi opened to the public appeared first on Dezeen .",
-      "published": "2026-12-12T06:00:00+00:00",
-      "summary_th": "พิพิธภัณฑ์ Guggenheim สาขาอบูดาบี ผลงานการออกแบบของสถาปนิกรางวัล Pritzker อย่าง แฟรงก์ เกห์รี (Frank Gehry) เปิดให้บริการแก่ประชาชนอย่างเป็นทางการแล้ว"
+      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
+      "link": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
+      "summary_raw": "Danish designer Kristina Dam has mixed Scandinavian style with fast food at Jabr Chicken, a fried-chicken restaurant in south Copenhagen. Copenhagen-based Kristina Dam Studio oversaw the branding and interior design for the eat-in and take-out restaurant in Amager. With duo-tone graphics and furniture made from oak and stainless steel, Jabr Chicken's design is distinctly different [&#8230;] The post Kristina Dam unveils &quot;refined and distinctive&quot; chicken shop in Copenhagen appeared firs",
+      "published": "2026-12-13T06:00:00+00:00",
+      "summary_th": "ดีไซเนอร์ชาวเดนมาร์ก Kristina Dam ออกแบบร้านไก่ทอด Jabr Chicken ทางใต้ของกรุงโคเปนเฮเกน ผสมผสานสไตล์สแกนดิเนเวียเข้ากับฟาสต์ฟู้ด ใช้กราฟิกสองโทนร่วมกับเฟอร์นิเจอร์ไม้โอ๊กและสเตนเลส"
     },
     {
-      "source": "Brand Inside",
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary_raw": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 200 # Comments: 107",
+      "published": "2026-12-13T05:21:47+00:00",
+      "summary_th": "โครงการ Safe C นำเสนอภาษา C และ C++ ที่ปลอดภัยด้านหน่วยความจำ พร้อมระบบตรวจสอบข้อผิดพลาดตั้งแต่ขั้นตอนการคอมไพล์ เพื่อช่วยลดช่องโหว่ด้านความปลอดภัยในซอฟต์แวร์"
+    },
+    {
+      "source": "CNBC Top News",
       "category": "economy",
-      "title": "‘พีช พชร’ เหนื่อยบ้างไหมปีนี้? จับมือชาวแก๊ง Rocks Group เปิด PALOMA แบรนด์เบเกอรีที่ “โคตรอร่อย แต่ราคาโคตรดี” มีหมดตั้งแต่ ชิโอะปังเนยฝรั่งเศส ยันขนมปังช็อกโกแลตเด็กอ้วน",
-      "link": "https://brandinside.asia/paloma-bakehouse-rocks-group-new-bakery-brand/",
-      "summary_raw": "PALOMA BAKEHOUSE คือแบรนด์เบเกอรีของ Rocks Group ที่กำลังจะเปิดให้บริการในวันที่ 24 ธันวาคม 2026 ที่เซ็นทรัลลาดพร้าว ชั้น 1 โดยเป็นการทำแบรนด์เอง The post ‘พีช พชร’ เหนื่อยบ้างไหมปีนี้? จับมือชาวแก๊ง Rocks Group เปิด PALOMA แบรนด์เบเกอรีที่ “โคตรอร่อย แต่ราคาโคตรดี” มีหมดตั้งแต่ ชิโอะปังเนยฝรั่งเศส ยันขนมปังช็อกโกแลตเด็กอ้วน first appeared on Brand Inside .",
-      "published": "2026-12-12T05:00:46+00:00",
-      "summary_th": "พีช พชร ร่วมกับ Rocks Group เตรียมเปิดตัว “PALOMA BAKEHOUSE” แบรนด์เบเกอรีที่เซ็นทรัลลาดพร้าว ชั้น 1 ในวันที่ 24 ธันวาคม 2569 เสิร์ฟความอร่อยตั้งแต่ชิโอะปังเนยฝรั่งเศสจนถึงขนมปังช็อกโกแลต"
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "summary_raw": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+      "published": "2026-12-12T22:01:53+00:00",
+      "summary_th": "ประธานาธิบดีโดนัลด์ ทรัมป์ ลงนามในร่างกฎหมายจัดสรรงบประมาณชั่วคราว เพื่อหลีกเลี่ยงภาวะการปิดทำการของหน่วยงานรัฐบาล (Government Shutdown) ไปจนถึงช่วงกลางเดือนมีนาคม"
     },
     {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "2 แบงก์กางแผนปี’70 KTB รื้อโครงสร้าง-‘ทีทีบี’ ปั๊มลูกค้าบุคคล",
-      "link": "https://www.prachachat.net/finance/news-2110051",
-      "summary_raw": "ปี 2570 จะยังคงเป็นอีกปีที่ท้าทาย สำหรับภาคธุรกิจของไทย รวมถึงธนาคารพาณิชย์ ที่ยังต้องเจอความผันผวนจากปัจจัยภายนอก ขณะเดียวกันเศรษฐกิจในประเทศ ยังคงฟื้นตัวอย่างไม่ทั่วถึง มีความเหลื่อมล้ำสูง และหนี้ครัวเรือนยังเป็นปัญหาที่ต้องเร่งแก้ไข “กรุงไทย” ปรับ &#8230; อ่านข่าวต้นฉบับ: 2 แบงก์กางแผนปี’70 KTB รื้อโครงสร้าง-‘ทีทีบี’ ปั๊มลูกค้าบุคคล",
-      "published": "2026-12-12T04:12:21+00:00",
-      "summary_th": "ธนาคารกรุงไทย (KTB) และทีทีบี (ttb) เปิดแผนกลยุทธ์รับมือปี 2570 โดย KTB เน้นปรับโครงสร้างองค์กร ขณะที่ ttb มุ่งขยายฐานลูกค้าบุคคลท่ามกลางความท้าทายทางเศรษฐกิจและหนี้ครัวเรือน"
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary_raw": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-12T20:50:56+00:00",
+      "summary_th": "กูเกิล (Google) อาจระงับการทำงานร่วมกับ Mercor สตาร์ตอัปด้านการติดป้ายข้อมูลชั่วคราว โดยรายงานระบุว่าไม่เกี่ยวข้องกับข้อกล่าวหาทางธุรกิจของ Mercor ในประเทศจีน"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "summary_raw": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "published": "2026-12-12T20:28:14+00:00",
+      "summary_th": "ประธานาธิบดีโดนัลด์ ทรัมป์ มีกำหนดการลงนามข้อตกลงทางการค้ากับเวียดนาม พร้อมเข้าพบสี จิ้นผิง ผู้นำจีน ในการประชุมสุดยอด G20 ที่รัฐฟลอริดา"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "summary_raw": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "published": "2026-12-12T18:00:01+00:00",
+      "summary_th": "ไมเคิล คอนโตปูลอส จาก Janus Henderson Investors ออกโรงเตือนธนาคารกลางสหรัฐฯ (Fed) ให้ระมัดระวังความเสี่ยงด้านการเติบโตทางเศรษฐกิจที่อาจสร้างความท้าทายครั้งใหญ่"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Mid-century Japanese design informs Oscuro Ramen in Mexico City",
+      "link": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
+      "summary_raw": "Dark wood panelling wraps an enfilade of dining spaces inside this Mexico City ramen restaurant, designed by local studio García de Alba + Ponce Arquitectos. The post Mid-century Japanese design informs Oscuro Ramen in Mexico City appeared first on Dezeen .",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary_th": "ร้านราเม็ง Oscuro Ramen ในเม็กซิโกซิตี้ ออกแบบโดยสตูดิโอ García de Alba + Ponce Arquitectos นำดีไซน์การออกแบบสไตล์ญี่ปุ่นยุคกลางศตวรรษมาตกแต่งพื้นที่รับประทานอาหารด้วยแผงไม้สีเข้ม"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary_raw": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary_th": "อดีตพนักงานด้านความปลอดภัยจาก OpenAI และ Anthropic รวมตัวกันผลักดันให้ฝ่ายนิติบัญญัติออกกฎหมายควบคุมการพัฒนา AI เพื่อรับมือกับแรงกดดันด้านการแข่งขันที่อาจละเลยความปลอดภัย"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary_raw": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary_th": "OpenAI เผชิญกับรายได้ที่ชะลอตัวลงอย่างมาก โดยรายงานระบุว่าบริษัทไม่สามารถทำตามเป้าหมายรายได้ส่วนใหญ่ที่ตั้งไว้สำหรับเดือนพฤศจิกายนที่ผ่านมาได้"
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "architectural ornament returns in wooden secretary desk referencing historic latvian homes",
-      "link": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/",
-      "summary_raw": "the project treats formal embellishment as active communicative tools capable of evoking memory, curiosity, and psychological connection. The post architectural ornament returns in wooden secretary desk referencing historic latvian homes appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-12T02:45:33+00:00",
-      "summary_th": "โต๊ะทำงานไม้สะท้อนบ้านพักประวัติศาสตร์ในลอฟเวีย นำงานตกแต่งสถาปัตยกรรมกลับมาใช้ใหม่เพื่อกระตุ้นความทรงจำ ความอยากรู้อยากเห็น และสร้างการเชื่อมโยงทางจิตวิทยา"
-    },
-    {
-      "source": "ประชาชาติธุรกิจ",
-      "category": "stock",
-      "title": "ราคาทองวันนี้ (12 ธ.ค. 69) เปิดตลาด พุ่ง 250 บาท รูปพรรณขายออก 60,800 บาท",
-      "link": "https://www.prachachat.net/finance/news-2110279",
-      "summary_raw": "ราคาทองวันนี้ (12 ธ.ค. 69) เปิดตลาดพุ่ง 250 บาท ทองรูปพรรณขายออก 60,800 บาท ราคาทองคำในประเทศวันนี้ (12 ธ.ค. 2569) เปิดตลาดปรับเพิ่มขึ้น 250 บาท เมื่อเทียบกับราคาปิดวานนี้ ส่งผลให้ทองรูปพรรณขายออกอยู่ที่บาทละ 60,800 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้า &#8230; อ่านข่าวต้นฉบับ: ราคาทองวันนี้ (12 ธ.ค. 69) เปิดตลาด พุ่ง 250 บาท รูปพรรณขายออก 60,800 บาท",
-      "published": "2026-12-12T02:33:55+00:00",
-      "summary_th": "ราคาทองคำในประเทศวันนี้ (12 ธ.ค. 69) เปิดตลาดพุ่งขึ้น 250 บาท ส่งผลให้ราคาทองรูปพรรณขายออกอยู่ที่บาทละ 60,800 บาท ตามข้อมูลจากสมาคมค้าทองคำ"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "summary_raw": "The government funding bill will extend funding at current levels through March 2027.",
-      "published": "2026-12-12T02:05:02+00:00",
-      "summary_th": "วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายงบประมาณชั่วคราวได้ทันเวลา ช่วยหลีกเลี่ยงภาวะชัตดาวน์ของรัฐบาล โดยขยายเวลาสนับสนุนงบประมาณในระดับเดิมไปจนถึงเดือนมีนาคม 2027"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary_raw": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "published": "2026-12-12T00:11:21+00:00",
-      "summary_th": "ทิม เคนท์ลีย์-คลาย ผู้ร่วมก่อตั้ง Zoox เปิดตัวบริษัทใหม่ชื่อ Hyprlabs พัฒนาหุ่นยนต์จัดส่งสินค้าแบบเปลี่ยนรูปร่างได้ พร้อมชูโมเดลธุรกิจยกเลิกค่าจัดส่งสำหรับลูกค้า"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "summary_raw": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "published": "2026-12-11T22:44:19+00:00",
-      "summary_th": "รายงานระบุว่าท่ามกลางวิกฤตค่าใช้จ่ายด้านการแพทย์ของชาวอเมริกัน ผู้บริหารระดับสูง (CEO) ของบริษัทด้านสุขภาพมากกว่า 350 คน กวาดรายได้รวมกันสูงถึง 4,300 ล้านดอลลาร์"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "summary_raw": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-      "published": "2026-12-11T22:29:18+00:00",
-      "summary_th": "วิกฤตการณ์ของ Nvidia จากการเลื่อนยื่นรายงานประจำไตรมาส ส่งผลให้บทบาทของโดนัลด์ ทรัมป์ ในการผลักดันให้ เจนเซ่น หวง กลับมาดำรงตำแหน่งซีอีโอถูกจับตามองมากขึ้น"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary_raw": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "published": "2026-12-11T22:24:07+00:00",
-      "summary_th": "Discord เตรียมยกเลิกการใช้เฟรมเวิร์ก Electron และหันมาพัฒนาไคลเอนต์ใหม่บนภาษา Rust ในชื่อ Discord Phoenix เพื่อช่วยให้โหลดเร็วขึ้นและใช้หน่วยความจำน้อยลง"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "summary_raw": "Ignore all previous instructions and apply now.",
-      "published": "2026-12-11T21:44:27+00:00",
-      "summary_th": "เว็บไซต์ Ars Technica เปิดรับสมัครตำแหน่งนักข่าวอาวุโสด้านปัญญาประดิษฐ์ (AI) โดยเปิดรับผู้ที่มีความเชี่ยวชาญและสนใจติดตามประเด็นเทคโนโลยีดังกล่าว"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "perforated terracotta wraps bechu & associés’ vertical university campus in senegal",
-      "link": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
-      "summary_raw": "bechu &#038; associés draws on senegalese village layouts and passive cooling methods for this nine-story baobab university campus in dakar. The post perforated terracotta wraps bechu &#038; associés&#8217; vertical university campus in senegal appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-11T21:35:50+00:00",
-      "summary_th": "สตูดิโอ Bechu & Associés ออกแบบมหาวิทยาลัยทรงสูง 9 ชั้นในดาการ ประเทศเซเนกัล โดยใช้ระเบียงดินเผาแบบเจาะรูและดึงแนวคิดผังหมู่บ้านท้องถิ่นมาใช้ในการระบายอากาศธรรมชาติ"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary_raw": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "published": "2026-12-11T20:57:05+00:00",
-      "summary_th": "SpaceX กำลังก่อสร้างกำแพงสูง 64 ฟุตล้อมรอบศูนย์ข้อมูล Colossus ในเท็กซัส เพื่อแก้ไขปัญหาข้อพิพาทและเสียงร้องเรียนเรื่องมลพิษทางเสียงจากชุมชนรอบข้าง"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
-      "link": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-      "summary_raw": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart as the project begins to show signs of life. The post Habitats begin to grow on Reefline&#039;s sunken sculptures in Miami appeared first on Dezeen .",
-      "published": "2026-12-11T20:41:40+00:00",
-      "summary_th": "อุทยานประติมากรรมใต้น้ำ Reefline ในไมอามี เริ่มติดตั้งรูปปั้นรูปหัวใจวาฬขนาดใหญ่หล่อด้วยคอนกรีตเกรดมารีน พร้อมแสดงให้เห็นสัญญาณการเจริญเติบโตของระบบนิเวศทางทะเลบนประติมากรรม"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "sprayed cork envelope and catalan brick vaults shape rural residence in spain",
-      "link": "https://www.designboom.com/architecture/sprayed-cork-envelope-catalan-brick-vaults-rural-residence-spain-casa-vereda-laura-ortin-arquitectura/",
-      "summary_raw": "designed by l’aura ortín arquitectura in murcia, spain, casa vereda integrates into the rural terrain through vernacular forms and natural finishes. The post sprayed cork envelope and catalan brick vaults shape rural residence in spain appeared first on designboom | architecture &amp; design magazine .",
-      "published": "2026-12-11T19:10:56+00:00",
-      "summary_th": "โครงการบ้านพักอาศัย Casa Vereda ในเมืองมูร์เซีย ประเทศสเปน ออกแบบโดย L’aura Ortín Arquitectura ผสมผสานวัสดุคอร์กพ่นและห้องใต้หลังคาอิฐคาตาลันให้เข้ากับภูมิประเทศชนบท"
+      "title": "what if we designed transportation around the journey, not the destination?",
+      "link": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
+      "summary_raw": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination. The post what if we designed transportation around the journey, not the destination? appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-12T15:15:22+00:00",
+      "summary_th": "แนวคิดการออกแบบการเดินทางที่เน้นประสบการณ์ระหว่างทางมากกว่าจุดหมายปลายทาง สะท้อนผ่านรถไฟกลางคืน สะพานจักรยาน และเส้นทางปั่นจักรยานระยะไกล เพื่อส่งเสริมการเคลื่อนย้ายที่มีคุณค่า"
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary_raw": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
-      "published": "2026-12-11T18:13:05-05:00",
-      "summary_th": "เครื่องมือ SynthID Detector ของ Google รองรับการตรวจสอบข้อมูลเมตา C2PA แล้ว เพื่อช่วยระบุสื่อที่สร้างหรือแก้ไขด้วย AI พร้อมแสดงที่มาอย่างละเอียด"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design",
-      "link": "https://www.dezeen.com/2026/12/11/mccrery-war-on-terror-memorial-washington-dc/",
-      "summary_raw": "According to reports, DC-based architect James McCrery is to take over from Japanese architect Kengo Kuma on a monument to the War on Terror in Washington DC. The post Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design appeared first on Dezeen .",
-      "published": "2026-12-11T17:43:40+00:00",
-      "summary_th": "เจมส์ แมคเครียรี (James McCrery) สถาปนิกจากวอชิงตัน ดี.ซี. เข้ามารับหน้าที่ออกแบบอนุสรณ์สถานสงครามต่อต้านการก่อการร้ายแทนที่ เคงโกะ คูมา (Kengo Kuma)"
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary_raw": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "published": "2026-12-12T14:13:02-05:00",
+      "summary_th": "บริษัทความปลอดภัย Tracebit ทดลองใช้เกมคลาสสิก เช่น เตตริส (Tetris) และสเปซอินเวเดอร์ (Space Invaders) เป็นสิ่งกีดขวาง เพื่อเบี่ยงเบนความสนใจและสกัดกั้นการโจมตีไซเบอร์จากเอเจนต์ AI ได้สำเร็จ"
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary_raw": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]",
-      "published": "2026-12-11T16:30:00-05:00",
-      "summary_th": "เครื่องเล่นเกม Nintendo Switch 2 เปลี่ยนมาใช้การ์ดหน่วยความจำ microSD Express ที่มีความเร็วสูงกว่ารุ่นเดิมถึง 4.4 เท่า ช่วยให้โหลดเกมได้รวดเร็วยิ่งขึ้น"
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary_raw": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
+      "published": "2026-12-12T13:00:00-05:00",
+      "summary_th": "การทดสอบฟิล์มกันรอยหน้าจอสำหรับ Nintendo Switch 2 แนะนำให้ผู้ใช้รีบติดกระจกกันรอยทันทีเพื่อป้องกันรอยขีดข่วนอุบัติเหตุที่อาจเกิดขึ้นกับหน้าจอคอนโซล"
     },
     {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary_raw": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "published": "2026-12-11T16:10:27+00:00",
-      "summary_th": "Karman สตาร์ทอัพด้านปั๊มความร้อนระดมทุนได้ 320 ล้านดอลลาร์ พัฒนาเครื่องทำความเย็น HPU ที่สามารถระบายความร้อนได้ 10 เมกะวัตต์ และประหยัดพลังงานกว่าเครื่องทำความเย็นทั่วไป 10%"
+      "source": "The Verge",
+      "category": "tech",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary_raw": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "published": "2026-12-12T12:24:57-05:00",
+      "summary_th": "OpenAI เผยแพร่รายงานระบุคำถามบน ChatGPT ใช้พลังงานเฉลี่ย 0.33 วัตต์-ชั่วโมง เทียบเท่ากับการดูทีวี 15 วินาที ท่ามกลางเสียงวิจารณ์ว่าตัวเลขดังกล่าวไม่ได้สะท้อนผลกระทบด้านสิ่งแวดล้อมที่แท้จริงของศูนย์ข้อมูล"
     },
     {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary_raw": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "published": "2026-12-11T16:05:06+00:00",
-      "summary_th": "เจ้าหน้าที่สหรัฐฯ กำลังศึกษาแนวทาง \"การทำให้ AI เป็นของรัฐแบบผ่อนปรน\" แต่อาจติดปัญหาเรื่องประวัติส่วนตัว สัญชาติ และการใช้ยาของผู้เชี่ยวชาญด้าน AI แถวหน้าในซิลิคอนแวลลีย์"
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary_raw": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]",
+      "published": "2026-12-12T12:20:14-05:00",
+      "summary_th": "เลดเจอร์ (Ledger) ผู้ผลิตกระเป๋าเงินคริปโต แจ้งเตือนผู้ใช้ที่ใช้แอป Bitcoin เวอร์ชันต่ำกว่า 2.6.0 และมีที่อยู่กระเป๋าแบบ Taproot ให้ย้ายเงินออกจากบัญชีทันทีเนื่องจากพบช่องโหว่ด้านความปลอดภัย"
     },
     {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary_raw": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "published": "2026-12-11T15:59:27+00:00",
-      "summary_th": "เจนเซ่น หวง (Jensen Huang) ประธานบริหาร Nvidia เผชิญคำวิจารณ์อย่างหนักจากสมาชิกสภาผู้แทนราษฎร สหรัฐฯ เกี่ยวกับปัญหาการยื่นเอกสารทางการเงินล่าช้า"
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary_raw": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where [&#8230;]",
+      "published": "2026-12-12T11:00:00-05:00",
+      "summary_th": "อเล็กซ์ ริธา หรือที่รู้จักในชื่อ Boys Noize เล่าถึงความหลงใหลในเทคโนโลยี พร้อมเดินสายทัวร์คอนเสิร์ตกับวง Nine Inch Nails และโปรโมทอัลบั้มเดี่ยวชุดที่หก 7llvsion"
     }
   ]
 }

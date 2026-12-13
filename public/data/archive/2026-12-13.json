@@ -1,0 +1,223 @@
+{
+  "updated_at": "2026-12-13T12:35:21.756673+00:00",
+  "date": "2026-12-13",
+  "count": 24,
+  "items": [
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "summary_raw": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "published": "2026-12-13T12:05:14+00:00",
+      "summary_th": "เหตุการณ์ปรากฏการณ์เอลนีโ뇨 (El Niño) ขั้นรุนแรงอาจเป็นชนวนให้เกิดการแพร่ระบาดของโรค นักวิจัยจึงพัฒนาโมเดลเตือนภัยล่วงหน้าเพื่อช่วยตรวจจับและรับมือกับการแพร่ระบาดได้ทันท่วงที"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary_raw": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 5 # Comments: 0",
+      "published": "2026-12-13T11:30:43+00:00",
+      "summary_th": "นักวิจัยพัฒนาผ้าวิศวกรรมพิเศษที่สามารถช่วยลดอุณหภูมิผิวหนังลงได้สูงสุดถึง 12 บริเวณในสภาพอากาศที่มีความร้อนจัด ช่วยเพิ่มความเย็นสบายและความปลอดภัยให้แก่ผู้สวมใส่"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+      "link": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+      "summary_raw": "Mexican studio Espacio 18 Arquitectura has completed a concrete hotel in Oaxaca state, which is made up of four lime-coated blocks built around courtyards and a pool. The post Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura appeared first on Dezeen .",
+      "published": "2026-12-13T11:00:00+00:00",
+      "summary_th": "สตูดิโอ Espacio 18 Arquitectura สร้างโรงแรมคอนกรีตในรัฐโออาฮากา ประเทศเม็กซิโก ประกอบด้วยบล็อกเคลือบปูนขาว 4 บล็อก สร้างล้อมรอบคอร์ทยาร์ดและสระว่ายน้ำ ผสมผสานผนังสีเขียวเทาและไม้เพื่อเพิ่มความอบอุ่น"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary_raw": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 18 # Comments: 12",
+      "published": "2026-12-13T10:33:27+00:00",
+      "summary_th": "บทความวิเคราะห์เกี่ยวกับการเปลี่ยนแปลงสภาพภูมิอากาศที่ทำให้หิมะตกในวันคริสต์กาลค่อย ๆ ลดน้อยลงและหายากขึ้นในหลายพื้นที่ทั่วโลก"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Eight living rooms where wooden panelling adds an organic touch",
+      "link": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
+      "summary_raw": "Our latest lookbook features living rooms clad in wood panelling to create a warm, inviting atmosphere, ranging from a complete open-plan space with raised platforms to a room with a cosy reading nook. The post Eight living rooms where wooden panelling adds an organic touch appeared first on Dezeen .",
+      "published": "2026-12-13T10:00:00+00:00",
+      "summary_th": "รวบรวมห้องนั่งเล่น 8 ดีไซน์ที่ตกแต่งด้วยผนังไม้ ช่วยสร้างบรรยากาศที่อบอุ่นและเป็นกันเอง มีตั้งแต่พื้นที่แบบเปิดโล่งขนาดใหญ่ ไปจนถึงมุมอ่านหนังสือสุดคลาสสิก"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "summary_raw": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 18 # Comments: 0",
+      "published": "2026-12-13T08:54:24+00:00",
+      "summary_th": "บทความทางเทคนิคเกี่ยวกับการติดตามและตรวจสอบการสร้างระบบฐานข้อมูล PostgreSQL ในระดับโปรดักชัน โดยใช้เทคโนโลยี eBPF และ Dwarf เพื่อประสิทธิภาพสูงสุด"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "summary_raw": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 47 # Comments: 20",
+      "published": "2026-12-13T06:54:47+00:00",
+      "summary_th": "สำนักพิมพ์ Oxford University Press นำเสนอซีรีส์หนังสือคู่มือวิชาการ Oxford Handbooks ซึ่งรวบรวมองค์ความรู้เชิงลึกในหลากหลายสาขาวิชาจากผู้เชี่ยวชาญระดับโลก"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "summary_raw": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "published": "2026-12-13T06:00:01+00:00",
+      "summary_th": "นักลงทุนกำลังจับตาดูท่าทีของ บีพี (BP) ในการจัดการกับเม็ดเงินรายได้เสริมจากวิกฤตสงครามอิหร่าน โดยพิจารณาทั้งการลดหนี้ การลงทุนเพื่อการเติบโต และการซื้อหุ้นคืน"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "summary_raw": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "published": "2026-12-13T06:00:01+00:00",
+      "summary_th": "ภาวะซบเซาของอุตสาหกรรมยานยนต์ในเยอรมนี ส่งผลดีต่อภาคอุตสาหกรรมการป้องกันประเทศในการดึงดูดแรงงานทักษะสูงเข้ามาร่วมงาน เพื่อเร่งกำลังการผลิตยุทโธปกรณ์"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
+      "link": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
+      "summary_raw": "Danish designer Kristina Dam has mixed Scandinavian style with fast food at Jabr Chicken, a fried-chicken restaurant in south Copenhagen. Copenhagen-based Kristina Dam Studio oversaw the branding and interior design for the eat-in and take-out restaurant in Amager. With duo-tone graphics and furniture made from oak and stainless steel, Jabr Chicken's design is distinctly different [&#8230;] The post Kristina Dam unveils &quot;refined and distinctive&quot; chicken shop in Copenhagen appeared firs",
+      "published": "2026-12-13T06:00:00+00:00",
+      "summary_th": "ดีไซเนอร์ชาวเดนมาร์ก Kristina Dam ออกแบบร้านไก่ทอด Jabr Chicken ทางใต้ของกรุงโคเปนเฮเกน ผสมผสานสไตล์สแกนดิเนเวียเข้ากับฟาสต์ฟู้ด ใช้กราฟิกสองโทนร่วมกับเฟอร์นิเจอร์ไม้โอ๊กและสเตนเลส"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary_raw": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 200 # Comments: 107",
+      "published": "2026-12-13T05:21:47+00:00",
+      "summary_th": "โครงการ Safe C นำเสนอภาษา C และ C++ ที่ปลอดภัยด้านหน่วยความจำ พร้อมระบบตรวจสอบข้อผิดพลาดตั้งแต่ขั้นตอนการคอมไพล์ เพื่อช่วยลดช่องโหว่ด้านความปลอดภัยในซอฟต์แวร์"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "summary_raw": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+      "published": "2026-12-12T22:01:53+00:00",
+      "summary_th": "ประธานาธิบดีโดนัลด์ ทรัมป์ ลงนามในร่างกฎหมายจัดสรรงบประมาณชั่วคราว เพื่อหลีกเลี่ยงภาวะการปิดทำการของหน่วยงานรัฐบาล (Government Shutdown) ไปจนถึงช่วงกลางเดือนมีนาคม"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary_raw": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-12T20:50:56+00:00",
+      "summary_th": "กูเกิล (Google) อาจระงับการทำงานร่วมกับ Mercor สตาร์ตอัปด้านการติดป้ายข้อมูลชั่วคราว โดยรายงานระบุว่าไม่เกี่ยวข้องกับข้อกล่าวหาทางธุรกิจของ Mercor ในประเทศจีน"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "summary_raw": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "published": "2026-12-12T20:28:14+00:00",
+      "summary_th": "ประธานาธิบดีโดนัลด์ ทรัมป์ มีกำหนดการลงนามข้อตกลงทางการค้ากับเวียดนาม พร้อมเข้าพบสี จิ้นผิง ผู้นำจีน ในการประชุมสุดยอด G20 ที่รัฐฟลอริดา"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "summary_raw": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "published": "2026-12-12T18:00:01+00:00",
+      "summary_th": "ไมเคิล คอนโตปูลอส จาก Janus Henderson Investors ออกโรงเตือนธนาคารกลางสหรัฐฯ (Fed) ให้ระมัดระวังความเสี่ยงด้านการเติบโตทางเศรษฐกิจที่อาจสร้างความท้าทายครั้งใหญ่"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Mid-century Japanese design informs Oscuro Ramen in Mexico City",
+      "link": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
+      "summary_raw": "Dark wood panelling wraps an enfilade of dining spaces inside this Mexico City ramen restaurant, designed by local studio García de Alba + Ponce Arquitectos. The post Mid-century Japanese design informs Oscuro Ramen in Mexico City appeared first on Dezeen .",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary_th": "ร้านราเม็ง Oscuro Ramen ในเม็กซิโกซิตี้ ออกแบบโดยสตูดิโอ García de Alba + Ponce Arquitectos นำดีไซน์การออกแบบสไตล์ญี่ปุ่นยุคกลางศตวรรษมาตกแต่งพื้นที่รับประทานอาหารด้วยแผงไม้สีเข้ม"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary_raw": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary_th": "อดีตพนักงานด้านความปลอดภัยจาก OpenAI และ Anthropic รวมตัวกันผลักดันให้ฝ่ายนิติบัญญัติออกกฎหมายควบคุมการพัฒนา AI เพื่อรับมือกับแรงกดดันด้านการแข่งขันที่อาจละเลยความปลอดภัย"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary_raw": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary_th": "OpenAI เผชิญกับรายได้ที่ชะลอตัวลงอย่างมาก โดยรายงานระบุว่าบริษัทไม่สามารถทำตามเป้าหมายรายได้ส่วนใหญ่ที่ตั้งไว้สำหรับเดือนพฤศจิกายนที่ผ่านมาได้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "what if we designed transportation around the journey, not the destination?",
+      "link": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
+      "summary_raw": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination. The post what if we designed transportation around the journey, not the destination? appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-12T15:15:22+00:00",
+      "summary_th": "แนวคิดการออกแบบการเดินทางที่เน้นประสบการณ์ระหว่างทางมากกว่าจุดหมายปลายทาง สะท้อนผ่านรถไฟกลางคืน สะพานจักรยาน และเส้นทางปั่นจักรยานระยะไกล เพื่อส่งเสริมการเคลื่อนย้ายที่มีคุณค่า"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary_raw": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "published": "2026-12-12T14:13:02-05:00",
+      "summary_th": "บริษัทความปลอดภัย Tracebit ทดลองใช้เกมคลาสสิก เช่น เตตริส (Tetris) และสเปซอินเวเดอร์ (Space Invaders) เป็นสิ่งกีดขวาง เพื่อเบี่ยงเบนความสนใจและสกัดกั้นการโจมตีไซเบอร์จากเอเจนต์ AI ได้สำเร็จ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary_raw": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
+      "published": "2026-12-12T13:00:00-05:00",
+      "summary_th": "การทดสอบฟิล์มกันรอยหน้าจอสำหรับ Nintendo Switch 2 แนะนำให้ผู้ใช้รีบติดกระจกกันรอยทันทีเพื่อป้องกันรอยขีดข่วนอุบัติเหตุที่อาจเกิดขึ้นกับหน้าจอคอนโซล"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary_raw": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "published": "2026-12-12T12:24:57-05:00",
+      "summary_th": "OpenAI เผยแพร่รายงานระบุคำถามบน ChatGPT ใช้พลังงานเฉลี่ย 0.33 วัตต์-ชั่วโมง เทียบเท่ากับการดูทีวี 15 วินาที ท่ามกลางเสียงวิจารณ์ว่าตัวเลขดังกล่าวไม่ได้สะท้อนผลกระทบด้านสิ่งแวดล้อมที่แท้จริงของศูนย์ข้อมูล"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary_raw": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]",
+      "published": "2026-12-12T12:20:14-05:00",
+      "summary_th": "เลดเจอร์ (Ledger) ผู้ผลิตกระเป๋าเงินคริปโต แจ้งเตือนผู้ใช้ที่ใช้แอป Bitcoin เวอร์ชันต่ำกว่า 2.6.0 และมีที่อยู่กระเป๋าแบบ Taproot ให้ย้ายเงินออกจากบัญชีทันทีเนื่องจากพบช่องโหว่ด้านความปลอดภัย"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary_raw": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where [&#8230;]",
+      "published": "2026-12-12T11:00:00-05:00",
+      "summary_th": "อเล็กซ์ ริธา หรือที่รู้จักในชื่อ Boys Noize เล่าถึงความหลงใหลในเทคโนโลยี พร้อมเดินสายทัวร์คอนเสิร์ตกับวง Nine Inch Nails และโปรโมทอัลบั้มเดี่ยวชุดที่หก 7llvsion"
+    }
+  ]
+}
