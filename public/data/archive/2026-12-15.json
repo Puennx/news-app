@@ -1,0 +1,421 @@
+{
+  "updated_at": "2026-12-15T19:08:12.078106+00:00",
+  "date": "2026-12-15",
+  "count": 46,
+  "items": [
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "summary_raw": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "published": "2026-12-15T18:49:20+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Oracle pops 10% as analysts applaud earnings momentum",
+      "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "summary_raw": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
+      "published": "2026-12-15T18:30:16+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "summary_raw": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "published": "2026-12-15T18:22:44+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "summary_raw": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+      "published": "2026-12-15T18:04:42+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "link": "https://news.ycombinator.com/item?id=50908326",
+      "summary_raw": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their ",
+      "published": "2026-12-15T18:02:09+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary_raw": "",
+      "published": "2026-12-15T18:00:53+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "summary_raw": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "published": "2026-12-15T18:00:31+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Architecture and design groups ask New York state to support AI transparency",
+      "link": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york/",
+      "summary_raw": "A group of organisations, including the American Institute of Graphic Arts and Architectural Workers United, have signed a petition asking New York governor Kathy Hochul to ratify a series of legislation regarding AI in the state. The post Architecture and design groups ask New York state to support AI transparency appeared first on Dezeen .",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+      "summary_raw": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+      "published": "2026-12-15T17:39:31+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "summary_raw": "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 59 # Comments: 17",
+      "published": "2026-12-15T17:26:23+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Stellantis to Pause Production at Nine North American Plants",
+      "link": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+      "summary_raw": "Article URL: https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html Comments URL: https://news.ycombinator.com/item?id=50907738 Points: 41 # Comments: 38",
+      "published": "2026-12-15T17:23:50+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "link": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "summary_raw": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/ Comments URL: https://news.ycombinator.com/item?id=50907564 Points: 16 # Comments: 9",
+      "published": "2026-12-15T17:11:48+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "summary_raw": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+      "published": "2026-12-15T17:03:32+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "The economy isn't doing Main Street many favors",
+      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "summary_raw": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "published": "2026-12-15T17:00:32+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "summary_raw": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+      "published": "2026-12-15T16:54:45+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "designboom unpacked 2026: the stories, objects and ideas you loved most",
+      "link": "https://www.designboom.com/design/designboom-unpacked-2026-stories-objects-ideas/",
+      "summary_raw": "from glowing shellac sculptures and playable wooden objects to architectural landmarks and unexpected playlists, we look back at the stories that captured our audience’s attention in 2026. The post designboom unpacked 2026: the stories, objects and ideas you loved most appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-15T16:45:41+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "link": "https://kybersql.com/whitepaper",
+      "summary_raw": "Article URL: https://kybersql.com/whitepaper Comments URL: https://news.ycombinator.com/item?id=50907117 Points: 20 # Comments: 3",
+      "published": "2026-12-15T16:42:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary_raw": "",
+      "published": "2026-12-15T15:47:52+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "summary_raw": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "published": "2026-12-15T15:33:28+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary_raw": "",
+      "published": "2026-12-15T15:13:08+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary_raw": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "published": "2026-12-15T15:11:14+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
+      "link": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper/",
+      "summary_raw": "Architecture studio Pelli Clarke &#038; Partners has completed The 74, a residential skyscraper in Manhattan's Upper East Side with a terracotta rainscreen facade that expands as it rises to match the city's differing urban scales. The post Pelli Clarke &amp; Partners gives contemporary take on old New York with terracotta-clad skyscraper appeared first on Dezeen .",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "summary_raw": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led [&#8230;]",
+      "published": "2026-12-15T14:00:00-05:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary_raw": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
+      "published": "2026-12-15T14:00:00-05:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary_raw": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published": "2026-12-15T14:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Muse AI now has a Windows app",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "summary_raw": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
+      "published": "2026-12-15T13:46:25-05:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "summary_raw": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
+      "published": "2026-12-15T13:12:17-05:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary_raw": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "published": "2026-12-15T12:41:58+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
+      "link": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+      "summary_raw": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refurbished edition [&#8230;]",
+      "published": "2026-12-15T12:36:09-05:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "summary_raw": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "published": "2026-12-15T12:24:20+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary_raw": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "published": "2026-12-15T12:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "เศรษฐกิจไม่ดี คนระวังใช้เงินมากขึ้น แล้ว BMW ครองส่วนแบ่งตลาดรถหรูพรีเมียม รักษาแชมป์ 6 ปีซ้อนได้อย่างไร",
+      "link": "https://brandinside.asia/bmw-extends-thai-luxury-auto-lead-for-6th-year-with-over-41-share/",
+      "summary_raw": "BMW ยังครองตำแหน่งผู้นำตลาดต่อเนื่องเป็นปีที่ 6 ด้วยส่วนแบ่งตลาดมากกว่า 41% ในช่วง 10 เดือนแรกของปี สะท้อนความแข็งแกร่งของแบรนด์เยอรมัน ท่ามกลางการแข่งขันที่เข้มข้น และปัจจัยเศรษฐกิจที่กดดันกำลังซื้อ The post เศรษฐกิจไม่ดี คนระวังใช้เงินมากขึ้น แล้ว BMW ครองส่วนแบ่งตลาดรถหรูพรีเมียม รักษาแชมป์ 6 ปีซ้อนได้อย่างไร first appeared on Brand Inside .",
+      "published": "2026-12-15T11:57:58+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "the table is a world: how the ordinary becomes extraordinary through ritual",
+      "link": "https://www.designboom.com/editorials/altars-and-appetites-design-rituals-human-desire/",
+      "summary_raw": "introducing altars &#038; appetites, a new designboom chapter that takes us from salvador dalí’s edible furniture to the domestic worlds of david chipperfield, exploring our appetite for much more than food. The post the table is a world: how the ordinary becomes extraordinary through ritual appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-15T11:46:20+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
+      "link": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration/",
+      "summary_raw": "German studio The Love Triangle has overhauled Dubai's Al Fahidi Fort museum, the city's oldest standing building, adding subterranean galleries crowned with a pool of water. The post Dubai&#039;s oldest standing building reopens after &quot;almost invisible&quot; restoration appeared first on Dezeen .",
+      "published": "2026-12-15T11:30:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "Tetra Pak ปลดล็อก SME ไทย ดันผลิตภัณฑ์มะพร้าว สู่ส่งออกระดับโลกด้วยศูนย์ Product Development Centre",
+      "link": "https://brandinside.asia/tetra-pak-product-development-centre/",
+      "summary_raw": "Tetra Pak ต่อยอดมะพร้าวไทยผ่านศูนย์ PDC ปลดล็อกให้ SME ไทย เปลี่ยนน้ำมะพร้าวหรือกระทิธรรมดา มาเป็นผลิตภัณฑ์พรีเมียมที่พร้อมสู่ตลาดโลก The post Tetra Pak ปลดล็อก SME ไทย ดันผลิตภัณฑ์มะพร้าว สู่ส่งออกระดับโลกด้วยศูนย์ Product Development Centre first appeared on Brand Inside .",
+      "published": "2026-12-15T11:19:13+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "from miami to seoul, KCDF connects contemporary korean craft and the culture of collecting with broader audiences",
+      "link": "https://www.designboom.com/design/kcdf-contemporary-korean-craft-culture-of-collecting/",
+      "summary_raw": "connecting design miami 2026 with craft trend fair in seoul, two december exhibitions reveal how contemporary korean makers bridge their domestic craft industry and collectible design. The post from miami to seoul, KCDF connects contemporary korean craft and the culture of collecting with broader audiences appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-15T11:00:54+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
+      "link": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
+      "summary_raw": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the recently opened Apple Music Hall in Battersea Power Station. The post &quot;There’s no end in sight for iPhone&quot; Apple CEO tells Dezeen in exclusive interview appeared first on Dezeen .",
+      "published": "2026-12-15T11:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Institutional European buildings star in first major redesign of Euro banknotes",
+      "link": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+      "summary_raw": "High-rises by Coop Himmelb(l)au and Dominique Perrault are among six buildings featured on the revamped Euro banknotes, unveiled yesterday by the European Central Bank. The post Institutional European buildings star in first major redesign of Euro banknotes appeared first on Dezeen .",
+      "published": "2026-12-15T10:45:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "an appetite for empty plates: when ceramic tableware becomes collectible design",
+      "link": "https://www.designboom.com/design/ceramic-plates-tableware-collectible-design/",
+      "summary_raw": "from dining rituals to artistic expression, the ceramic plate transcends its utilitarian origins, revealing how everyday objects can become instruments of sensory pleasure, cultural identity and contemplation. The post an appetite for empty plates: when ceramic tableware becomes collectible design appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-15T10:13:09+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "lydia xynogala traces the architecture and politics of healing in greece’s thermal baths",
+      "link": "https://www.designboom.com/architecture/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview/",
+      "summary_raw": "before wellness became a luxury, greece’s thermal baths offered another model of healing, one rooted in public infrastructure, natural resources and the idea that access to care should belong to everyone. The post lydia xynogala traces the architecture and politics of healing in greece’s thermal baths appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-15T09:15:59+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ทำ SEO อย่างไรให้เว็บไซต์และชื่อแบรนด์ติดในคำตอบของ AI แต่ละตัว",
+      "link": "https://brandinside.asia/ai-search-seo/",
+      "summary_raw": "ทำ SEO อย่างไรให้ติด AI? รวมวิธีเพิ่มโอกาสให้เว็บไซต์ปรากฏในคำตอบของ ChatGPT, Gemini และ Google AI Overview ให้เว็บไซต์พร้อมรองรับยุค AI Search The post ทำ SEO อย่างไรให้เว็บไซต์และชื่อแบรนด์ติดในคำตอบของ AI แต่ละตัว first appeared on Brand Inside .",
+      "published": "2026-12-15T07:15:13+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "JINS ร้านแว่นดังจากญี่ปุ่น กำลังจะมาเปิดที่ไทยปีหน้า! หลังจากไปมาแล้ว 8 ประเทศทั่วโลกจุดเด่น ราคาเข้าถึงง่าย รวมกรอบ+เลนส์ ตัดเร็วได้ไวใน 30 นาที",
+      "link": "https://brandinside.asia/jins-eyewear-launch-in-thailand-2027/",
+      "summary_raw": "‘JINS’ คือแบรนด์แว่นตาชั้นนำจากญี่ปุ่น ซึ่งข่าวดีคือ เราไม่ต้องเดินทางไกลเพื่อตัดแว่นอีกต่อไป เพราะ ‘กลุ่มเซ็นทรัล’ กำลังจะนำแบรนด์นี้มาเปิดที่ไทยในปี 2027 The post JINS ร้านแว่นดังจากญี่ปุ่น กำลังจะมาเปิดที่ไทยปีหน้า! หลังจากไปมาแล้ว 8 ประเทศทั่วโลกจุดเด่น ราคาเข้าถึงง่าย รวมกรอบ+เลนส์ ตัดเร็วได้ไวใน 30 นาที first appeared on Brand Inside .",
+      "published": "2026-12-15T07:11:11+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "น้ำมันแต่ละปั๊มต่างกันอย่างไร? ถอดรหัสกลยุทธ์ 90 ปี คาลเท็กซ์ กับเทคโนโลยี “เทครอน”",
+      "link": "https://brandinside.asia/caltex-90-years-techron/",
+      "summary_raw": "สำหรับผู้ขับขี่ทั่วไป การเลี้ยวรถเข้าสถานีบริการน้ำมันคือกิจวัตรที่เกิดขึ้นทุกสัปดาห์ และเมื่อมองจากภายนอก น้ำมันที่ไหลผ่านหัวจ่ายเข้าสู่ถังของแต่ละแบรนด์ก็ดูไม่แตกต่างกัน ทำให้คนส่วนใหญ่ตัดสินใจเลือกเติมน้ำมันจากความสะดวก โปรโมชัน หรือราคาเป็นหลัก แต่ในความเป็นจริง สิ่งที่กำหนดว่าเครื่องยนต์จะทำงานได้เต็มสมรรถนะหรือไม่ และน้ำมันหนึ่งถังจะพาเราเดินทางไปได้ไกลแค่ไหน ไม่ได้ขึ้นอยู่กับชนิดของน้ำมันหรือค่าออกเทนเพียงอย่างเดียว แต่อยู่ที่เทคโนโลยีที่ผสมอยู่ “ข้างใน” เนื้อน้ำมัน และนี่คือโจทย์สำคัญที่",
+      "published": "2026-12-15T04:00:35+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "summary_raw": "",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "summary_raw": "",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary_th": ""
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "summary_raw": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "published": "2026-12-14T23:51:05+00:00",
+      "summary_th": ""
+    }
+  ]
+}
