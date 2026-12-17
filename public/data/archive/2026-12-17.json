@@ -1,0 +1,358 @@
+{
+  "updated_at": "2026-12-17T05:21:25.976301+00:00",
+  "date": "2026-12-17",
+  "count": 39,
+  "items": [
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "summary_raw": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "published": "2026-12-17T05:07:40+00:00",
+      "summary_th": "ธุรกิจขนาดเล็กจำนวนมากหันมาใช้ตลาดการคาดการณ์ (Prediction Markets) เพื่อบริหารความเสี่ยงในการดำเนินงาน แม้จะมีข้อจำกัดเรื่องสภาพคล่องและส่วนต่างราคาอยู่บ้างก็ตาม"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary_raw": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "published": "2026-12-17T04:53:24+00:00",
+      "summary_th": "ผู้ร่วมก่อตั้งสตาร์ตอัปวิดีโอ AI อย่าง Higgsfield เผยถึงปัจจัยเบื้องหลังการเติบโตอย่างรวดเร็ว และกลยุทธ์สำคัญในการรักษาความได้เปรียบเหนือคู่แข่งในตลาดเทคโนโลยีปัญญาประดิษฐ์"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "Netflix สร้างซีรีส์ไทย 1 เรื่อง สร้างงานทะลุ 4,300 ตำแหน่ง ‘เพลิงพระนาง’ ทำเงินสะพัด 240 ล้านบาท",
+      "link": "https://brandinside.asia/netflixs-empress-of-flames-boosts-thai-local-economy-by-240m-baht/",
+      "summary_raw": "เพลิงพระนาง ซีรีส์ Netflix ที่ร่วมผลิตกับ กันตนา โมชั่น พิคเจอร์ส สร้างมูลค่าเศรษฐกิจ 240 ล้านบาท จ้างงานกว่า 4,300 คน และธุรกิจท้องถิ่น 100 แห่งทั่วไทย The post Netflix สร้างซีรีส์ไทย 1 เรื่อง สร้างงานทะลุ 4,300 ตำแหน่ง ‘เพลิงพระนาง’ ทำเงินสะพัด 240 ล้านบาท first appeared on Brand Inside .",
+      "published": "2026-12-17T04:24:26+00:00",
+      "summary_th": "ซีรีส์ไทยเรื่อง 'เพลิงพระนาง' จาก Netflix ที่ร่วมมือกับ กันตนา โมชั่น พิคเจอร์ส สร้างมูลค่าทางเศรษฐกิจถึง 240 ล้านบาท พร้อมสร้างการจ้างงานกว่า 4,300 ตำแหน่งทั่วประเทศ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary_raw": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 32 # Comments: 3",
+      "published": "2026-12-17T01:49:38+00:00",
+      "summary_th": "นักโบราณคดีพบว่าโครงกระดูกหญิงสาวที่ถูกฝังในฝรั่งเศสเมื่อ 23,000 ปีที่แล้ว มีดีเอ็นเอจากไซบีเรีย ซึ่งเป็นหลักฐานยืนยันถึงการติดต่อสื่อสารระยะไกลกันตั้งแต่ยุคน้ำแข็ง"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "summary_raw": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "published": "2026-12-17T01:34:16+00:00",
+      "summary_th": "เจ้าหน้าที่สหรัฐฯ และเกาหลีใต้ออกมาปฏิเสธรายงานข่าวของ Financial Times ที่ระบุว่าสหรัฐฯ เคยพยายามถือหุ้น 15% ในบริษัท Samsung Electronics ก่อนการประชุมสุดยอดในเดือนสิงหาคม 2025"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary_raw": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 94 # Comments: 12",
+      "published": "2026-12-17T01:12:08+00:00",
+      "summary_th": "ระบบจัดการเชื่อมต่อฐานข้อมูล PgBouncer ออกเวอร์ชัน 1.26.2 เพื่อแก้ไขช่องโหว่ความปลอดภัย 10 รายการ รวมถึงปัญหาการล็อกอินด้วยรหัสผ่าน 'MD5'"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary_raw": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "published": "2026-12-17T01:09:22+00:00",
+      "summary_th": "ผู้ใช้งานเอเจนต์ Muse ของ Meta สามารถสร้างรูปภาพและวิดีโอ พร้อมทั้งแชร์ลงบนแอปพลิเคชันโซเชียลมีเดียต่างๆ ของบริษัทได้แล้ว ท่ามกลางกระแสความกังวลเรื่องคอนเทนต์ AI ล้นหลามในช่วงวันหยุด"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "summary_raw": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "published": "2026-12-17T00:52:38+00:00",
+      "summary_th": "วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายแบนการนำเข้ารถยนต์และเทคโนโลยีที่เชื่อมต่ออินเทอร์เน็ตจากจีนและชาติต่างชาติที่เป็นปฏิปักษ์ ไปจนถึงปี 2042 เป็นอย่างน้อย"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary_raw": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "published": "2026-12-17T00:21:58+00:00",
+      "summary_th": "อดีตนักวิจัยด้าน AI ของ OpenAI และ Anthropic ยื่นคำให้การระบุว่า แรงกดดันทางธุรกิจและผลประโยชน์ทางการเงิน อาจทำให้บริษัททั้งสองลดมาตรฐานความปลอดภัยลงเพื่อแข่งขันในตลาด"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary_raw": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 230 # Comments: 74",
+      "published": "2026-12-17T00:04:32+00:00",
+      "summary_th": "นักวิจัยพบช่องโหว่การยกระดับสิทธิ์ (Privilege Escalation) บนเคอร์เนล Linux ทุกเวอร์ชันตั้งแต่ v4.20 เป็นต้นไป ซึ่งกระทบต่อความปลอดภัยของระบบอย่างกว้างขวาง"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "summary_raw": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "published": "2026-12-17T00:01:01+00:00",
+      "summary_th": "ตลาดการเงินคาดการณ์ว่าธนาคารกลางยุโรปและธนาคารกลางอังกฤษจะปรับขึ้นอัตราดอกเบี้ย 0.25% สู่ระดับ 2.75% และ 4.25% ตามลำดับ เพื่อให้สอดคล้องกับทิศทางของธนาคารกลางสหรัฐฯ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "summary_raw": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 58 # Comments: 5",
+      "published": "2026-12-16T23:45:36+00:00",
+      "summary_th": "นักวิทยาศาสตร์จากมหาวิทยาลัยโคโลราโดค้นพบสัตว์เลี้ยงลูกด้วยนมบนบกชนิดใหม่ในสหรัฐฯ เป็นครั้งแรกในรอบ 8 ทศวรรษ นับเป็นการค้นพบทางชีววิทยาครั้งสำคัญ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "summary_raw": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
+      "published": "2026-12-16T23:44:46+00:00",
+      "summary_th": "แคนาดาผ่านกฎหมาย Bill C-22 ที่อนุญาตให้รัฐบาลออกคำสั่งให้แอปพลิเคชันและอุปกรณ์ดิจิทัลสร้างเครื่องมือสอดแนมผู้ใช้งานโดยไม่ต้องขอหมายศาล ทำให้บริษัทเทคโนโลยีหลายแห่งเตรียมถอนตัว"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "summary_raw": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "published": "2026-12-16T22:44:02+00:00",
+      "summary_th": "ภาคการธนาคารเผชิญภาวะตลาดหมีหลังจากกองทุน ETF กลุ่มธนาคารร่วงติดต่อกัน 12 Session ท่ามกลางความกังวลเรื่องเส้นอัตราผลตอบแทนพันธบัตรและปัญหาความปลอดภัยทางไซเบอร์"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary_raw": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "published": "2026-12-16T22:01:11+00:00",
+      "summary_th": "Google เปิดตัว Titanium โมเดิร์นไซเบอร์ซีเคียวริตี้รุ่นแรกของบริษัท ซึ่งมีความสามารถสูงและช่วยให้นักวิจัยค้นพบช่องโหว่ Zero-day ในระบบสำคัญระดับวิกฤตได้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "TOP 10 exhibitions of 2026",
+      "link": "https://www.designboom.com/art/top-10-exhibitions-2026/",
+      "summary_raw": "from do ho suh’s exploration of home and migration to carsten höller’s parallel exhibition worlds, these ten shows bring together artists and ideas that shaped the cultural landscape of 2026. The post TOP 10 exhibitions of 2026 appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-16T21:35:34+00:00",
+      "summary_th": "การรวบรวม 10 นิทรรศการยอดเยี่ยมแห่งปี 2026 ตั้งแต่ผลงานสำรวจเรื่องบ้านและการย้ายถิ่นฐานของ Do Ho Suh ไปจนถึงโลกคู่ขนานของ Carsten Höller ซึ่งกำหนดทิศทางภูมิทัศน์วัฒนธรรมในปีนี้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+      "link": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+      "summary_raw": "shigeru ban returns to centre pompidou-metz with a self-designed retrospective framed by a monumental colonnade of cardboard tubes. The post inside shigeru ban&#8217;s self-designed retrospective at his own museum in france appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-16T21:35:20+00:00",
+      "summary_th": "สถาปัตยกรรม Shigeru Ban กลับมาจัดนิทรรศการย้อนหลังที่ออกแบบด้วยตนเอง ณ พิพิธภัณฑ์ Centre Pompidou-Metz ในประเทศฝรั่งเศส โดยมีโครงสร้างเสากระดาษอัดแน่นเป็นเอกลักษณ์"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "the perfect prefab house? this 102-year-old greek architect takes on the challenge",
+      "link": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
+      "summary_raw": "at 102, greek modernist architect nicos valsamakis presents a modular steel housing system at the architect show 2026 in athens, challenging conventional notions of prefabricated living. The post the perfect prefab house? this 102-year-old greek architect takes on the challenge appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-16T20:58:10+00:00",
+      "summary_th": "สถาปนิกโมเดิร์นนิสต์ชาวกรีกวัย 102 ปี Nicos Valsamakis นำเสนอระบบบ้านพักอาศัยโมดูลาร์เหล็ก ในงาน The Architect Show 2026 ที่เอเธนส์ เพื่อท้าทายแนวคิดเดิมๆ ของบ้านสำเร็จรูป"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary_raw": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "published": "2026-12-16T20:48:54+00:00",
+      "summary_th": "อัยการสูงสุดจาก 4 รัฐในสหรัฐฯ เลือกใช้กฎหมายความประมาทเลินเล่อและเหตุเดือดร้อนรำคาญที่มีอยู่เดิม เพื่อยับยั้งการพัฒนา Frontier AI ที่อาจเป็นอันตราย โดยไม่ต้องรอให้สภากออกกฎหมายใหม่"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary_raw": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "published": "2026-12-16T19:46:55+00:00",
+      "summary_th": "LG ออกมาชี้แจงกรณีที่เฟิร์มแวร์ของโทรทัศน์ระบุชื่อเว็บไซต์รีวิว RTINGS โดยยืนยันว่าเป็นการปรับแต่งประสิทธิภาพให้เหมาะสมกับการทดสอบ ไม่ใช่สำหรับการใช้งานจริงทั่วไป"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+      "summary_raw": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+      "published": "2026-12-16T19:42:05+00:00",
+      "summary_th": "บริษัท Micron ประสบความสำเร็จครั้งใหญ่ในการทำข้อตกลงจัดหาหน่วยความจำให้กับ Apple ส่งผลให้ราคาหุ้นพุ่งสูงขึ้น โดยต้องรอลุ้นผลประกอบการในวันพฤหัสบดีนี้ว่าจะเติบโตต่อเนื่องหรือไม่"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
+      "link": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
+      "summary_raw": "jaehong jeon’s project pairs powder-blue breakfast ensemble with discreet app tracking to record health metrics between clinical visits. The post lamp and stool disguise pill dispenser and body monitor for people on daily medication appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-16T19:10:14+00:00",
+      "summary_th": "ผลงานออกแบบของ Jaehong Jeon ผสมผสานชุดอุปกรณ์รับประทานอาหารเช้าสีฟ้าพาสเทลเข้ากับแอปพลิเคชันติดตามสุขภาพ เพื่อช่วยเตือนความจำและบันทึกข้อมูลการใช้ยาประจำวันของผู้ป่วย"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Five products by Molo listed on Dezeen Showroom",
+      "link": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting/",
+      "summary_raw": "Canadian design studio Molo has listed five flexible, creative products from its innovative Soft collection on Dezeen Showroom. The post Five products by Molo listed on Dezeen Showroom appeared first on Dezeen .",
+      "published": "2026-12-16T19:00:00+00:00",
+      "summary_th": "สตูดิโอดีไซน์สัญชาติแคนาดา Molo นำเสนอผลิตภัณฑ์ยืดหยุ่นและสร้างสรรค์ 5 รายการจากคอลเลกชัน Soft บนแพลตฟอร์ม Dezeen Showroom เพื่อจัดแสดงงานออกแบบนวัตกรรมสุดล้ำสมัย"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary_raw": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "published": "2026-12-16T18:47:34+00:00",
+      "summary_th": "บริษัทเทคโนโลยีสหรัฐฯ พบว่ารัสเซียใช้เครื่องมือ AI และโซเชียลมีเดียของซิลิคอนแวลลีย์ เป็นช่องทางในการหลอกล่อชาวต่างชาติให้เดินทางไปร่วมรบในยูเครน"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Multi-tone masonry lends \"illusion of lightness\" to Bard College student dormitories",
+      "link": "https://www.dezeen.com/2026/12/16/kpf-civilian-bard-dormitories-new-york/",
+      "summary_raw": "KPF and Civilian have completed a five-building complex at Bard College in Upstate New York, using different colours and configurations of brick to create a sense of lightness. The post Multi-tone masonry lends &quot;illusion of lightness&quot; to Bard College student dormitories appeared first on Dezeen .",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary_th": "สำนักงานสถาปัตยกรรม KPF และ Civilian ร่วมกันสร้างคอมเพล็กซ์หอพักนักศึกษา 5 อาคารที่ Bard College ในนิวยอร์ก โดยใช้อิฐหลากหลายสีสันและรูปแบบเพื่อสร้างความรู้สึกโปร่งเบาให้กับตัวอาคาร"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary_raw": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "published": "2026-12-16T17:49:10+00:00",
+      "summary_th": "Google ยอมตกลงตามข้อเรียกร้องของกลุ่มผู้ปกครองและสำนักงานคณะกรรมการการค้าแห่งสหรัฐฯ (FTC) ยุติการใช้ระบบค้นหาด้วย AI ในโรงเรียน ซึ่งทำให้บริษัทสูญเสียรายได้กว่า 1 พันล้านดอลลาร์"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary_raw": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]",
+      "published": "2026-12-16T15:30:00-05:00",
+      "summary_th": "พาวเวอร์แบงก์ขนาดกะทัดรัด 45W รุ่น Baseus PicoGo AR11 พร้อมสายชาร์จในตัว จัดโปรโมชันลดราคาเหลือเพียง 30 ดอลลาร์ บน Amazon ถึงวันที่ 31 ธันวาคมนี้"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "summary_raw": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
+      "published": "2026-12-16T15:21:56-05:00",
+      "summary_th": "รายงานจาก Bloomberg ระบุว่าแว่นตา Apple Vision Pro ขาดสต็อกในร้านค้าเกือบทุกแห่งของสหรัฐฯ สัญญาณบ่งชี้ว่า Apple อาจกำลังลดกำลังการผลิตและหันไปโฟกัสแว่นตาอัจฉริยะแทน"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary_raw": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "published": "2026-12-16T15:14:56+00:00",
+      "summary_th": "ทางการจีนระบุว่า โดนัลด์ ทรัมป์ และสี จิ้นผิง บรรลุข้อตกลงร่วมมือด้านเซมิคอนดักเตอร์ โดยประธานาธิบดีสหรัฐฯ เสนอที่จะส่งออกเซมิคอนดักเตอร์เพิ่มขึ้นท่ามกลางข้อกังวลเรื่อง Nvidia"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "summary_raw": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]",
+      "published": "2026-12-16T15:06:29-05:00",
+      "summary_th": "Amazon เพิ่มฟีเจอร์ผู้ช่วยอัจฉริยะ Alexa ลงในแอปพลิเคชัน Amazon Photos บนมือถือ ช่วยให้ผู้ใช้งานสามารถค้นหารูปภาพเฉพาะเจาะจงในคลังได้อย่างรวดเร็วโดยไม่ต้องเลื่อนหาทีละภาพ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "summary_raw": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things [&#8230;]",
+      "published": "2026-12-16T14:45:40-05:00",
+      "summary_th": "ภาพยนตร์หรือคอมมิคชุด Avengers: Doomsday สะท้อนปัญหาความจำเจของเรื่องราวซูเปอร์ฮีโร่สมัยใหม่ ที่ตัวละครมักไม่ค่อยเปลี่ยนแปลงและต้องวนเวียนต่อสู้กับรูปแบบเดิมซ้ำๆ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "summary_raw": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "published": "2026-12-16T14:43:16+00:00",
+      "summary_th": "กระแสการลงทุนในอุตสาหกรรมอวกาศหันไปสู่กิจการด้านการทหารกันมากขึ้น ยกเว้นสตาร์ตอัปด้านอวกาศรายหนึ่งที่ยังคงมุ่งเน้นภารกิจสำรวจห้วงอวกาศลึกเพื่อสร้างธุรกิจที่ทำกำไรได้"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "summary_raw": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "published": "2026-12-16T13:52:39+00:00",
+      "summary_th": "บริษัท UnitedHealth ประกาศปรับโครงสร้างหน่วยธุรกิจ PBM ให้เป็นหน่วยงานอิสระ พร้อมทั้งเปิดเผยคาดการณ์ผลประกอบการปี 2027 ออกมาในทิศทางที่หลากหลาย"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "summary_raw": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of [&#8230;]",
+      "published": "2026-12-16T13:31:40-05:00",
+      "summary_th": "รีวิวการทดสอบเคสกันรอยหลายรูปแบบสำหรับเครื่องเล่นเกม Switch 2 ซึ่งช่วยป้องกันรอยขีดข่วนและเพิ่มความอุ่นใจในการพกพาใช้งานนอกสถานที่แม้จะทำให้ดีไซน์เดิมเปลี่ยนไปบ้าง"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary_raw": "",
+      "published": "2026-12-16T12:20:44+00:00",
+      "summary_th": "รายงานชุดบันทึกข้อความจาก Hugging Face ที่รวบรวมข้อมูลและประเด็นสำคัญในแวดวงปัญญาประดิษฐ์และการพัฒนาเทคโนโลยีโอเพนซอร์ส"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
+      "link": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
+      "summary_raw": "the street artist shares a new work on instagram, captioned ‘the office party’, confirming a mural that appeared in newport last month. The post banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-16T11:57:48+00:00",
+      "summary_th": "ศิลปินแนวสตรีทอาร์ตชื่อดัง Banksy เผยแพร่ผลงานภาพวาดฝาผนังชิ้นใหม่ผ่านอินสตาแกรมในชื่อ 'The Office Party' ซึ่งเป็นภาพลูกโป่งหน้ายิ้มสีเหลืองยักษ์ลอยอยู่เหนือกำแพงเมืองซากปรักหักพังในนิวพอร์ต"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters",
+      "link": "https://www.dezeen.com/2026/12/16/housing-on-the-marshes-ofis-architects/",
+      "summary_raw": "A white-steel frame supporting balconies and large plant pots wraps the blocks of Housing on the Marshes, a residential development in Ljubljana by Slovenian studio OFIS Arhitekti. The post OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters appeared first on Dezeen .",
+      "published": "2026-12-16T11:30:00+00:00",
+      "summary_th": "OFIS Arhitekti สตูดิโอออกแบบจากสโลวีเนีย ออกแบบโครงการที่อยู่อาศัย Housing on the Marshes ในกรุงลูบลิยานา โดดเด่นด้วยโครงสร้างเหล็กสีขาวรองรับระเบียงและกระถางต้นไม้ขนาดใหญ่รอบอาคาร"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
+      "link": "https://www.dezeen.com/2026/12/16/playing-gta-vi-has-made-me-think-more-inquisitively-about-how-i-move-through-my-own-city/",
+      "summary_raw": "By recreating Miami in such incredible detail, GTA VI reminds us about the joy and richness of exploring cities in real life, writes Cajsa Carlson. The post &quot;Playing GTA VI has made me think more inquisitively about how I move through my own city&quot; appeared first on Dezeen .",
+      "published": "2026-12-16T11:00:00+00:00",
+      "summary_th": "การเล่นเกม GTA VI ที่จำลองเมืองไมอามีออกมาได้อย่างสมจริง ช่วยจุดประกายให้ผู้เล่นหันมาใส่ใจและสนุกสนานกับการสำรวจเมืองในชีวิตจริงมากยิ่งขึ้นผ่านมุมมองที่ลึกซึ้งกว่าเดิม"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "The top 10 skyscrapers of 2026",
+      "link": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/",
+      "summary_raw": "Continuing our review of 2026, we take a look at 10 skyscrapers completed this year that stand head and shoulders above the rest. The post The top 10 skyscrapers of 2026 appeared first on Dezeen .",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary_th": "การจัดอันดับ 10 ตึกระฟ้าที่ดีที่สุดประจำปี 2026 โดยรวบรวมตึกระฟ้าที่สร้างแล้วเสร็จในปีนี้และมีความโดดเด่นเหนืออาคารอื่นๆ ทั้งในด้านสถาปัตยกรรมและการออกแบบ"
+    }
+  ]
+}
