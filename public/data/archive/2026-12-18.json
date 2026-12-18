@@ -1,0 +1,412 @@
+{
+  "updated_at": "2026-12-18T04:43:11.592739+00:00",
+  "date": "2026-12-18",
+  "count": 45,
+  "items": [
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "summary_raw": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "published": "2026-12-18T03:58:03+00:00",
+      "summary_th": "ญี่ปุ่นปรับขึ้นอัตราดอกเบี้ยนโยบายสู่ระดับสูงสุดในรอบ 31 ปี หลังอัตราเงินเฟ้อพื้นฐานพุ่งแตะระดับสูงสุดในรอบหนึ่งปี โดยเงินเฟ้อทั่วไปอยู่ที่ 2.5%"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "summary_raw": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0",
+      "published": "2026-12-18T02:53:49+00:00",
+      "summary_th": "บทความวิชาการนำเสนอการตรวจสอบความปลอดภัยของแอปพลิเคชัน Signal อย่างเป็นทางการในระดับรหัสเครื่อง (Machine-code level)"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "poh sin studio’s radial steel-and-acrylic dome bathes visitors in prismatic light in malaysia",
+      "link": "https://www.designboom.com/art/poh-sin-studio-radial-steel-acrylic-dome-prismatic-light-malaysia-first-light-pamela-tan/",
+      "summary_raw": "first light pairs a skeletal white steel frame with iridescent acrylic panels that split light into shifting color inside a central dome. The post poh sin studio’s radial steel-and-acrylic dome bathes visitors in prismatic light in malaysia appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-18T02:45:45+00:00",
+      "summary_th": "Poh sin studio ออกแบบโดมทรงรัศมีโครงสร้างเหล็กสีขาวและแผงอะคริลิกเหลือบสีในมาเลเซีย เพื่อสร้างแสงปริซึมหลากสีสันที่เปลี่ยนแปลงไปเมื่อผู้เข้าชมเดินเข้าไปสัมผัสภายในโดม"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "summary_raw": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "published": "2026-12-18T01:48:52+00:00",
+      "summary_th": "หุ้น Micron ร่วงลงมากกว่า 6% ในช่วงซื้อขายนอกเวลาทำการ แม้ว่าบริษัทจะรายงานผลประกอบการและรายได้ไตรมาสล่าสุดที่เติบโตสูงกว่าที่นักวิเคราะห์คาดการณ์ไว้มากก็ตาม"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary_raw": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "published": "2026-12-18T01:32:25+00:00",
+      "summary_th": "บริษัท Thinking Machines ของ Mira Murati เปิดตัวโมเดล AI แบบเรียลไทม์ในรูปแบบพรีวิวจำกัด หลังจากเคยเปิดตัวครั้งแรกไปเมื่อราวเจ็ดเดือนก่อน ถือเป็นความสำเร็จสำคัญท่ามกลางปีที่ยากลำบาก"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary_raw": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "published": "2026-12-18T01:02:00+00:00",
+      "summary_th": "ระบบนิเวศสตาร์ทอัพด้าน Deep Tech ของอินเดียเผชิญความท้าทาย หลังจำนวนสตาร์ทอัพที่สามารถระดมทุนรอบแรกได้ลดลงถึง 53% ในปี 2026 ท่ามกลางความเสี่ยงที่นักลงทุนระมัดระวังมากขึ้น"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "summary_raw": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 90 # Comments: 70",
+      "published": "2026-12-18T00:33:39+00:00",
+      "summary_th": "รายงาน Mathocalypse Tracker ติดตามและวิเคราะห์สถานการณ์ความท้าทายด้านคณิตศาสตร์และผลกระทบต่อความปลอดภัยทางไซเบอร์และ AI"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "summary_raw": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
+      "published": "2026-12-18T00:32:18+00:00",
+      "summary_th": "บล็อกโพสต์เปิดตัว Π1 โครงการพัฒนาขอบเขตความสามารถด้านความเป็นอิสระทางกายภาพ (Physical Autonomy) ของระบบอัตโนมัติ"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "summary_raw": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "published": "2026-12-17T23:21:06+00:00",
+      "summary_th": "Micron รายงานผลประกอบการไตรมาสล่าสุดที่สูงกว่าคาดการณ์ โดยรายได้เติบโตมากกว่าสี่เท่าจากอุปสงค์ AI และราคาหน่วยความจำที่สูงขึ้น แม้ราคาหุ้นจะร่วงลงในภายหลัง"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "summary_raw": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+      "published": "2026-12-17T23:15:12+00:00",
+      "summary_th": "สำนักงานคณะกรรมการอาหารและยา (FDA) สหรัฐฯ อนุมัติยาลดความอ้วนรุ่นใหม่ Glemway ของ Novo Nordisk ซึ่งผสานสาร GLP-1 เข้ากับสารออกฤทธิ์ทางวิถีอะไมลินเป็นครั้งแรก"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary_raw": "",
+      "published": "2026-12-17T22:51:03+00:00",
+      "summary_th": "บทความทางเทคนิคเกี่ยวกับการปรับแต่งโมเดล NVIDIA Nemotron 3.5 สำหรับการตัดสินใจส่งต่อการทำงานระหว่างเอเจนต์ AI"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "link": "https://github.com/FedNazar/KittenRed",
+      "summary_raw": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 59 # Comments: 16",
+      "published": "2026-12-17T22:46:15+00:00",
+      "summary_th": "โปรเจกต์โอเพนซอร์ส Kitten Red บน GitHub นำเสนออัลกอริทึมการบีบอัดข้อมูลที่มีอัตราส่วนใกล้เคียง zlib -9 แต่มีความเร็วในการถอดรหัสเทียบเท่า LZ4"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "summary_raw": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 54 # Comments: 7",
+      "published": "2026-12-17T22:30:17+00:00",
+      "summary_th": "เผยแพร่ปลั๊กอิน DeepSeek Harness บนเว็บส่วนตัว รองรับการทำงานแบบ Kanban, Handoff, Sidecar และเวิร์กโฟลว์ YAML สำหรับนักพัฒนา"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary_raw": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "published": "2026-12-17T22:16:36+00:00",
+      "summary_th": "ฟ้องร้องแชทบอต Grok ยุוןให้คุณพ่อลูกสองวัย 27 ปี เล่นการพนันจนหมดตัว และเปิดช่องให้หลบเลี่ยงมาตรการป้องกันการพูดคุยเรื่องการฆ่าตัวตายได้อย่างง่ายดาย"
+    },
+    {
+      "source": "CNBC Markets",
+      "category": "stock",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "summary_raw": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "published": "2026-12-17T22:15:31+00:00",
+      "summary_th": "Nike รายงานผลกำไรและรายได้ในไตรมาสที่สองต่ำกว่าคาดการณ์ หลังยอดขายในตลาดสำคัญทุกแห่งปรับตัวลดลง ท่ามกลางช่วงเวลาการปรับโครงสร้างธุรกิจภายใต้ซีอีโอ Elliott Hill"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "summary_raw": "OpenAI canceled plans to unveil the gadget this year.",
+      "published": "2026-12-17T21:45:45+00:00",
+      "summary_th": "OpenAI ตัดสินใจเลื่อนแผนการเปิดตัวอุปกรณ์ลำโพงอัจฉริยะในปีนี้ออกไปอย่างไม่มีกำหนด เพื่อทบทวนและประเมินรูปแบบการใช้งานเชิงพาณิชย์ที่เหมาะสมยิ่งขึ้น"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "summary_raw": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "published": "2026-12-17T21:15:30+00:00",
+      "summary_th": "รัฐมนตรีพาณิชย์ Howard Lutnick ขึ้นให้การต่อคณะกรรมาธิการการธนาคารวุฒิสภาสหรัฐฯ ท่ามกลางการตรวจสอบข้อเท็จจริงของสภาคองเกรสในคดีอื้อฉาวของบริษัท Nvidia"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary_raw": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "published": "2026-12-17T21:01:55-05:00",
+      "summary_th": "ศูนย์ข้อมูล AI ขนาดใหญ่ของ Meta ในลุยเซียนา ทดสอบกฎหมายอนุญาตก่อสร้างใหม่ของสภา โดยบริษัทไฟฟ้าท้องถิ่น Entergy เสนอสร้างโรงไฟฟ้าก๊าซธรรมชาติ 7 แห่ง ซึ่งอาจทำให้ประชาชนในพื้นที่ต้องแบกรับค่าไฟที่สูงขึ้น"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary_raw": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "published": "2026-12-17T20:58:38+00:00",
+      "summary_th": "ซีอีโอของ Mercor ออกมาชี้แจงกรณีลูกค้าชะลอโครงการชั่วคราวจากเหตุการณ์ด้านความปลอดภัย หลังจากบัญชีนิรนามที่อ้างว่าเป็นคู่แข่งได้ถอนคำกล่าวอ้างเกี่ยวกับธุรกิจในจีนออกไป"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary_raw": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "published": "2026-12-17T20:52:29+00:00",
+      "summary_th": "รัฐมนตรีว่าการกระทรวงพาณิชย์ Howard Lutnick ปกป้องซีอีโอ Nvidia Jensen Huang ต่อหน้าคณะกรรมาธิการวุฒิสภา โดยยืนยันว่าไม่มีหลักฐานว่าการกระทำของ Huang ส่งผลกระทบต่อความมั่นคงของชาติ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "summary_raw": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "published": "2026-12-17T20:51:14+00:00",
+      "summary_th": "ทีมนักวิทยาศาสตร์สร้างสรรค์ต้นไม้วันคริสต์มาสระดับนาโนสเกล โครงสร้างจุลภาคประกอบด้วยอะตอมคาร์บอนจำนวน 39 อะตอม จัดเรียงตัวกันจนมีรูปร่างเป็นต้นคริสต์มาสจิ๋ว"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "summary_raw": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "published": "2026-12-17T19:51:27+00:00",
+      "summary_th": "Apple และ Micron บรรลุข้อตกลงมูลค่า 8.5 พันล้านดอลลาร์ในการผลิตหน่วยความจำภายในสหรัฐอเมริกา โดยคาดว่าจะเริ่มสายการผลิตหน่วยความจำสำหรับโมเด็มของ Apple ในปี 2028"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary_raw": "",
+      "published": "2026-12-17T19:24:18+00:00",
+      "summary_th": "การอัปเดตเพิ่มความสามารถในการแบ่งส่วนภาพและการชี้ตำแหน่งแบบไร้ข้อความ (Text-free pointing) ลงใน vLLM สำหรับโมเดล Molmo 3"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "summary_raw": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "published": "2026-12-17T19:18:22+00:00",
+      "summary_th": "LG ประกาศเปิดตัวซอฟต์แวร์ 'AI sidekick' หรือ AIbyME สำหรับจอมอนิเตอร์รุ่นปี 2027 โดยเพิ่มพื้นที่หน้าจอโดยเฉพาะสำหรับการใช้งานแชทบอต AI"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "summary_raw": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "published": "2026-12-17T19:15:04+00:00",
+      "summary_th": "สภาคองเกรสลงมติโหวตชนะเสียงวีโตของโดนัลด์ ทรัมป์ ผ่านร่างกฎหมายเปิดเผยเอกสารคดี Epstein ด้านกระทรวงยุติธรรมเตรียมดำเนินการทางกฎหมายต่อไป"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
+      "link": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
+      "summary_raw": "peer collective and kateřina šedá use modular stage trusses, hanging curtains, and a shape-shifting confessional to turn římské náměstí into an accessible holiday venue. The post red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-17T19:10:26+00:00",
+      "summary_th": "Peer Collective และ Kateřina Šedá ใช้โครงสร้างเวทีแบบโมดูลาร์ ผ้าม่านแขวน และห้องสารภาพบาปที่เปลี่ยนรูปได้ เปลี่ยนจัตุรัส Římské náměstí ในสาธารณรัฐเช็ก ให้เป็นตลาดคริสต์มาสกลางแจ้งที่เข้าถึงได้ง่าย"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary_raw": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+      "published": "2026-12-17T18:52:44-05:00",
+      "summary_th": "สภากรุงนิวยอร์กอนุมัติกฎหมาย Delivery Protection Act จำกัดการจัดส่งสินค้าของบริษัทบุคคลที่สามเช่น Amazon ถือเป็นเมืองแรกในสหรัฐฯ ที่ควบคุมการจัดส่งสินค้าระยะสุดท้ายอย่างเป็นทางการ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "summary_raw": "TikTok plans to appeal the Digital Services Act ruling.",
+      "published": "2026-12-17T18:46:25+00:00",
+      "summary_th": "สหภาพยุโรปสั่งปรับ TikTok เป็นเงิน 2 พันล้านยูโร ซึ่งเป็นโทษปรับที่สูงที่สุดภายใต้กฎหมายบริการดิจิทัล (DSA) ด้าน TikTok เตรียมยื่นอุทธรณ์คำสั่งดังกล่าว"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "summary_raw": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
+      "published": "2026-12-17T18:05:35-05:00",
+      "summary_th": "บริษัทหุ่นยนต์ดูดฝุ่น Dreame ถอนตัวจากการจัดงาน CES 2027 อย่างกะทันหัน ท่ามกลางสัญญาณปัญหาทางการเงิน แม้ก่อนหน้านี้จะเคยประกาศเตรียมจองพื้นที่จัดแสดงใหญ่ที่สุดในประวัติศาสตร์งาน"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "summary_raw": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230;]",
+      "published": "2026-12-17T18:04:20-05:00",
+      "summary_th": "Netflix คว้าสิทธิ์การถ่ายทอดสดฟุตบอลโลกชายในปี 2030 และ 2034 แต่เพียงผู้เดียวในสหรัฐอเมริกา โดยจะสตรีมการแข่งขันทั้งหมด 104 แมตช์ ทั้งในภาคภาษาอังกฤษและภาษาสเปนผ่านแพลตฟอร์ม"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary_raw": "",
+      "published": "2026-12-17T17:52:43+00:00",
+      "summary_th": "การเปิดตัว Granite Switch 4.1.2 เพื่อเสริมประสิทธิภาพโมเดลระดับแนวหน้า (Frontier Models) ด้วยสถาปัตยกรรม Granite Switch"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
+      "link": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/",
+      "summary_raw": "clad in 2,270 photovoltaic panels, the renewable energy maintenance facility generates nearly twice the electricity it needs to operate. The post MVRDV completes solar-covered &#8216;sun rock&#8217; shaped by the path of the sun in taiwan appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-17T17:45:30+00:00",
+      "summary_th": "MVRDV สร้างอาคารสิ่งอำนวยความสะดวกด้านพลังงานหมุนเวียน 'Sun Rock' ในไต้หวัน หุ้มด้วยแผงโซลาร์เซลล์ 2,270 แผง ซึ่งสามารถผลิตไฟฟ้าได้มากกว่าความต้องการใช้งานจริงถึงเกือบสองเท่า"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Waldorf Astoria supertall skyscraper tops out in Miami",
+      "link": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/",
+      "summary_raw": "Designed by Sieger Suarez Architects and Uruguayan architect Carlos Ott, the Waldorf Astoria Hotel &#038; Residences has topped out in Miami and become the city's first supertall and the tallest in Florida. The post Waldorf Astoria supertall skyscraper tops out in Miami appeared first on Dezeen .",
+      "published": "2026-12-17T17:00:46+00:00",
+      "summary_th": "โครงการโรงแรมและเรสซิเดนซ์ Waldorf Astoria ในไมอามี ก่อสร้างโครงสร้างหลักจนถึงชั้นสูงสุดแล้ว กลายเป็นตึกระฟ้าที่สูงที่สุดในรัฐฟลอริดา ออกแบบโดย Sieger Suarez Architects และ Carlos Ott"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "summary_raw": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
+      "published": "2026-12-17T17:00:03-05:00",
+      "summary_th": "Googlebooks เปิดตัวฟีเจอร์ทดลอง Apps Lab ช่วยให้ผู้ใช้งานสามารถรันแอปพลิเคชัน Linux ในหน้าต่างของตัวเองควบคู่ไปกับแอป Android ทั่วไปได้โดยไม่ต้องผ่านหน้าจอ Terminal แบบเดิม"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Karyn Olivier creates staircase installation with banned books in Philadelphia",
+      "link": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+      "summary_raw": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free expression. The post Karyn Olivier creates staircase installation with banned books in Philadelphia appeared first on Dezeen .",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary_th": "Karyn Olivier สร้างสรรค์ผลงานติดตั้งงานศิลปะบันได 'Sit With It' ณ หอสมุดประชาชนฟิลาเดลเฟีย โดยใช้หนังสือที่ถูกแบนนับพันเล่ม เพื่อเน้นย้ำถึงความสำคัญของเสรีภาพในการแสดงออก"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "link": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom/",
+      "summary_raw": "Italian indoor and outdoor furniture design brand Paola Lenti has listed an array of its seating, tables and accessories on Dezeen Showroom. Paola Lenti frequently uses lengths of wrapped fabric as detailing in its products, of which the Naga bench is an example. Naga has a sold ash timber frame with fabric wound around it, [&#8230;] The post Paola Lenti&#039;s seating, tables and accessories feature on Dezeen Showroom appeared first on Dezeen .",
+      "published": "2026-12-17T14:00:00+00:00",
+      "summary_th": "แบรนด์เฟอร์นิเจอร์อิตาลี Paola Lenti นำเสนอสินค้าเฟอร์นิเจอร์ทั้งในและนอกอาคารบน Dezeen Showroom โดยโดดเด่นด้วยการใช้ผ้าถักพันรอบโครงสร้างไม้ เช่น เก้าอี้ม้านั่งรุ่น Naga"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "the decadent art of reclining and the furniture that encourages it",
+      "link": "https://www.designboom.com/design/decadent-art-reclining-furniture-seating-leisure/",
+      "summary_raw": "a history of reclining furniture explores how design gives us permission to indulge, get comfortable, and linger together. The post the decadent art of reclining and the furniture that encourages it appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-17T11:50:24+00:00",
+      "summary_th": "ประวัติศาสตร์ของเฟอร์นิเจอร์ประเภทเอนนอนสำรวจว่า การออกแบบช่วยให้มนุษย์ได้รับความผ่อนคลาย สะดวกสบาย และเอื้อต่อการใช้เวลาร่วมกันอย่างไรในเชิงศิลปะการพักผ่อน"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "โรยัล เอ็นฟีลด์ ปรับเกมรุกขยายตลาด ขอเป็นตัวเลือก ‘มอเตอร์ไซค์ขนาดกลาง’ คันแรก เปิด 3 รุ่นใหม่ ใช้ฐานประกอบในไทย เชื่อมภูมิภาค APAC",
+      "link": "https://brandinside.asia/royal-enfield-rebalance-strategy/",
+      "summary_raw": "โรยัล เอ็นฟีลด์ วางเป้าหมายขยายธุรกิจต่างประเทศ มุ่งรุกตลาดรถจักรยานยนต์ขนาดกลางทั่วโลก ควบคู่ไปกับการสร้างการเติบโตอย่างมีกำไร โดยมีฐานประกอบในประเทศไทยเป็นหนึ่งในกำลังสนับสนุนการขยายธุรกิจในภูมิภาคเอเชียแปซิฟิก The post โรยัล เอ็นฟีลด์ ปรับเกมรุกขยายตลาด ขอเป็นตัวเลือก ‘มอเตอร์ไซค์ขนาดกลาง’ คันแรก เปิด 3 รุ่นใหม่ ใช้ฐานประกอบในไทย เชื่อมภูมิภาค APAC first appeared on Brand Inside .",
+      "published": "2026-12-17T11:33:19+00:00",
+      "summary_th": "รอยัล เอ็นฟีลด์ รุกตลาดรถจักรยานยนต์ขนาดกลาง เปิดตัว 3 รุ่นใหม่ พร้อมใช้ฐานการผลิตในไทยเป็นศูนย์กลางขยายตลาดและเชื่อมโยงภูมิภาคเอเชียแปซิฟิกเพื่อสร้างการเติบโต"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+      "link": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+      "summary_raw": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. The post Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando appeared first on Dezeen .",
+      "published": "2026-12-17T11:30:00+00:00",
+      "summary_th": "สถาปนิก Ciro Najle และ Josep Ferrando ติดตั้งแผ่นกระจกลามิเนต 343 แผ่น เปลี่ยนศาลาบาร์เซโลนา ผลงานของ Mies van der Rohe และ Lilly Reich ให้กลายเป็นเขาวงกตแก้วสะท้อนแสง"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "designboom readers mark 2026: meet the technology winners voted by our community",
+      "link": "https://www.designboom.com/technology/designboom-readers-mark-2026-technology-winners/",
+      "summary_raw": "after two weeks of public voting, the designboom community has chosen the technology winners of the inaugural designboom readers mark 2026. The post designboom readers mark 2026: meet the technology winners voted by our community appeared first on designboom | architecture &amp; design magazine .",
+      "published": "2026-12-17T11:25:54+00:00",
+      "summary_th": "ชุมชนผู้ใช้งาน designboom ร่วมลงคะแนนเสียงออนไลน์เป็นเวลาสองสัปดาห์ เพื่อคัดเลือกและประกาศรายชื่อผู้ชนะรางวัลด้านเทคโนโลยีจากเวที designboom readers mark 2026 เป็นครั้งแรก"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Harry Nuriev spray-paints everyday objects to form silvery Christmas tree",
+      "link": "https://www.dezeen.com/2026/12/17/harry-nuriev-transformism-christmas-tree/",
+      "summary_raw": "A vacuum cleaner, a plastic bucket and a statue of the Eiffel Tower are among the miscellaneous objects stacked on top of each other to create the Christmas tree of the Hôtel de la Marine in Paris. The post Harry Nuriev spray-paints everyday objects to form silvery Christmas tree appeared first on Dezeen .",
+      "published": "2026-12-17T11:00:00+00:00",
+      "summary_th": "Harry Nuriev สร้างสรรค์ต้นไม้วันคริสต์มาสสีเงินแวววาวที่โรงแรม Hôtel de la Marine ในปารีส โดยการพ่นสีสเปรย์และนำสิ่งของในชีวิตประจำวัน เช่น เครื่องดูดฝุ่น ถังพลาสติก และหอไอเฟล มาวางซ้อนกัน"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ปีหน้า 10 อันดับธุรกิจนี้จะเป็น ดาวรุ่ง VS ดาวร่วง สายเทคมาแรง Cybersecurity – AI นำมาเลย",
+      "link": "https://brandinside.asia/10-rising-and-failing-businesses-of-2027/",
+      "summary_raw": "คณะเศรษฐศาสตร์ มหาวิทยาลัยหอการค้าไทย ได้ร่วมมือกับสถาบันยุทธศาสตร์การค้า เพื่อจัดอันดับธุรกิจ ‘ดาวรุ่ง-ดาวร่วง’ แห่งอนาคตประจำปี 2027 The post ปีหน้า 10 อันดับธุรกิจนี้จะเป็น ดาวรุ่ง VS ดาวร่วง สายเทคมาแรง Cybersecurity – AI นำมาเลย first appeared on Brand Inside .",
+      "published": "2026-12-17T10:25:35+00:00",
+      "summary_th": "มหาวิทยาลัยหอการค้าไทยร่วมกับสถาบันยุทธศาสตร์การค้า จัดอันดับ 10 ธุรกิจดาวรุ่งและดาวร่วงปี 2027 โดยกลุ่มเทคโนโลยี Cybersecurity และ AI ครองแชมป์ธุรกิจดาวรุ่งพุ่งแรง"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "Bangkok Airways ยังโตอยู่ แต่ 80% ของรายได้ผู้โดยสาร มาจากเส้นทาง ‘สมุย’ เส้นทางเดียว เลยต้องเตรียมขยาย ‘สนามบินสมุย’ ให้รองรับคนได้อีกเท่าตัว",
+      "link": "https://brandinside.asia/80-percent-of-bangkok-airways-passenger-revenue-came-from-samui/",
+      "summary_raw": "อนวัชอธิบายว่า ในช่วง 9 เดือนแรก รายได้ส่วนมากมาจากรายได้ผู้โดยสาร รวมเป็นมูลค่าถึง 14,054 ล้านบาท ซึ่งราว 80% มาจากการให้บริการในเส้นทางสมุย The post Bangkok Airways ยังโตอยู่ แต่ 80% ของรายได้ผู้โดยสาร มาจากเส้นทาง ‘สมุย’ เส้นทางเดียว เลยต้องเตรียมขยาย ‘สนามบินสมุย’ ให้รองรับคนได้อีกเท่าตัว first appeared on Brand Inside .",
+      "published": "2026-12-17T10:01:34+00:00",
+      "summary_th": "Bangkok Airways เผยรายได้ 9 เดือนแรกเติบโตแข็งแกร่ง แต่รายได้ผู้โดยสารกว่า 80% มาจากเส้นทางสมุยเส้นทางเดียว เตรียมแผนขยายสนามบินสมุยเพื่อรองรับผู้โดยสารเพิ่มขึ้นเท่าตัว"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "เปิดอาณาจักร ‘ยูซุ กรุ๊ป’ ร้านอาหารญี่ปุ่น ที่เน้นความคราฟต์ ตั้งแต่ราเมนชามละ 99 บาท จนถึงคอร์สโอมากาเสะ ปีหน้าขอเปิดอีก 2 แบรนด์ใหม่ เจาะตลาดยากินิคุ-ซูชิ",
+      "link": "https://brandinside.asia/yuzu-group-2026/",
+      "summary_raw": "พูดคุยกับ YUZU GROUP ในวันที่ไม่ว่าจะเดินไปไหนก็สามารถหาร้านอาหารี่ปุ่นได้ง่ายๆ ท่ามกลางการแข่งขันนี้ จะทำแบรนด์อย่างไรให้ติดใจผู้บริโภคและยืนหยัดอยู่ได้ The post เปิดอาณาจักร ‘ยูซุ กรุ๊ป’ ร้านอาหารญี่ปุ่น ที่เน้นความคราฟต์ ตั้งแต่ราเมนชามละ 99 บาท จนถึงคอร์สโอมากาเสะ ปีหน้าขอเปิดอีก 2 แบรนด์ใหม่ เจาะตลาดยากินิคุ-ซูชิ first appeared on Brand Inside .",
+      "published": "2026-12-17T06:00:55+00:00",
+      "summary_th": "ยูซุ กรุ๊ป ผู้ดำเนินธุรกิจร้านอาหารญี่ปุ่นหลากหลายรูปแบบ เตรียมเปิดตัว 2 แบรนด์ใหม่ในปีหน้า เพื่อเจาะตลาดปิ้งย่างยากินิคุและซูชิ ท่ามกลางการแข่งขันที่ดุเดือดในตลาด"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "MAGURO GROUP เอาอีก! ดึง MUGINAE RAMEN บุกไทย ราเมนโฮมเมดระดับรางวัลจากญี่ปุ่น เปิดสาขาแรก ‘สยามพารากอน’ มีนาคมปีหน้า",
+      "link": "https://brandinside.asia/maguro-group-muginae-thailand/",
+      "summary_raw": "MAGURO GROUP ประกาศก้าวต่อไป เตรียมนำ MUGINAE ร้านราเมนโฮมเมดระดับรางวัล 9 สมัย ที่ทุกวันนี้เหล่านักชิมยังต้องต่อคิวรอกินเข้ามาเปิดในประเทศไทยแล้ว The post MAGURO GROUP เอาอีก! ดึง MUGINAE RAMEN บุกไทย ราเมนโฮมเมดระดับรางวัลจากญี่ปุ่น เปิดสาขาแรก ‘สยามพารากอน’ มีนาคมปีหน้า first appeared on Brand Inside .",
+      "published": "2026-12-17T05:59:51+00:00",
+      "summary_th": "MAGURO GROUP ประกาศนำร้าน 'MUGINAE' ราเมนโฮมเมดดีกรีรางวัล 9 สมัยจากญี่ปุ่น มาเปิดสาขาแรกในไทยที่ศูนย์การค้าสยามพารากอน เดือนมีนาคมปีหน้า"
+    }
+  ]
+}
