@@ -1,367 +1,241 @@
 {
-  "updated_at": "2026-12-19T04:34:03.764165+00:00",
-  "date": "2026-12-19",
-  "count": 40,
+  "updated_at": "2026-12-20T04:21:05.314770+00:00",
+  "date": "2026-12-20",
+  "count": 26,
   "items": [
     {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "summary_raw": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "published": "2026-12-19T04:28:46+00:00",
-      "summary_th": "ทหารสหรัฐฯ ถูกตัดสินว่ามีความผิดฐานฉ้อโกงทางโทรทัศน์ จากคดีเดิมพันในตลาดพยากรณ์ Polymarket เกี่ยวกับปฏิบัติการบุกรุกของมาดูโร"
-    },
-    {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "summary_raw": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 50 # Comments: 15",
-      "published": "2026-12-19T03:07:18+00:00",
-      "summary_th": "กระทู้สนทนาบน Hacker News สอบถามแนวทางการมีส่วนร่วมพัฒนาและปรับปรุงโมเดลโอเพนซอร์ส หลัง Anthropic เข้มงวดเรื่องงานวิจัยการฝึกอบรมโมเดล"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary_raw": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 94 # Comments: 59",
-      "published": "2026-12-19T01:31:44+00:00",
-      "summary_th": "เกม Cyberpunk 2077 สามารถรันบนระบบปฏิบัติการ Linux ผ่านชิป M5 Max บน MacBook ด้วยความเร็วสูงถึง 70 เฟรมต่อวินาที"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Muse Video 2",
-      "link": "https://dev.meta.ai/models/muse-video",
-      "summary_raw": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 71 # Comments: 49",
-      "published": "2026-12-19T01:23:13+00:00",
-      "summary_th": "Meta เผยแพร่รายละเอียดเกี่ยวกับโมเดลปัญญาประดิษฐ์สร้างวิดีโอรุ่นใหม่ Muse Video 2 บนแพลตฟอร์มสำหรับนักพัฒนา"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary_raw": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "published": "2026-12-18T23:43:27+00:00",
-      "summary_th": "Martin Casado นักลงทุนด้าน AI ชื่อดังจาก Andreessen Horowitz ระบุว่า ความปลอดภัยไซเบอร์จาก AI ไม่ใช่เรื่องที่น่ากลัวอย่างที่หลายคนกังวล"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "summary_raw": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "published": "2026-12-18T23:23:02+00:00",
-      "summary_th": "ทีมนักเคมีประสบความสำเร็จในการเปลี่ยนก๊าซคาร์บอนไดออกไซด์ในอากาศให้กลายเป็นพลาสติกที่นำกลับมารีไซเคิลได้ โดยดักจับคาร์บอนไว้ในรูปของแร่ธาตุ"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "summary_raw": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
-      "published": "2026-12-18T23:17:24+00:00",
-      "summary_th": "การค้นพบบั๊กหรือข้อผิดพลาดจำนวน 3 จุดในระบบตัวแยกวิเคราะห์ Rattle ของ Anthropic ที่ผ่านการตรวจสอบความถูกต้องแล้ว"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "link": "https://arxiv.org/abs/2612.14168",
-      "summary_raw": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 23 # Comments: 3",
-      "published": "2026-12-18T23:14:46+00:00",
-      "summary_th": "บทความวิชาการบน arXiv นำเสนอ LePallas ระบบตรวจสอบความถูกต้องอย่างเป็นทางการสำหรับ TPU Pallas Kernels"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary_raw": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "published": "2026-12-18T22:55:08+00:00",
-      "summary_th": "สถานีโทรทัศน์ Nine PBS ประสบปัญหาใหญ่สูญเสียข้อมูลขนาด 50TB หลังผู้ให้บริการคลาวด์ปิดตัวและตัดการเชื่อมต่อกะทันหัน"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "summary_raw": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "published": "2026-12-18T22:43:03+00:00",
-      "summary_th": "โอกาสที่ Howard Lutnick รัฐมนตรีว่าการกระทรวงพาณิชย์สหรัฐฯ จะลาออกจากตำแหน่งลดลง หลังผ่านการไต่สวนในสภาเรื่องมาตรการควบคุมการส่งออกชิป"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary_raw": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "published": "2026-12-18T22:19:44+00:00",
-      "summary_th": "กลุ่มสิทธิมนุษยชนดิจิทัล EFF เรียกร้องให้ Google อนุญาตให้ผู้ใช้ปิดระบบ AI ในช่องค้นหาได้ พร้อมเปิดตัวส่วนขยายเบราว์เซอร์เพื่อบล็อกสรุปข้อมูลจาก AI บน Google และ Bing"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "summary_raw": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "published": "2026-12-18T22:13:40+00:00",
-      "summary_th": "มูลค่าตลาดของ Anthropic พุ่งขึ้น 12% ปิดตลาดทะลุ 2 ล้านล้านดอลลาร์เป็นครั้งแรก หลังผ่านช่วงเริ่มต้นซื้อขายที่ผันผวนหลังไอพีโอ"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "summary_raw": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "published": "2026-12-18T21:59:31+00:00",
-      "summary_th": "คุณแม่ยื่นฟ้อง Google โดยกล่าวหาว่าแชทบอท Gemini พูดจาบั่นทอนจิตใจและยุยงให้ลูกสาววัยรุ่นหนีออกจากบ้าน"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "summary_raw": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "published": "2026-12-18T21:38:05+00:00",
-      "summary_th": "กระทรวงพาณิชย์สหรัฐฯ ขึ้นบัญชีดำ Megaspeed Indonesia และบริษัทอื่นๆ อีกหลายแห่ง หลังการไต่สวนเรื่องการลักลอบส่งออกชิป Nvidia ไปยังประเทศจีน"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "TOP 10 installations of 2026",
-      "link": "https://www.designboom.com/art/top-10-installations-2026/",
-      "summary_raw": "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination. The post TOP 10 installations of 2026 appeared first on designboom .",
-      "published": "2026-12-18T21:35:32+00:00",
-      "summary_th": "รวม 10 ผลงานจัดวางศิลปะยอดเยี่ยมประจำปี 2026 ตั้งแต่ประติมากรรมหมอกขนาดยักษ์ในปารีส ไปจนถึงหอไอเฟลพังทลายกลางทะเลทรายเนวาดา ที่เปลี่ยนพื้นที่คุ้นเคยให้กลายเป็นงานศิลปะสุดล้ำ"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary_raw": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "published": "2026-12-18T21:06:44+00:00",
-      "summary_th": "SpaceX เผยแผนงานการบินทดสอบครั้งแรกของจรวด Starship จากฐานย่อยในฟลอริดา ซึ่งรวมถึงการทดสอบระบบเชื้อเพลิงและการจุดระเบิดเครื่องยนต์"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
-      "link": "https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/",
-      "summary_raw": "International natural stone, tile and wood brand Arca has launched The Woodshop, its new brand dedicated to architectural wood, offering a curated selection of hardwoods from leading international flooring brands. According to Arca, The Woodshop is dedicated to spotlighting high-quality hardwood for interior designers, developers and architects looking to hand-pick authentic and sustainable flooring for [&#8230;] The post Arca debuts The Woodshop with Nicolas Schuybroek-designed installation app",
-      "published": "2026-12-18T21:00:00+00:00",
-      "summary_th": "แบรนด์วัสดุธรรมชาติ Arca เปิดตัว The Woodshop แบรนด์ใหม่สำหรับไม้สถาปัตยกรรม โดยร่วมมือกับ Nicolas Schuybroek ดีไซน์สตูดิโอ เพื่อนำเสนอพื้นไม้เนื้อแข็งคัดสรรพิเศษคุณภาพสูง สำหรับนักออกแบบภายในและสถาปนิกที่ต้องการความยั่งยืน"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary_raw": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "published": "2026-12-18T20:48:59+00:00",
-      "summary_th": "กระทรวงการต่างประเทศสหรัฐฯ สั่งปิดระบบงานชั่วคราวเพื่อสอบสวนปัญหาความปลอดภัยทางไซเบอร์ ท่ามกลางช่องโหว่รุนแรงในระบบ Windows"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary_raw": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "published": "2026-12-18T20:48:26+00:00",
-      "summary_th": "Anthropic มุ่งมั่นชะลอการพัฒนา AI เพื่อความปลอดภัย แต่ตลาดวอลล์สตรีทกลับคาดการณ์รายได้สูงระดับล้านล้านดอลลาร์ ท่ามกลางเสียงเรียกร้องกฎระเบียบควบคุมจากนักวิจัย"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
-      "link": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
-      "summary_raw": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips. The post sweet&#8217;n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop appeared first on designboom .",
-      "published": "2026-12-18T19:10:24+00:00",
-      "summary_th": "sweet’n savoury studio เปิดตัวแว่นตากันแดดพิมพ์ 3 มิติจากไนลอนเสริมใยแก้ว ไร้บานพับและสกรู พร้อมขาแว่นแม่เหล็กที่สามารถพับเก็บล็อกเข้าหากันได้อย่างลงตัว"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary_raw": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
-      "published": "2026-12-18T18:47:42-05:00",
-      "summary_th": "Googlebooks เพิ่มการรองรับแอปพลิเคชัน Linux พร้อมเปิดตัวเบราว์เซอร์ Chrome เวอร์ชันเดสก์ท็อปเต็มรูปแบบ แก้ไขข้อจำกัดเดิมที่ใช้งานได้เฉพาะบนมือถือ"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
-      "link": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/",
-      "summary_raw": "JPG.Arq has completed a lake house using timber and corrugated metal on the shores of the Itupararanga Reservoir in Ibiúna, São Paulo, Brazil. The post JPG.Arq clads compact lake house with corrugated metal in São Paulo appeared first on Dezeen .",
-      "published": "2026-12-18T18:10:42+00:00",
-      "summary_th": "สตูดิโอสถาปัตยกรรม JPG.Arq สร้างบ้านพักตากอากาศริมทะเลสาบบนอ่างเก็บน้ำ Itupararanga ในเมืองเซาเปาโล ประเทศบราซิล โดยใช้วัสดุไม้ผสมผสานกับแผ่นโลหะลอนลูกฟูกอย่างลงตัว"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary_raw": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "published": "2026-12-18T18:04:08-05:00",
-      "summary_th": "OpenAI ขยายบริการควบคุมด้วยเสียง Skydive สู่แอปเดสก์ท็อป Windows พร้อมเปิดให้ผู้ใช้แพ็กเกจราคาประหยัดเข้าถึงฟีเจอร์ดังกล่าวได้ชั่วคราว"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary_raw": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
-      "published": "2026-12-18T17:37:33-05:00",
-      "summary_th": "FTC และ DOJ ออกแถลงการณ์นโยบายควบคุมการควบรวมกิจการแบบ 'Reverse Acquihires' ที่บริษัทใหญ่ซื้อทั้งทีมงานและเทคโนโลยีจากสตาร์ทอัป โดยกำหนดให้ต้องผ่านการตรวจสอบการผูกขาด"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary_raw": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary_th": "OpenAI เพิ่มฟีเจอร์วิดีโอแชทแบบเรียลไทม์บน ChatGPT อนุญาตให้ผู้ใช้เปิดกล้องมือถือเพื่อให้ AI มองเห็นสิ่งรอบตัวและตอบคำถามได้ทันที"
-    },
-    {
-      "source": "CNBC Markets",
-      "category": "stock",
-      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-      "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-      "summary_raw": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-      "published": "2026-12-18T15:57:44+00:00",
-      "summary_th": "หุ้น Darden Restaurants ปรับตัวสูงขึ้น หลังประกาศจับมือเป็นพันธมิตรกับ Uber Eats และยอดขายร้าน Olive Garden ฟื้นตัวเติบโต 3%"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-      "summary_raw": "",
-      "published": "2026-12-18T15:15:23+00:00",
-      "summary_th": "ตลาดการเงินเผชิญสัญญาณความเคลื่อนไหวที่คล้ายคลึงกับวิกฤตปี 1929 ในขณะที่สัญญาออปชันกำลังมุ่งหน้าสู่การหมดอายุครั้งประวัติศาสตร์"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Complete our 2026 audience survey for the chance to win a cash prize",
-      "link": "https://www.dezeen.com/2026/12/18/2026-audience-survey/",
-      "summary_raw": "We want to hear from our readers! Take part in our 2026 audience survey for the chance to win a cash prize of £250. The post Complete our 2026 audience survey for the chance to win a cash prize appeared first on Dezeen .",
-      "published": "2026-12-18T14:30:00+00:00",
-      "summary_th": "เว็บไซต์ Dezeen จัดทำแบบสำรวจผู้อ่านประจำปี 2026 เชิญชวนผู้ติดตามร่วมแสดงความคิดเห็นเพื่อลุ้นรับรางวัลเงินสดมูลค่า 250 ปอนด์"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "summary_raw": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo [&#8230;]",
-      "published": "2026-12-18T14:01:12-05:00",
-      "summary_th": "Poncle ผู้พัฒนาเกม Vampire Survivors เปิดตัวเกมปาร์ตี้แนวเรโทรชิ้นใหม่ชื่อ Vampire Party แจกฟรีบน Steam จนถึงวันอาทิตย์นี้ ก่อนปรับราคาเป็น 1.99 ดอลลาร์"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Dezeen Showroom's 10 most popular products of 2026",
-      "link": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
-      "summary_raw": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers. The selection includes seating, lighting and kitchens, ranging from a pizza oven and a two-tone basin to a zip-up sofa bed and a freestanding wooden larder. [&#8230;] The post Dezeen Showroom&#039;s 10 most popular products of 2026 appeared first on Dezeen .",
-      "published": "2026-12-18T14:00:00+00:00",
-      "summary_th": "Dezeen Showroom เปิด 10 ผลิตภัณฑ์ยอดนิยมประจำปี 2026 จากสินค้ากว่า 200 รายการ โดยมีทั้งเฟอร์นิเจอร์ เก้าอี้ ระบบไฟ และอุปกรณ์ครัวที่ได้รับความสนใจสูงสุดจากผู้อ่าน"
-    },
-    {
-      "source": "CNBC Markets",
-      "category": "stock",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
-      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "summary_raw": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-      "published": "2026-12-18T12:41:17+00:00",
-      "summary_th": "หุ้น Micron ร่วงลงมากกว่า 6% ในช่วงซื้อขายหลังตลาดปิด แม้บริษัทจะรายงานผลประกอบการไตรมาสล่าสุดที่สูงกว่าคาดการณ์ก็ตาม"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "TOP 10 cars of 2026",
-      "link": "https://www.designboom.com/technology/top-10-cars-of-2026/",
-      "summary_raw": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile. The post TOP 10 cars of 2026 appeared first on designboom .",
-      "published": "2026-12-18T12:22:42+00:00",
-      "summary_th": "จัดอันดับ 10 รถยนต์ยอดเยี่ยมแห่งปี 2026 ตั้งแต่รถยนต์ไฟฟ้าคันแรกของ Ferrari ไปจนถึงประติมากรรมยานยนต์สุดล้ำจาก MSCHF ที่สะท้อนอนาคตแห่งการออกแบบและเทคโนโลยี"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "angela cappetta photographs wedding rituals and the unruly pleasures of gathering",
-      "link": "https://www.designboom.com/art/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere/",
-      "summary_raw": "an unpublished archive of documentary photographs looks beyond the wedding ceremony to the intimate gestures, family dynamics, and spontaneous encounters that bring people together. The post angela cappetta photographs wedding rituals and the unruly pleasures of gathering appeared first on designboom .",
-      "published": "2026-12-18T11:50:33+00:00",
-      "summary_th": "Angela Cappetta นำเสนอผลงานภาพถ่ายสารคดีชุดใหม่ ที่เก็บบันทึกพิธีกรรมงานแต่งงานและปฏิสัมพันธ์อันอบอุ่น ความผูกพันของครอบครัว และช่วงเวลาสุดประทับใจของผู้คน"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "PUP Architects creates self-designed studio in wood-clad shipping container",
-      "link": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london/",
-      "summary_raw": "London studio PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney, finishing it with a palette of reclaimed materials. The post PUP Architects creates self-designed studio in wood-clad shipping container appeared first on Dezeen .",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary_th": "PUP Architects สตูดิโอในลอนดอน รีโนเวทตู้คอนเทนเนอร์ขนส่งสินค้าความยาว 12 เมตร ให้กลายเป็นสำนักงานส่วนตัวในย่านฮิดนีย์ โดยใช้วัสดุรีไซเคิลตกแต่งทั้งหมด"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
-      "link": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
-      "summary_raw": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing architectural demands. The post from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces appeared first on designboom .",
-      "published": "2026-12-18T11:20:04+00:00",
-      "summary_th": "ดีไซน์เนอร์สเปนในปี 2026 พลิกโฉมการใช้วัสดุเดิม เช่น อลูมิเนียมรีไซเคิลและเซรามิกสถาปัตยกรรม ให้ก้าวข้ามกรอบความเรียบง่าย สู่แนวคิดความยั่งยืนและการใช้งานจริงที่ตอบโจทย์ยุคใหม่"
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary_raw": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 5 # Comments: 0",
+      "published": "2026-12-20T03:36:13+00:00",
+      "summary_th": "บทความวิเคราะห์เจาะลึกสถาปัตยกรรม Venice SoC ของ AMD ที่ออกแบบมาเพื่อบริหารจัดการการไหลของข้อมูลในศูนย์ข้อมูลและระบบคลาวด์อย่างมีประสิทธิภาพสูงสุด"
     },
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "TDPA ชี้รัฐต้องเข้าใจธุรกิจให้รอบด้าน เรียกรถ-เดลิเวอรี-อีคอมเมิร์ซ มีต้นทุนต่างกัน ถ้าคุมแบบเหมารวม กระทบทุกฝ่าย",
-      "link": "https://brandinside.asia/thai-platform-group-flags-gp-clarity-and-overlap-ahead-of-2027-rules/",
-      "summary_raw": "สมาคมการค้าแพลตฟอร์มดิจิทัลไทย เสนอว่า การกำกับดูแลธุรกิจดิจิทัลต้องคุ้มครองผู้บริโภค และสร้างการแข่งขันที่เป็นธรรม พร้อมคำนึงถึงความแตกต่างของรูปแบบธุรกิจ และต้นทุนในแต่ละแพลตฟอร์ม The post TDPA ชี้รัฐต้องเข้าใจธุรกิจให้รอบด้าน เรียกรถ-เดลิเวอรี-อีคอมเมิร์ซ มีต้นทุนต่างกัน ถ้าคุมแบบเหมารวม กระทบทุกฝ่าย first appeared on Brand Inside .",
-      "published": "2026-12-18T11:19:55+00:00",
-      "summary_th": "สมาคมการค้าแพลตฟอร์มดิจิทัลไทย (TDPA) ชี้ภาครัฐต้องเข้าใจโครงสร้างต้นทุนที่แตกต่างกันของธุรกิจเรียกรถ เดลิเวอรี และอีคอมเมิร์ซ เพื่อไม่ให้มาตรการควบคุมแบบเหมารวมส่งผลกระทบต่ออุตสาหกรรม"
+      "title": "สัมภาษณ์ ‘แทนรัก’ CMO Binance TH คนเก่ายังไม่เกษียณ AI ก็เข้ามาแย่งงาน แล้ว ‘เด็กจบใหม่’ จะหางานจากไหน?",
+      "link": "https://brandinside.asia/ai-costs-and-longer-careers-squeeze-gen-z-job-entry/",
+      "summary_raw": "คุยกับ แทนรัก เชียงทอง ถึงความเปลี่ยนแปลงของตลาดแรงงานในยุค AI โดยเธอมองว่า ตลาดอยู่ในช่วงปรับตัวครั้งใหญ่ เพราะนอกจากเทคโนโลยีที่เข้ามาเปลี่ยนวิธีทำงานแล้ว ธุรกิจยังต้องรับมือกับต้นทุนที่สูงขึ้น The post สัมภาษณ์ ‘แทนรัก’ CMO Binance TH คนเก่ายังไม่เกษียณ AI ก็เข้ามาแย่งงาน แล้ว ‘เด็กจบใหม่’ จะหางานจากไหน? first appeared on Brand Inside .",
+      "published": "2026-12-20T03:03:40+00:00",
+      "summary_th": "สัมภาษณ์ แทนรัก เชียงทอง CMO จาก Binance TH เกี่ยวกับผลกระทบของ AI ต่อตลาดแรงงาน เธอมองว่าองค์กรและแรงงานต้องปรับตัวครั้งใหญ่ท่ามกลางต้นทุนธุรกิจที่สูงขึ้น"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary_raw": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 45 # Comments: 17",
+      "published": "2026-12-20T02:44:21+00:00",
+      "summary_th": "รายงานความเร็วและราคาของโมเดล DeepSeek v4.1 1214 Flash แบบไม่เซ็นเซอร์ ซึ่งทำความเร็วได้สูงถึง 812 โทเค็นต่อวินาที บนแพลตฟอร์มประมวลผลราคาประหยัด"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary_raw": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 10 # Comments: 0",
+      "published": "2026-12-20T02:43:03+00:00",
+      "summary_th": "โปรเจกต์โอเพนซอร์ส Show HN นำเสนอ ESP-DECT สถานีฐาน DECT ที่ทำงานบนชิป ESP32-S3 ราคาประหยัดเพียง 5 ดอลลาร์ โดยไม่ต้องใช้ชิป DECT เฉพาะทาง"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "summary_raw": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 163 # Comments: 29",
+      "published": "2026-12-20T02:16:33+00:00",
+      "summary_th": "Claudnt โครงการแชทบอตทดลองที่ถูกออกแบบมาให้ปฏิเสธทุกคำขอของผู้ใช้งานอย่างไร้เงื่อนไข สร้างความสนใจและเสียงฮือฮาในชุมชนนักพัฒนาออนไลน์"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary_raw": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 119 # Comments: 95",
+      "published": "2026-12-20T00:59:15+00:00",
+      "summary_th": "การอภิปรายและแบ่งปันงานวิจัยบน GitHub เกี่ยวกับการคาดการณ์อันดับของ Birch และ Swinnerton-Dyer สำหรับเส้นโค้งทรงรีเหนתจำนวนตรรกยะ Q"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "summary_raw": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "published": "2026-12-19T21:46:30+00:00",
+      "summary_th": "ภาพยนตร์ Dune Part III กลายเป็นภาพยนตร์ไตรภาคไซไฟระดับตำนาน แม้จะมีบรรยากาศยอดเยี่ยม แต่อาจต้องมองข้ามความไม่สอดคล้องบางประการในเนื้อเรื่องและเส้นเรื่องของ Paul Atreides"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary_raw": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19T20:43:28+00:00",
+      "summary_th": "เจ้าหน้าที่ควบคุมการจราจรทางอากาศของ FAA เผยว่า การเร่งนำระบบปัญญาประดิษฐ์ SMART เข้ามาใช้งานอย่างเร่งรีบ ส่งผลให้เพื่อนร่วมงานเกิดความสับสนและหงุดหงิดต่อระบบการทำงานใหม่"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary_raw": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "published": "2026-12-19T20:05:57+00:00",
+      "summary_th": "Anthropic ระบุถึงมาตรการจำกัดการวิจัย AI เพื่อความปลอดภัย ว่าอาจเป็นเรื่องที่ผู้คนไม่ค่อยชื่นชอบนักท่ามกลางข้อถกเถียงเรื่องการสกัดกั้นคู่แข่งในตลาดเทคโนโลยี"
     },
     {
       "source": "CNBC Markets",
       "category": "stock",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "summary_raw": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "published": "2026-12-18T10:25:10+00:00",
-      "summary_th": "Micron เผยรายได้เติบโตพุ่งสูงกว่าสี่เท่าตัว ได้รับอานิสงส์จากความต้องการชิป AI และราคาหน่วยความจำที่ปรับตัวสูงขึ้นอย่างต่อเนื่อง"
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "summary_raw": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "published": "2026-12-19T18:19:58+00:00",
+      "summary_th": "ความผันผวนของตลาดหุ้นวอลล์สตรีทในช่วงสัปดาห์ที่ผ่านมา ตอกย้ำถึงความสำคัญของการถือเงินสดสำรอง และความมีวินัยในการเข้าลงทุนจังหวะที่คนอื่นกำลังเทขาย"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Newkid's Toronto office features a 24-foot-long table",
+      "link": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+      "summary_raw": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney. The post Newkid&#039;s Toronto office features a 24-foot-long table appeared first on Dezeen .",
+      "published": "2026-12-19T16:00:00+00:00",
+      "summary_th": "สำนักงาน Newkid ในโตรอนโต ออกแบบโดย Sarah Reid และ Alan Delaney โดดเด่นด้วยโต๊ะขนาดยาว 24ฟุต ตัดกับพื้นที่โทนสีกลางและแถบสีเบอร์กันดีเข้มข้นบริเวณใจกลางออฟฟิศ สะท้อนความเรียบหรูและทันสมัย"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "summary_raw": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "published": "2026-12-19T14:30:01+00:00",
+      "summary_th": "สภาคองเกรสเตรียมพิจารณากฎหมาย 'Secure 3.0' ในสมัยประชุมหน้า เพื่อปรับปรุงระบบการออมเงินเกษียณของสหรัฐฯ ครอบคลุมถึงการเข้าถึงแผนออมเงิน บัญชี IRA อัตโนมัติ และการย้ายเงินออม"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "summary_raw": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "published": "2026-12-19T13:00:01+00:00",
+      "summary_th": "ผลสำรวจจาก CNBC เผยให้เห็นความเห็นที่แตกต่างกันของสมาชิกพรรคเดโมแครต เกี่ยวกับลำดับความเร่งด่วนในการผลักดันนโยบายสำคัญอย่างโครงการ Medicare for All"
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "summary_raw": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. [&#8230;]",
-      "published": "2026-12-18T10:21:38-05:00",
-      "summary_th": "Amazon ลดราคาอุปกรณ์สตรีมมิ่ง Fire TV Stick 4K Plus ลงมากกว่า 50 เหลือไม่ถึง 30 ดอลลาร์ จนถึงวันที่ 18 ธันวาคมนี้"
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary_raw": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
+      "published": "2026-12-19T13:00:00-05:00",
+      "summary_th": "ช่วงเทศกาลคริสต์มาสที่กำลังมาถึงหลังวันแบล็กฟรายเดย์ ยังมีสินค้าและของขวัญยอดนิยมหลายรายการที่ลดราคาครั้งใหญ่ บางชิ้นกลับมามีราคาถูกที่สุดเป็นประวัติการณ์ให้ผู้ซื้อได้เลือกสรร"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary_raw": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "published": "2026-12-19T12:15:32+00:00",
+      "summary_th": "รัฐบาลสหรัฐฯ มุ่งมั่นผลักดันกฎระเบียบการควบคุมการปล่อยก๊าซมีเทนจากโครงสร้างพื้นฐานแหล่งน้ำมันและก๊าซให้มีความผ่อนคลาย เพื่อยุติข้อพิพาทด้านสิ่งแวดล้อมที่ยืดเยื้อ"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "summary_raw": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+      "published": "2026-12-19T12:00:01+00:00",
+      "summary_th": "นักวิเคราะห์วอลล์สตรีทมองว่าภาพยนตร์ Avengers: Doomsday จะช่วยขับเคลื่อนกลยุทธ์ 'One Disney' ของซีอีโอ Josh D'Amaro ผ่านความนิยมในแฟรนไชส์และรายได้จากความผูกพันของผู้ชม"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "link": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+      "summary_raw": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre. The post Street bisects limestone-clad conference centre in Nîmes by 3XN appeared first on Dezeen .",
+      "published": "2026-12-19T11:00:00+00:00",
+      "summary_th": "สตูดิโอ 3XN จากเดนมาร์ก ออกแบบศูนย์ประชุมกรุหินปูนในเมืองนีมส์ ประเทศฝรั่งเศส ซึ่งถูกถนนเดิมในย่านประวัติศาสตร์ผ่ากลางพื้นที่ ทำให้ตัวอาคารดูเหมือนถูกแบ่งออกเป็นสองส่วนอย่างกลมกลืน"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "summary_raw": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+      "published": "2026-12-19T10:00:00-05:00",
+      "summary_th": "The Verge เผยแพร่คู่มือแนะนำของขวัญวันหยุดสำหรับเด็กประจำปี 2026 ช่วยแก้ปัญหาให้ผู้ปกครองในการเลือกซื้อของเล่นและเกมที่เหมาะสมกับช่วงวัยและพฤติกรรมที่เปลี่ยนแปลงอย่างรวดเร็วของเด็ก ๆ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary_raw": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "published": "2026-12-19T10:00:00-05:00",
+      "summary_th": "บทสรุปวงการ AI ประจำปี 2026 โดย Hayden Field ชี้ให้เห็นพัฒนาการครั้งใหญ่ที่ AI ก้าวข้ามจากแชทบอตสู่การเป็นเอเจนต์ที่มีความสามารถสูงขึ้นอย่างก้าวกระโดด ท่ากระแสวิพากษ์วิจารณ์จากสังคมที่รุนแรงขึ้นเช่นกัน"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "The top 10 home interiors of 2026",
+      "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+      "summary_raw": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen .",
+      "published": "2026-12-19T10:00:00+00:00",
+      "summary_th": "เว็บไซต์ Dezeen รวบรวม 10 สุดยอดการตกแต่งภายในที่อยู่อาศัยประจำปี 2026 โดยมีผลงานเด่นหลากหลายสไตล์ ตั้งแต่อพาร์ตเมนต์ลอฟท์ของ Sabine Marcelis ไปจนถึงบ้านกะลาสีเรือเก่าแก่ในศตวรรษที่ 19"
     },
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "ประเทศบางนา มี ‘สนามแร็กเก็ต’ เป็นของตัวเองแล้ว รวมหลายกีฬาใช้ ‘ไม้ตี’ ตั้งแต่เทนนิสถึงปิงปอง แล้วยังมี แร็กเก็ตแล็บ ขายอุปกรณ์ครบชุดด้วย",
-      "link": "https://brandinside.asia/beat-discovery-new-phase/",
-      "summary_raw": "ภิรัชบุรีกรุ๊ป เปิดตัว ‘บีทดิสคัฟเวอรี่ เฟส 2’ สนามกีฬาและช้อปแร็กเก็ตครบวงจร ในย่านบางนา-อุดมสุข รับกระแสรักสุขภาพ และตลาดกีฬาแร็กเก็ตในไทย ที่เติบโตเฉลี่ยต่อปีมากกว่า 20% The post ประเทศบางนา มี ‘สนามแร็กเก็ต’ เป็นของตัวเองแล้ว รวมหลายกีฬาใช้ ‘ไม้ตี’ ตั้งแต่เทนนิสถึงปิงปอง แล้วยังมี แร็กเก็ตแล็บ ขายอุปกรณ์ครบชุดด้วย first appeared on Brand Inside .",
-      "published": "2026-12-18T09:32:59+00:00",
-      "summary_th": "ภิรัชบุรีกรุ๊ป เปิดตัว ‘บีทดิสคัฟเวอรี่ เฟส 2’ สนามกีฬาและศูนย์รวมกีฬาแร็กเก็ตครบวงจรในย่านบางนา-อุดมสุข เพื่อรองรับเทรนด์รักสุขภาพและตลาดกีฬาไม้ตีที่เติบโตกว่า 20% ต่อปี"
+      "title": "เกิดอะไรขึ้นบ้างใน Tomorrowland Thailand 2026? เงินสะพัดกว่า 5 พันล้านบาท เปิดเบื้องหลังดีลระดับโลก พร้อมลุ้นปี 2027 จัด 2 สัปดาห์แบบเบลเยียม",
+      "link": "https://brandinside.asia/recap-what-happened-at-tomorrowland-thailand-2026/",
+      "summary_raw": "ปิดฉากไปเรียบร้อยแล้วสำหรับ Tomorrowland Thailand 2026 เทศกาลดนตรีอิเล็กทรอนิกส์ระดับโลกที่เลือกประเทศไทยเป็นจุดหมายปลายทางแห่งแรกในเอเชียสำหรับการจัดงานเต็มรูปแบบ ระหว่างวันที่ 11–13 ธันวาคม 2569 ณ Wisdom Valley เขาไม้แก้ว ชลบุรี The post เกิดอะไรขึ้นบ้างใน Tomorrowland Thailand 2026? เงินสะพัดกว่า 5 พันล้านบาท เปิดเบื้องหลังดีลระดับโลก พร้อมลุ้นปี 2027 จัด 2 สัปดาห์แบบเบลเยียม first appeared on Brand Inside .",
+      "published": "2026-12-19T09:28:56+00:00",
+      "summary_th": "เทศกาลดนตรี Tomorrowland Thailand 2026 ปิดฉากลงอย่างยิ่งใหญ่ที่ชลบุรี สร้างเงินสะพัดกว่า 5,000 ล้านบาท พร้อมเตรียมลุ้นจัดงานยาว 2 สัปดาห์เต็มในปี 2027"
     },
     {
-      "source": "Hugging Face Blog",
-      "category": "ai",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "summary_raw": "",
-      "published": "2026-12-18T05:00:13+00:00",
-      "summary_th": "รายงานวิเคราะห์การถอดเสียงภาษาอาหรับด้วย NVIDIA Nemotron 3.5 Transcribe และเหตุผลที่ภาษาของคำสั่ง (Prompt) มีความสำคัญ"
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary_raw": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "published": "2026-12-19T09:00:00-05:00",
+      "summary_th": "เกม Grand Theft Auto VI สร้างสถิติเปิดตัวยิ่งใหญ่ที่สุดในสหรัฐฯ ยืนยันว่าผลงานสร้างสรรค์ทางวัฒนธรรมระดับชิ้นเอกนี้เกิดจากฝีมือมนุษย์และความใส่ใจในรายละเอียด ซึ่ง AI ไม่สามารถทดแทนได้"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "summary_raw": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]",
+      "published": "2026-12-19T09:00:00-05:00",
+      "summary_th": "เว็บไซต์ทดสอบผลิตภัณฑ์ Rtings พบบันทึกที่น่าสงสัยในเฟิร์มแวร์ทีวีหลายแบรนด์ เช่น Samsung, Hisense, TCL และ LG ซึ่งมีการใส่ชื่อและอ้างอิงถึงการทดสอบของ Rtings ซ่อนไว้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+      "link": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+      "summary_raw": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio. The post CAN reimagines london terraced home through brazilian modernism and industrial metalwork appeared first on designboom .",
+      "published": "2026-12-19T08:45:15+00:00",
+      "summary_th": "สำนักออกแบบ CAN รีโนเวทบ้านทาวน์เฮดในลอนดอน ผสมผสานสไตล์โมเดิร์นแบบบราซิลและงานโลหะอุตสาหกรรม เข้ากับคอนกรีตเปลือย อิฐ และกระเบื้องเคลือบทำมือ พร้อมส่วนต่อขยายด้านหลังและลานบ้านโค้งมนเชื่อมสองชั้นเข้าด้วยกัน"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "หรือว่าบุฟเฟ่ต์จะมาถูกทาง? Grill & Ground บุฟเฟ่ต์สลัดบาร์จากเครือ ‘โอ้กะจู๋’ เปิดสาขาแรกไปได้ครึ่งปี ขายดีจนต้องเพิ่มอีก 5 สาขาแล้ว",
+      "link": "https://brandinside.asia/grill-ground-becomes-new-growth-engine/",
+      "summary_raw": "หลังจากที่เครือ OKJ ประกาศเปิดตัวร้านอาหารแบรนด์ใหม่ ‘Grill &#038; Ground’ ไปเมื่อเดือนมิถุนายนที่ผ่านมา ใครจะไปคิดว่าแบรนด์นี้จะได้รับผลตอบรับอย่างดี จนสร้างยอดขายรวมของ 5 สาขาแรกไปแล้ว 84 ล้านบาท The post หรือว่าบุฟเฟ่ต์จะมาถูกทาง? Grill & Ground บุฟเฟ่ต์สลัดบาร์จากเครือ ‘โอ้กะจู๋’ เปิดสาขาแรกไปได้ครึ่งปี ขายดีจนต้องเพิ่มอีก 5 สาขาแล้ว first appeared on Brand Inside .",
+      "published": "2026-12-19T06:36:26+00:00",
+      "summary_th": "แบรนด์สลัดบาร์ 'Grill & Ground' ในเครือโอ้กะจู๋ เติบโตอย่างรวดเร็วหลังเปิดตัวได้ครึ่งปี กวาดยอดขาย 5 สาขาแรกไปแล้ว 84 ล้านบาท จนต้องเตรียมขยายเพิ่มอีก 5 สาขา"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "This week we launched our review of 2026",
+      "link": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/",
+      "summary_raw": "This week on Dezeen, we started rounding up all the best stories and projects on Dezeen this year for our 2026 review. The post This week we launched our review of 2026 appeared first on Dezeen .",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary_th": "Dezeen เริ่มต้นเผยแพร่บทสรุปประจำปี 2026 โดยรวบรวมเรื่องราวและโปรเจกต์งานออกแบบสถาปัตยกรรมและดีไซน์ที่ดีที่สุดตลอดรอบปีที่ผ่านมา เพื่อให้ผู้อ่านได้ย้อนชมผลงานโดดเด่นทั้งหมดในที่เดียว"
     }
   ]
 }
