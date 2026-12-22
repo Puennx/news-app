@@ -1,0 +1,340 @@
+{
+  "updated_at": "2026-12-22T06:04:06.767595+00:00",
+  "date": "2026-12-22",
+  "count": 37,
+  "items": [
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "summary_raw": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "published": "2026-12-22T05:53:00+00:00",
+      "summary_th": "ผู้เชี่ยวชาญด้านประกันภัยประเมินแนวโน้มปี 2027 อัตราเบี้ยประกันภัยเชิงพาณิชย์ในเอเชียอาจยังคงถูกกดดัน แม้ความเสี่ยงจากภัยพิบัติทางธรรมชาติและภูมิรัฐศาสตร์จะยังคงอยู่ก็ตาม"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ละครชายหญิงก็ไม่ทิ้ง ซีรีส์ GL ก็ดันไประดับโลก คนดูรายการข่าวก็ทะลุ 1,000 ล้านวิวต่อเดือน ช่อง 3 บอก ทีวีต้องดูได้ทุกกลุ่ม จะจับแต่อากงอาม่าไม่ได้ ลูกหลานก็ต้องมาด้วย",
+      "link": "https://brandinside.asia/tv-needs-to-focus-on-every-age-group-said-channel-3/",
+      "summary_raw": "การเป็นสถานีโทรทัศน์ไม่ได้แปลว่าต้องให้ความสำคัญแค่กับกลุ่มผู้ชมที่ยังดูทีวี แต่ควรให้ความสำคัญกับผู้ชมทุกกลุ่มตามความถนัด ตั้งแต่ Baby Boomer ยัน Gen Alpha The post ละครชายหญิงก็ไม่ทิ้ง ซีรีส์ GL ก็ดันไประดับโลก คนดูรายการข่าวก็ทะลุ 1,000 ล้านวิวต่อเดือน ช่อง 3 บอก ทีวีต้องดูได้ทุกกลุ่ม จะจับแต่อากงอาม่าไม่ได้ ลูกหลานก็ต้องมาด้วย first appeared on Brand Inside .",
+      "published": "2026-12-22T05:00:19+00:00",
+      "summary_th": "ช่อง 3 เผยกลยุทธ์สื่อยุคใหม่ มุ่งจับกลุ่มผู้ชมทุกช่วงวัยตั้งแต่ Baby Boomer ถึง Gen Alpha โดยซีรีส์ชายหญิงและซีรีส์ GL เติบโตในระดับโลก ด้านยอดวิวรายการข่าวทะลุ 1,000 ล้านวิวต่อเดือน"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
+      "summary_raw": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0",
+      "published": "2026-12-22T04:53:09+00:00",
+      "summary_th": "บทความทางเทคนิคเผยแพร่วิธีการสร้างระบบแสงเงาสากลแบบเรียลไทม์ (Real-Time Global Illumination) ผ่านเทคนิค Radiance Sweeping บนเว็บไซต์ Hacker News"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "summary_raw": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "published": "2026-12-22T04:04:18+00:00",
+      "summary_th": "โดนัลด์ ทรัมป์ วิจารณ์พรรคเดโมแครตหลังวุฒิสภาปฏิเสธร่างกฎหมายงบประมาณกลาโหมประจำปี เนื่องจากพยายามจำกัดอำนาจของประธานาธิบดีในการสั่งโจมตีอิหร่านเพิ่มเติม"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "summary_raw": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "published": "2026-12-22T03:49:39+00:00",
+      "summary_th": "Elon Musk ยืนยันว่ายานอวกาศ Starship ของ SpaceX พร้อมปฏิบัติการจริงแล้ว โดยเตรียมเดินหน้าขยายขนาดและสเกลการดำเนินงานในขั้นต่อไป"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "summary_raw": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0",
+      "published": "2026-12-22T03:39:25+00:00",
+      "summary_th": "โครงการโอเพนซอร์สใหม่บน GitHub นำเสนอปลั๊กอินสำหรับ Pi, Claude Code และ OpenCode ที่สามารถสลับระบบอัตโนมัติได้ทันทีเมื่อระบบ AI ปฏิเสธการตอบคำถาม"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "summary_raw": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48",
+      "published": "2026-12-22T03:33:41+00:00",
+      "summary_th": "รายงานจากบล็อกเกอร์เปิดเผยข้อมูลความเชื่อมโยงทางการเงินและเครือข่ายระหว่างสมาชิกรัฐสภาสหรัฐฯ บางรายกับบริษัทพัฒนา AI อย่าง Anthropic บนแพลตฟอร์ม Hacker News"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "summary_raw": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "published": "2026-12-22T03:10:35+00:00",
+      "summary_th": "Kevin Durant สตาร์ดัง NBA จากทีม Houston Rockets ยอมรับว่ารู้สึกช็อกและเสียใจ หลังแบรนด์กีฬาชื่อดัง Nike ตัดสินใจยกเลิกสัญญาระดับตลอดชีพ ยุติการร่วมงานกันยาวนานเกือบ 20 ปี"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "summary_raw": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "published": "2026-12-22T02:48:32+00:00",
+      "summary_th": "อัตราผลตอบแทนพันธบัตรจีนร่วงลงแตะระดับต่ำสุดเป็นประวัติการณ์ สร้างความกังวลเรื่องภาวะเศรษฐกิจซบเซาแบบญี่ปุ่น เนื่องจากประชาชนเน้นการออมและภาคธุรกิจไม่กล้ากู้ยืมเงิน"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "summary_raw": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 163 # Comments: 22",
+      "published": "2026-12-22T02:25:42+00:00",
+      "summary_th": "ระบบรักษาความปลอดภัยของ AI รุ่นใหม่อย่าง Claude Opus 5.6 ถูกวิจารณ์หลังตั้งค่าป้องกันที่เข้มงวดเกินไป จนปฏิเสธการช่วยผู้ใช้งานประมวลผลข้อมูลผังครอบครัว (Family tree)"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary_raw": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
+      "published": "2026-12-22T02:18:16+00:00",
+      "summary_th": "กระแสความนิยมและราคาให้บริการของ DeepSeek อาจเป็นปัจจัยสำคัญที่ผลักดันให้ Anthropic พยายามล็อบบี้และมีอิทธิพลต่อร่างกฎหมายควบคุม AI ของภาครัฐ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "summary_raw": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "published": "2026-12-21T22:11:56+00:00",
+      "summary_th": "EFF พัฒนาส่วนขยายเบราว์เซอร์ตัวใหม่ ช่วยตัดสรุปเนื้อหา AI ออกจากหน้าผลการค้นหาของ Google และ Bing เหลือไว้เพียงลิงก์เว็บไซต์ตรง เพื่อความรวดเร็วในการใช้งาน"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "summary_raw": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "published": "2026-12-21T22:08:11+00:00",
+      "summary_th": "สภาผู้แทนราษฎรสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออกปัญญาประดิษฐ์ ท่ามกลางกระแสข่าวอื้อฉาวของซีอีโอ Nvidia เพื่อสกัดกั้นการเข้าถึงชิป AI ขั้นสูงของประเทศจีน"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary_raw": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "published": "2026-12-21T21:55:48+00:00",
+      "summary_th": "Satya Nadella ซีอีโอ Microsoft เขียนบทความวิจารณ์ห้องปฏิบัติการ AI อย่างรุนแรง ที่สร้างวิกฤตด้านความปลอดภัยทางไซเบอร์ขึ้นมาเอง แต่กลับฉวยโอกาสทำกำไรจากปัญหาที่พวกเขาสร้างขึ้น"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "summary_raw": "Developers are turning free data export into shareable cards.",
+      "published": "2026-12-21T21:44:38+00:00",
+      "summary_th": "กลุ่มนักพัฒนาอิสระ (Vibe coders) สร้างเครื่องมือดึงข้อมูลการออกกำลังกายฟรีจากแอป Strava เพื่อทำบัตรสรุปผลงานประจำปีแชร์กันเอง เลี่ยงค่าบริการ 80 ดอลลาร์ของฟีเจอร์ Year in Sport"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
+      "link": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
+      "summary_raw": "a house built from straw, a relocatable japanese cabin, and a cavernous brick dwelling are among our favorite houses of 2026. The post the best houses of 2026: 10 extraordinary examples of residential architecture appeared first on designboom .",
+      "published": "2026-12-21T21:35:56+00:00",
+      "summary_th": "designboom รวบรวม 10 สถาปัตยกรรมที่อยู่อาศัยยอดเยี่ยมประจำปี 2026 โดดเด่นด้วยความหลากหลาย เช่น บ้านฟาง เคบินญี่ปุ่นถอดประกอบได้ และบ้านอิฐรูปทรงถ้ำที่สะท้อนแนวคิดการอยู่อาศัยยุคใหม่อย่างสร้างสรรค์"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary_raw": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "published": "2026-12-21T21:35:40+00:00",
+      "summary_th": "OpenAI ผ่อนคลายข้อจำกัดโมเดลปัญญาประดิษฐ์สำหรับผู้เชี่ยวชาญด้านความปลอดภัยไซเบอร์ พร้อมเปิดตัวโมเดลใหม่ที่ช่วยให้ทีมนักพัฒนาระบบสามารถตรวจพบและแก้ไขช่องโหว่ได้อย่างรวดเร็วยิ่งขึ้น"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "summary_raw": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "published": "2026-12-21T21:31:05+00:00",
+      "summary_th": "ภาพยนตร์ Avengers: Doomsday ได้รับกระแสวิจารณ์ผสมผสาน โดยมีฉากแอ็กชันและช่วงเวลาที่กินใจผู้ดู แต่ภาพรวมยังขาดความกลมกล่อมและไม่สามารถร้อยเรียงเรื่องราวให้ดึงดูดใจได้อย่างแท้จริง"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "summary_raw": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "published": "2026-12-21T21:08:03+00:00",
+      "summary_th": "นักปรัชญาคาทอลิกสะท้อนมุมมองเกี่ยวกับอนาคตที่ AI อาจมีความฉลาดเหนือมนุษย์ พร้อมตั้งคำถามและเสนอแนวทางเกี่ยวกับคุณค่าและอัตลักษณ์ที่ยังคงทำให้มนุษย์มีความพิเศษ"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary_raw": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "published": "2026-12-21T20:14:47+00:00",
+      "summary_th": "Google ชี้แจงกรณีลบบล็อกโพสต์เกี่ยวกับ AI Search และปริมาณการเข้าชมที่ลดลง โดยระบุว่าเป็นความผิดพลาดเชิงกองบรรณาธิการ เนื้อหามีกว้างเกินไปและไม่สะท้อนแนวทางอย่างเป็นทางการของทีมค้นหา"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary_raw": "Pricing will remain the same for both models.",
+      "published": "2026-12-21T19:30:00+00:00",
+      "summary_th": "Anthropic เปิดตัวโมเดล AI ใหม่ Sonnet และ Opus พร้อมทักษะด้านการสร้างภาพสามมิติที่พัฒนาขึ้น โดยยืนยันว่าจะคงราคาให้บริการในระดับเดิมสำหรับทั้งสองรุ่น"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "link": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
+      "summary_raw": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Celsius Ovens by Asko Among Swedish appliance brand Asko's latest releases are its Celsius Ovens, which aim to give home chefs unparalleled control of temperature, steam and humidity levels. The cooking experience is [&#8230;] The post Celsius Ovens by Asko among 12 new products on Dezeen Showroom appeared first on Dezeen .",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary_th": "แบรนด์เครื่องใช้ไฟฟ้า Asko จากสวีเดน เปิดตัวเตาอบไฮเทค Celsius Ovens บนแพลตฟอร์ม Dezeen Showroom มุ่งเน้นการควบคุมอุณหภูมิ ไอน้ำ และความชื้นได้อย่างแม่นยำ เพื่อยกระดับประสบการณ์การทำอาหารระดับมืออาชีพสำหรับเชฟประจำบ้าน"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary_raw": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "published": "2026-12-21T18:13:37+00:00",
+      "summary_th": "Neel Nanda นักวิจัยด้านความสามารถในการตีความของ AI จาก Google DeepMind ประกาศลาออกเนื่องจากกังวลต่อการพัฒนา AI ที่รวดเร็วเกินไป พร้อมเรียกร้องให้ภาครัฐเข้ามาควบคุมเพื่อป้องกันความเสี่ยง"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "summary_raw": "",
+      "published": "2026-12-21T18:12:39+00:00",
+      "summary_th": "DFlash2 drafters เพิ่มประสิทธิภาพการทำงานของ LFM3 บนแล็ปท็อปและโทรศัพท์มือถือให้เร็วขึ้นสูงสุดถึง 4.5 เท่า ช่วยให้การประมวลผลและการทำงานด้าน AI บนอุปกรณ์พกภารราบรื่นยิ่งขึ้น"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary_raw": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "published": "2026-12-21T18:05:26-05:00",
+      "summary_th": "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออกชิป 3 ฉบับ ส่งตรงถึงประธานาธิบดีโดนัลด์ ทรัมป์ หลังเกิดอื้อฉาวด้านความปลอดภัยครั้งใหญ่ที่เกี่ยวข้องกับบริษัท Nvidia เมื่อช่วงปลายปีที่ผ่านมา"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Ten houses that \"harness the potential of nature\" in the Pacific Northwest",
+      "link": "https://www.dezeen.com/2026/12/21/new-northwest-architecture-book-lauren-gallow/",
+      "summary_raw": "New Northwest: Residential Architecture in the Evergreen State showcases the lineage of the particular craft-centric modernism of the region. The post Ten houses that &quot;harness the potential of nature&quot; in the Pacific Northwest appeared first on Dezeen .",
+      "published": "2026-12-21T18:00:00+00:00",
+      "summary_th": "หนังสือ New Northwest: Residential Architecture in the Evergreen State นำเสนอผลงานสถาปัตยกรรมที่อยู่อาศัย 10 แห่งในภูมิภาคแปซิฟิกตะวันตกเฉียงเหนือ ซึ่งสะท้อนแนวคิดการผสานงานออกแบบสมัยใหม่เข้ากับธรรมชาติอย่างลงตัว"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary_raw": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+      "published": "2026-12-21T17:37:01-05:00",
+      "summary_th": "วุฒิสภาสหรัฐฯ มีมติ 73 ต่อ 25 ผ่านร่างกฎหมายต่ออายุมาตรา 702 ของกฎหมายสอดแนมข่าวกรองต่างประเทศ (FISA) อนุญาตให้รัฐบาลดักฟังการสื่อสารของชาวต่างชาติได้โดยไม่ต้องมีหมายศาล ท่ามกลางเสียงวิจารณ์"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "the best car designs of 2026: from electric concepts to supercars",
+      "link": "https://www.designboom.com/technology/top-10-cars-of-2026/",
+      "summary_raw": "from ferrari’s first fully electric car to MSCHF’s surreal automotive sculptures, these ten projects explore the changing relationship between design, technology, and the automobile. The post the best car designs of 2026: from electric concepts to supercars appeared first on designboom .",
+      "published": "2026-12-21T17:22:42+00:00",
+      "summary_th": "designboom คัด 10 งานออกแบบรถยนต์ยอดเยี่ยมปี 2026 ตั้งแต่รถยนต์ไฟฟ้าคันแรกของเฟอร์รารี ไปจนถึงประติมากรรมยานยนต์สุดล้ำจาก MSCHF สะท้อนความสัมพันธ์ที่เปลี่ยนไประหว่างดีไซน์ เทคโนโลยี และยานยนต์"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "ai",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary_raw": "",
+      "published": "2026-12-21T17:08:49+00:00",
+      "summary_th": "การควบคุมหุ่นยนต์ Microduck แบบอัตโนมัติ (Agentic Control) ผ่านแพลตฟอร์ม Isaac Sim และ Jetson Orin Nano ช่วยเพิ่มศักยภาพการจำลองสถานการณ์และการประมวลผลงานหุ่นยนต์อัจฉริยะ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary_raw": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "published": "2026-12-21T16:42:20-05:00",
+      "summary_th": "เคอร์เนล Linux 7.4 ปล่อยอัปเดตอย่างเป็นทางการ เพิ่มการรองรับ HDMI 2.1 สำหรับการ์ดจอ AMD ช่วยให้แสดงผลความละเอียดสูงและอัตรารีเฟรชเรตที่สูงขึ้น พร้อมรองรับระบบ VRR และ ALLM เต็มรูปแบบ"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "summary_raw": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+      "published": "2026-12-21T15:50:41-05:00",
+      "summary_th": "NASA เผยแพร่ภาพถ่ายชุดสุดท้ายจากยานอบิตเตอร์ Mars Odyssey หลังสิ้นสุดภารกิจ 26 ปีที่โคจรรอบดาวอหาร ภาพขาวดำแสดงให้เห็นภูมิประเทศสำคัญ รวมถึงหลุมอุกกาบาต Gale ที่ยานสำรวจ Curiosity ลงจอดในปี 2012"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary_raw": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "published": "2026-12-21T14:00:00-05:00",
+      "summary_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดล AI รุ่นใหม่สำหรับการทำงานทั่วไป แต่เผชิญเสียงวิจารณ์หลังมีการกำหนดนโยบายบล็อกไม่ให้โมเดลช่วยเหลืองานวิจัยด้าน AI บางประเภท"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Steel-clad home in Melbourne deliberately \"gives little to the street\"",
+      "link": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/",
+      "summary_raw": "A corrugated metal facade encloses this pared-back family home in Melbourne, designed by New York studio Sorenson Office and Partners and local practice WithWarmth Studio. The post Steel-clad home in Melbourne deliberately &quot;gives little to the street&quot; appeared first on Dezeen .",
+      "published": "2026-12-21T11:30:00+00:00",
+      "summary_th": "สตูดิโอ Sorenson Office and Partners จากนิวยอร์ก ร่วมกับ WithWarmth Studio ในท้องถิ่น ออกแบบบ้านพักอาศัยในเมลเบิร์นที่มีฟาซาดโลหะลูกฟูกหุ้มภายนอก โดยจงใจออกแบบให้เปิดเผยพื้นที่ภายในสู่ถนนน้อยที่สุดเพื่อความเป็นส่วนตัว"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Micro launches \"world's smallest SUV\"",
+      "link": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
+      "summary_raw": "The manufacturer behind the viral Microlino bubble car has unveiled an equally tiny, electric SUV that combines four-wheel drive with a diminutive length of just under three metres. The post Micro launches &quot;world&#039;s smallest SUV&quot; appeared first on Dezeen .",
+      "published": "2026-12-21T11:15:00+00:00",
+      "summary_th": "Micro ผู้ผลิตรถยนต์จิ๋ว Microlino เปิดตัว SUV ไฟฟ้ารุ่นใหม่ขนาดเล็กที่สุดในโลก ยาวไม่ถึง 3 เมตร มาพร้อมระบบขับเคลื่อนสี่ล้อ ผสานความกะทัดรัดเข้ากับสมรรถนะการใช้งานจริงได้อย่างลงตัว"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Populous unveils first new Saudi World Cup stadium",
+      "link": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
+      "summary_raw": "Populous has completed the 47,000-seat Aramco Stadium in Al Khobar, Saudi Arabia, ahead of the 2034 FIFA World Cup and the upcoming 2027 AFC Asian Cup. The post Populous unveils first new Saudi World Cup stadium appeared first on Dezeen .",
+      "published": "2026-12-21T11:00:00+00:00",
+      "summary_th": "Populous สถาปนิกผู้รับผิดชอบโครงการ สร้างสนาม Aramco Stadium ความจุ 47,000 ที่นั่ง ในเมืองอัลคอบาร์ ประเทศซาอุดีอาระเบีย เสร็จสมบูรณ์แล้ว เตรียมรองรับการแข่งขันฟุตบอลโลก 2034 และเอเชียนคัพ 2027"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "designboom readers mark 2026: meet the design winners voted by our community",
+      "link": "https://www.designboom.com/design/designboom-readers-mark-2026-design-winners/",
+      "summary_raw": "two lamps and a sofa make up this year's winners, each starting from its material. The post designboom readers mark 2026: meet the design winners voted by our community appeared first on designboom .",
+      "published": "2026-12-21T09:20:50+00:00",
+      "summary_th": "ผลโหวตจากผู้อ่าน designboom ประจำปี 2026 ประกาศรายชื่อผลงานดีไซน์ยอดเยี่ยม โดยมีโคมไฟ 2 ชิ้น และโซฟา 1 ชิ้นคว้ารางวัล ซึ่งทั้งหมดโดดเด่นด้วยการเริ่มต้นคิดค้นจากคุณสมบัติของวัสดุโดยตรง"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
+      "link": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
+      "summary_raw": "tato architects splits the family house into two diagonally offset volumes, making room for gardens and daylight. The post 45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects appeared first on designboom .",
+      "published": "2026-12-21T07:15:06+00:00",
+      "summary_th": "Tato Architects ออกแบบบ้านพักอาศัยในเมืองอากาชิ โดยแบ่งอาคารออกเป็นสองส่วนวางเหลื่อมกันทำมุม 45 องศา คั่นด้วยโถงบันไดกรจก เพื่อเพิ่มพื้นที่สวนหย่อมและรับแสงธรรมชาติเข้าสู่ตัวบ้านได้อย่างทั่วถึง"
+    }
+  ]
+}
