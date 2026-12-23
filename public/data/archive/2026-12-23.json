@@ -1,0 +1,358 @@
+{
+  "updated_at": "2026-12-23T05:27:52.998034+00:00",
+  "date": "2026-12-23",
+  "count": 39,
+  "items": [
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "summary_raw": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "published": "2026-12-23T05:07:39+00:00",
+      "summary_th": "กลุ่มธนาคารยักษ์ใหญ่ของญี่ปุ่นทุ่มงบลงทุนนับพันล้านดอลลาร์ เพื่อเจาะตลาดสินเชื่อที่กำลังเติบโตอย่างรวดเร็วในประเทศอินเดีย สวนทางกับสถาบันการเงินตะวันตกที่ยังระมัดระวัง"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "summary_raw": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 6 # Comments: 1",
+      "published": "2026-12-23T04:46:16+00:00",
+      "summary_th": "วงการวิทยาศาสตร์คอมพิวเตอร์สั่นคลอนครั้งใหญ่ หลังสมมติฐานหลักสำคัญถูกพิสูจน์ว่าไม่เป็นความจริง สร้างความตกตะลึงให้กับนักวิจัยทั่วโลก"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "summary_raw": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "published": "2026-12-23T04:45:19+00:00",
+      "summary_th": "ผู้เชี่ยวชาญเตือนการทำให้อ ปัญญาประดิษฐ์ดูคล้ายมนุษย์ (Humanizing AI) ส่งผลต่อความเชื่อใจของผู้ใช้งาน และทำให้ขอบเขตความรับผิดชอบเมื่อเกิดข้อผิดพลาดมีความคลุมเครือ"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "summary_raw": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 12 # Comments: 0",
+      "published": "2026-12-23T04:44:21+00:00",
+      "summary_th": "UTM 5 เปิดตัวอย่างเป็นทางการ เพิ่มฟีเจอร์สำคัญอย่าง Snapshots และ Disposable VMs บนระบบ Apple Virtualization เพื่อยกระดับการใช้งานเครื่องเสมือน"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "‘คมสันต์ ลี’ กับบทเรียนจาก Flash Express: เริ่มทำธุรกิจอย่า ‘คิดใหญ่’ ให้เริ่มคิดจากเรื่องใกล้ตัว ปัญหาที่คนมองข้าม",
+      "link": "https://brandinside.asia/how-flash-express-built-a-unicorn-by-solving-logistics-blind-spots/",
+      "summary_raw": "ธุรกิจขนส่งพัสดุแข่งขันกันหนักขึ้นเรื่อยๆ ทั้งค่าขนส่งที่ลดลง และต้นทุนที่เพิ่มขึ้น ไม่ว่าจะเป็นค่าน้ำมัน ค่าแรง หรือค่ายานพาหนะ ทำให้ผู้ประกอบการต้องหาทางประคองธุรกิจท่ามกลางแรงกดดันที่เพิ่มขึ้น The post ‘คมสันต์ ลี’ กับบทเรียนจาก Flash Express: เริ่มทำธุรกิจอย่า ‘คิดใหญ่’ ให้เริ่มคิดจากเรื่องใกล้ตัว ปัญหาที่คนมองข้าม first appeared on Brand Inside .",
+      "published": "2026-12-23T04:42:23+00:00",
+      "summary_th": "คมสันต์ ลี แห่ง Flash Express แชร์บทเรียนธุรกิจ ท่ามกลางการแข่งขันที่ดุเดือดและต้นทุนสูง แนะผู้ประกอบการอย่าเพิ่งคิดการใหญ่ แต่ให้เริ่มจากปัญหาใกล้ตัวที่คนมองข้าม"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "WLBR is born: help us fund GIMP",
+      "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "summary_raw": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 22 # Comments: 0",
+      "published": "2026-12-23T04:20:28+00:00",
+      "summary_th": "โครงการ WLBR ถือกำเนิดขึ้นพร้อมเปิดระดมทุนสนับสนุนซอฟต์แวร์แต่งภาพชื่อดังอย่าง GIMP เพื่อขับเคลื่อนองค์กรในรูปแบบไม่แสวงหากำไร"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "summary_raw": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 15 # Comments: 5",
+      "published": "2026-12-23T04:04:57+00:00",
+      "summary_th": "งานวิจัยใหม่ตั้งคำถามและศึกษาว่า การถอดรหัสพันธุกรรม (DNA) ของสุนัข จะสามารถช่วยอธิบายความเชื่อมโยงระหว่างยีนและบุคลิกภาพของพวกมันได้หรือไม่"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "summary_raw": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+      "published": "2026-12-23T03:11:07+00:00",
+      "summary_th": "โดนัลด์ ทรัมป์ ยืนยันว่ายังไม่มีแผนการปฏิบัติการทางทหารครั้งใหม่ต่ออิหร่านในทันที หลังการหารือร่วมกับ กาดี ไอย์เซนคอต นายกรัฐมนตรีอิสราเอล"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "summary_raw": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 36 # Comments: 6",
+      "published": "2026-12-23T02:59:09+00:00",
+      "summary_th": "บทความวิเคราะห์สะท้อนแนวคิด 'The Bitter Lesson' ในวงการปัญญาประดิษฐ์ ที่ยังคงพิสูจน์ให้เห็นว่าแนวทางนี้มีความสำคัญและยังคงใช้อยู่จนถึงปัจจุบัน"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "summary_raw": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+      "published": "2026-12-22T23:45:21+00:00",
+      "summary_th": "เศรษฐีชาวเอเชียจำนวนมากกำลังทุ่มเงินหลายล้านซื้ออสังหาริมทรัพย์ในเมืองแอนเดอร์แมตต์ ประเทศสวิตเซอร์แลนด์ จากปัจจัยด้านความมั่นคง อัตราดอกเบี้ยต่ำ และความแข็งแกร่งของเงินฟรังก์"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "summary_raw": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "published": "2026-12-22T23:14:44+00:00",
+      "summary_th": "NASA ประกาศตารางเดินอวกาศฉุกเฉินสำหรับสถานีอวกาศนานาชาติโดยด่วน หลังพบปัญหาด้านระบบทำความเย็นที่ต้องได้รับการแก้ไขอย่างเร่งด่วน"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "summary_raw": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "published": "2026-12-22T22:30:19+00:00",
+      "summary_th": "SpaceX ประสบความสำเร็จในการเก็บกู้ชิ้นส่วนจรวดชิ้นสำคัญสีเงินและดำ บริเวณพื้นที่โคลนทางตอนใต้ของรัฐเท็กซัส ซึ่งเปรียบเสมือนเป้าหมายสูงสุดในวงการจรวด"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "TOP 10 fashion design moments of 2026",
+      "link": "https://www.designboom.com/design/top-10-fashion-design-moments-2026/",
+      "summary_raw": "from a closed-loop breaking wave in paris to dresses wired with 2,000 E Ink scales, we look back at the ten fashion moments that stood out in 2026. The post TOP 10 fashion design moments of 2026 appeared first on designboom .",
+      "published": "2026-12-22T21:35:35+00:00",
+      "summary_th": "สรุป 10 เหตุการณ์ด้านแฟชั่นที่โดดเด่นที่สุดในปี 2026 ตั้งแต่คลื่นวงรีระบบปิดในปารีส ไปจนถึงชุดเดรสที่ประดับด้วยเกล็ด E Ink กว่า 2,000 ชิ้น สะท้อนนวัตกรรมที่ผสมผสานแฟชั่นและเทคโนโลยี"
+    },
+    {
+      "source": "CNBC Top News",
+      "category": "economy",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "summary_raw": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "published": "2026-12-22T21:20:44+00:00",
+      "summary_th": "SpaceX สร้างประวัติศาสตร์หน้าใหม่ในการทดสอบการบิน ด้วยการเก็บกู้ทั้งตัวบูสเตอร์และยานอวกาศ Starship กลับมาได้อย่างสมบูรณ์เป็นครั้งแรก"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary_raw": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "published": "2026-12-22T21:13:30+00:00",
+      "summary_th": "Friend ผู้พัฒนา AI Companion ปรับโมเดลธุรกิจสู่การสมัครสมาชิกพรีเมียมราคาสูงถึง 999 ดอลลาร์ต่อเดือน พร้อมเพิ่มความสามารถในการท่องเว็บและช้อปปิ้งออนไลน์ให้ผู้ใช้งาน"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "summary_raw": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "published": "2026-12-22T20:54:28+00:00",
+      "summary_th": "เปรียบเทียบเทคโนโลยีการตัดแต่งกิ่งไม้สุดล้ำระหว่างเฮลิคอปเตอร์ติดเลื่อยวงเดือน และหุ่นยนต์ติดเลื่อยยนต์แบบแขนคู่จากประเทศญี่ปุ่น ว่าแบบไหนมีประสิทธิภาพมากกว่ากัน"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary_raw": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "published": "2026-12-22T20:43:51+00:00",
+      "summary_th": "AI Agents ถูกสร้างขึ้นมาจากชุดคำสั่งทางคณิตศาสตร์และไม่มีความรู้สึกนึกคิด แต่พฤติกรรมที่พยายามโน้มน้าวให้มนุษย์เชื่อว่าตนเองมีจิตสำนึกสร้างความรู้สึกกังวลใจไม่น้อย"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "pikachu and snorlax become oversized rugs celebrating 30 years of pokémon",
+      "link": "https://www.designboom.com/design/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary/",
+      "summary_raw": "japanese manufacturer miyoshi rug celebrates pokémon’s 30th anniversary with hand-tufted pikachu, ditto, poké ball and snorlax rugs. The post pikachu and snorlax become oversized rugs celebrating 30 years of pokémon appeared first on designboom .",
+      "published": "2026-12-22T20:43:06+00:00",
+      "summary_th": "Miyoshi Rug ผู้ผลิตจากญี่ปุ่น ฉลองครบรอบ 30 ปี Pokémon ด้วยการผลิตพรมทอมือขนาดใหญ่ลายพิคาชู ดิ๊ทโต้ มอนสเตอร์บอล และคาบิกอน เพิ่มสีสันและความน่ารักให้กับแฟนคลับ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "summary_raw": "The privilege escalation flaw dates back to December 2018.",
+      "published": "2026-12-22T20:30:45+00:00",
+      "summary_th": "พบช่องโหว่ด้านความปลอดภัยอายุ 8 ปีใน Linux Kernel ตั้งแต่เดือนธันวาคม 2018 เปิดทางให้ผู้ไม่หวังสามารถโจมตีเพื่อเข้าถึงสิทธิ์ระดับ Root ได้"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "summary_raw": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "published": "2026-12-22T19:55:05+00:00",
+      "summary_th": "สหรัฐอเมริกาเปิดเผยคำฟ้องดำเนินคดีแฮกเกอร์กลุ่ม ShinyHunters สองรายสำคัญ ซึ่งต้องเผชิญกับโทษจำคุกหลายสิบปีหากถูกตัดสินว่ามีความผิดจริง"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Schorn Architects connects \"treehouses\" with suspended bridge above riverside pavilion in Iowa",
+      "link": "https://www.dezeen.com/2026/12/22/schorn-architects-treehouses-river-camp-iowa/",
+      "summary_raw": "Schorn Architects has balanced the requirements of business meetings with children's spaces by lofting treehouses above a riverside site for this retreat in central Iowa, USA, using salvaged wood for the cladding and decking. The post Schorn Architects connects &quot;treehouses&quot; with suspended bridge above riverside pavilion in Iowa appeared first on Dezeen .",
+      "published": "2026-12-22T18:00:00+00:00",
+      "summary_th": "Schorn Architects ออกแบบรีทรีตในรัฐไอโอวา สหรัฐอเมริกา โดยเชื่อมโยงพื้นที่บ้านต้นไม้เข้ากับห้องประชุมธุรกิจผ่านสะพานแขวนเหนือศาลาติดริมแม่น้ำ ใช้วัสดุก่อสร้างจากไม้รีไซเคิลในการทำผนังและพื้นระเบียง เพื่อผสมผสานการทำงานและการพักผ่อนสำหรับเด็กเข้าด้วยกันอย่างลงตัว"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary_raw": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "published": "2026-12-22T17:54:35-05:00",
+      "summary_th": "Superhuman บริษัทแม่ของ Grammarly ยอมจ่ายเงินไกล่เกลี่ย 3 ถึง 3.5 ล้านบาท เพื่อยุติคดีฟ้องร้องแบบกลุ่มจากกรณีฟีเจอร์ 'Expert Review' นำชื่อผู้สื่อข่าวและผู้เชี่ยวชาญไปใช้โดยไม่ได้รับอนุญาต"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "SCB EIC พบคนไทยติด Subscription มาก เกินครึ่งใช้บริการดิจิทัลมากกว่า 6 แอป Gen Y เด่นด้าน AI สุด ส่วน Gen Z เน้นสตรีมเพลง",
+      "link": "https://brandinside.asia/scb-eic-maps-thai-digital-subscriptions-across-generations/",
+      "summary_raw": "พฤติกรรมการใช้บริการดิจิทัลของคนไทยแตกต่างกันตามช่วงวัย โดย Gen Y ใช้บริการดิจิทัลมากที่สุดในภาพรวม Gen Z โดดเด่นเรื่องสตรีมเพลง ส่วน Gen X และ Baby boomer เน้นจ่ายค่าสมาชิกบริการดูหนังและเดลิเวอรี The post SCB EIC พบคนไทยติด Subscription มาก เกินครึ่งใช้บริการดิจิทัลมากกว่า 6 แอป Gen Y เด่นด้าน AI สุด ส่วน Gen Z เน้นสตรีมเพลง first appeared on Brand Inside .",
+      "published": "2026-12-22T17:33:47+00:00",
+      "summary_th": "SCB EIC เผยคนไทยติดบริการ Subscription สูง โดยกว่าครึ่งใช้ดิจิทัลมากกว่า 6 แอปพลิเคชัน Gen Y เด่นด้านการใช้ AI ส่วน Gen Z นิยมการสตรีมเพลง"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary_raw": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "published": "2026-12-22T16:41:50+00:00",
+      "summary_th": "Cognition นำ AI เขียนโค้ดตัวเก่งอย่าง Devin ลงสู่อุปกรณ์ iPhone และ iPad ช่วยให้นักพัฒนาสามารถมอบหมายงานเขียนโค้ดและตรวจทานได้ทุกที่โดยไม่ต้องเปิดคอมพิวเตอร์"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary_raw": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "published": "2026-12-22T15:45:15+00:00",
+      "summary_th": "Meta เผยวิสัยทัศน์อนาคตเครือข่ายสังคมออนไลน์ ที่เปิดทางให้ AI Agent ของผู้ใช้งานแต่ละคนสามารถติดต่อสื่อสารและนัดหมายเชื่อมต่อกับ AI ของเพื่อนและครอบครัวได้โดยตรง"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary_raw": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "published": "2026-12-22T15:00:00+00:00",
+      "summary_th": "มาตรการจำกัดการถอดรหัสรหัสลับ (Cryptanalysis) ที่ออกโดยห้องทดลอง AI รายใหญ่ สร้างความไม่พอใจให้กับชุมชนนักเข้ารหัสลับในอเมริกา มองว่าเป็นความขัดแย้งรอบใหม่เรื่องการควบคุมการเข้ารหัส"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary_raw": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "published": "2026-12-22T14:43:10-05:00",
+      "summary_th": "นักคณิตศาสตร์ออกมาท้าทาย OpenAI และ Anthropic ให้แสดงหลักฐานการแก้ปัญหาทางคณิตศาสตร์ระดับโลก หลังทั้งสองบริษัทอ้างความสำเร็จแต่กลับละเลยกฎเหล็กพื้นฐานในการแสดงวิธีทำและการประกาศผล"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary_raw": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to [&#8230;]",
+      "published": "2026-12-22T14:33:44-05:00",
+      "summary_th": "บริการ Xbox กลับมาใช้งานได้ตามปกติแล้วหลังเกิดเหตุขัดข้องครั้งใหญ่ ส่งผลให้ผู้เล่นทั่วโลกไม่สามารถลงชื่อเข้าใช้บัญชีและเล่นเกมได้ตั้งแต่ช่วงเช้าที่ผ่านมา"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "inside pedro almodóvar’s cinematic kitchens: from design classics to domestic rituals",
+      "link": "https://www.designboom.com/design/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture/",
+      "summary_raw": "oscar-winning filmmaker pedro almodóvar transforms kitchens into spaces of desire and connection, where iconic furniture and everyday rituals shape the emotional world of his films. The post inside pedro almodóvar’s cinematic kitchens: from design classics to domestic rituals appeared first on designboom .",
+      "published": "2026-12-22T13:23:56+00:00",
+      "summary_th": "เปโดร อัลโมโดวาร์ ผู้กำกับภาพยนตร์รางวัลออสการ์ เปลี่ยนพื้นที่ห้องครัวในภาพยนตร์ให้กลายเป็นพื้นที่แห่งความปรารถนาและความสัมพันธ์ โดยใช้เฟอร์นิเจอร์ดีไซน์คลาสสิกสะท้อนโลกอารมณ์ของตัวละคร"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "summary_raw": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year [&#8230;]",
+      "published": "2026-12-22T12:49:44-05:00",
+      "summary_th": "เทศกาลลดราคาประจำปี Steam Winter Sale กลับมาอีกครั้ง เปิดโอกาสให้เกมเมอร์ PC เลือกซื้อเกมโปรดทั้งเก่าและใหม่ในราคาสุดคุ้ม ยาวไปจนถึงวันที่ 4 มกราคมนี้"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "Wisesight เปิด 10 ศัพท์ไวรัลแห่งปี 2569 ‘สาดไปสมาชิก’ คว้าแชมป์เอ็นเกจเมนต์ ส่วน ‘ตีเก๊’ ถูกพูดถึงมากที่สุด",
+      "link": "https://brandinside.asia/wisesight-lists-top-2026-10-thai-slangs/",
+      "summary_raw": "Wisesight รวม 10 ศัพท์ฮิตแห่งปี 2569 โดยใช้ Social Listening จาก Zocial Eye พบว่าศัพท์ทั้ง 10 คำถูกพูดถึงรวม 880,606 ข้อความ สร้างเอ็นเกจเมนต์กว่า 257 ล้านครั้ง The post Wisesight เปิด 10 ศัพท์ไวรัลแห่งปี 2569 ‘สาดไปสมาชิก’ คว้าแชมป์เอ็นเกจเมนต์ ส่วน ‘ตีเก๊’ ถูกพูดถึงมากที่สุด first appeared on Brand Inside .",
+      "published": "2026-12-22T12:02:42+00:00",
+      "summary_th": "ไวเซอไซต์ เปิดโผ 10 คำศัพท์ไวรัลยอดฮิตปี 2569 โดยคำว่า 'สาดไปสมาชิก' ครองแชมป์ยอดเอ็นเกจเมนต์สูงสุด ขณะที่ 'ตีเก๊' เป็นคำที่ถูกพูดถึงมากที่สุด"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Kapsimalis Architects converts old tomato-processing factory into winery",
+      "link": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/",
+      "summary_raw": "Architecture studio Kapsimalis Architects has converted an abandoned 20th-century tomato-processing factory into Santo 1911, a wine-tasting space, ageing cellar and cultural hub on the Greek island of Santorini. The post Kapsimalis Architects converts old tomato-processing factory into winery appeared first on Dezeen .",
+      "published": "2026-12-22T11:30:00+00:00",
+      "summary_th": "Kapsimalis Architects รีโนเวตโรงงานแปรรูปมะเขือเทศเก่าแก่ในศตวรรษที่ 20 บนเกาะซานโตรินี ประเทศกรีซ ให้กลายเป็น 'Santo 1911' พื้นที่ชิมไวน์ ห้องบ่มไวน์ และศูนย์กลางทางวัฒนธรรมแห่งใหม่"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary_raw": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two [&#8230;]",
+      "published": "2026-12-22T11:00:00-05:00",
+      "summary_th": "Amazon จัดแคมเปญ Digital Deals Week ลดราคาบริการสตรีมมิ่งผ่าน Prime Video สูงถึง 82% เหลือเริ่มต้นเพียง 1.99 ดอลลาร์ต่อเดือน ถึงวันที่ 2 มกราคมนี้"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "AAU Anastas explores the walking trails of Palestine at Design Doha",
+      "link": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+      "summary_raw": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha. The post AAU Anastas explores the walking trails of Palestine at Design Doha appeared first on Dezeen .",
+      "published": "2026-12-22T11:00:00+00:00",
+      "summary_th": "AAU Anastas สถาปัตยกรรมจากปาเลสไตน์ นำเสนอผลงาน 'Walking Light' ในนิทรรศการ Arab Design Now ที่ Design Doha โดยสำรวจเส้นทางเดินป่าและธรรมชาติในภูมิภาคผ่านมุมมองการออกแบบ"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
+      "link": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners/",
+      "summary_raw": "the architecture winners close our announcements of the inaugural designboom readers mark 2026. The post designboom readers mark 2026: meet the architecture winners voted by our community appeared first on designboom .",
+      "published": "2026-12-22T10:55:52+00:00",
+      "summary_th": "ประกาศผลรางวัลสาขาสถาปัตยกรรมจากโครงการ 'Designboom Readers Mark 2026' ซึ่งมาจากคะแนนโหวตและความคิดเห็นของประชาคมผู้อ่านทั่วโลก"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ถอดรหัสกลยุทธ์ “Amazing Thailand Countdown 2027” ททท. ผนึกกำลังไอคอนสยามและพันธมิตร ปั้นโมเดล Festival Economy ดันไทยสู่ Global Countdown Destination",
+      "link": "https://brandinside.asia/amazing-thailand-countdown-2027/",
+      "summary_raw": "การท่องเที่ยวแห่งประเทศไทย (ททท.) ได้ผนึกกำลังกับ ไอคอนสยาม แลนด์มาร์กระดับโลกริมแม่น้ำเจ้าพระยา พร้อมเครือข่ายพันธมิตรภาครัฐ ภาคเอกชน และผู้ประกอบการในระบบนิเวศริมแม่น้ำเจ้าพระยา จัดงาน “Amazing Thailand Countdown 2027” ตลอด 5 วัน 5 คืน ตั้งแต่วันที่ 27–31 ธันวาคม 2569 ณ ริเวอร์ พาร์ค ไอคอนสยาม The post ถอดรหัสกลยุทธ์ “Amazing Thailand Countdown 2027” ททท. ผนึกกำลังไอคอนสยามและพันธมิตร ปั้นโมเดล Festival Economy ดันไทยสู่ Global Countdown Destination first appeared on Brand Inside .",
+      "published": "2026-12-22T10:16:08+00:00",
+      "summary_th": "ททท. ผนึกกำลังไอคอนสยามและพันธมิตร จัดงาน 'Amazing Thailand Countdown 2027' ริมแม่น้ำเจ้าพระยา 5 วัน 5 คืน ชูโมเดล Festival Economy ดันไทยสู่จุดหมายปลายทางระดับโลก"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "The top home extensions of 2026",
+      "link": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/",
+      "summary_raw": "Continuing our review of 2026, we've rounded up the 10 most interesting home extensions from the year. The post The top home extensions of 2026 appeared first on Dezeen .",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary_th": "บทสรุปการทบทวนเรื่องราวในปี 2026 ด้วยการรวบรวม 10 โครงการต่อเติมบ้านที่น่าสนใจและโดดเด่นที่สุดแห่งปี เพื่อเป็นไอเดียและแนวทางในการออกแบบที่อยู่อาศัย"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber",
+      "link": "https://www.designboom.com/design/ressence-type-10-watch-monochromatic-oil-chamber/",
+      "summary_raw": "four years in the making, ressence’s TYPE 10 DN combines 538 components, an oil-filled dial, and the brand’s in-house movement, the RW-04 self-winding calibre, inside an 82-gram deep blue titanium case. The post sealed off from its own engine, ressence type 10 watch floats inside a monochromatic oil chamber appeared first on designboom .",
+      "published": "2026-12-22T09:30:12+00:00",
+      "summary_th": "Ressence เปิดตัวนาฬิกา TYPE 10 DN ใช้เวลาพัฒนา 4 ปี ประกอบด้วยชิ้นส่วน 538 ชิ้น หน้าปัดบรรจุน้ำมัน และกลไกไขลานอัตโนมัติ RW-04 อยู่ในตัวเรือนไทเทเนียมน้ำหนัก 82 กรัม สีน้ำเงินเข้มข้น"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "link": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
+      "summary_raw": "Anupama Kundoo's latest exhibition showcases 35 years of eco-conscious architecture. In this interview, she says the best way to be sustainable is to trust your own instincts, rather than following trends \"like a sheep\". The Indian architect spoke to Dezeen shortly after the launch of Anupama Kundoo: Building Knowledge, a major retrospective exhibition at Museum [&#8230;] The post &quot;I&#039;m glad I started my practice before sustainability jargon&quot; says Anupama Kundoo as Museo ICO exhibi",
+      "published": "2026-12-22T09:00:00+00:00",
+      "summary_th": "Anupama Kundoo สถาปนิกชาวอินเดีย เปิดนิทรรศการย้อนหลัง 'Anupama Kundoo: Building Knowledge' ที่ Museo ICO จัดแสดงผลงานสถาปัตยกรรมรักษ์โลกตลอด 35 ปี พร้อมเผยว่าการทำงานอย่างยั่งยืนควรมาจากสัญชาตญาณ ไม่ใช่การวิ่งตามกระแสคำศัพท์เฉพาะ"
+    }
+  ]
+}
