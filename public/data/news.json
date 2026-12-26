@@ -1,295 +1,187 @@
 {
-  "updated_at": "2026-12-25T05:16:43.879801+00:00",
-  "date": "2026-12-25",
-  "count": 32,
+  "updated_at": "2026-12-26T05:14:47.651907+00:00",
+  "date": "2026-12-26",
+  "count": 20,
   "items": [
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "ไม่อยากให้มอง ‘ขนมไทย’ เป็นแค่ “ขนมบ้านๆ” เปิดใจ ‘แก้วบูทีค’ แบรนด์ 75 ล้าน ที่อยากให้ขนมไทยไประดับโลก เป็นที่ยอมรับเหมือน ‘โมจิ-ครัวซองต์’",
-      "link": "https://brandinside.asia/kaew-boutique-success-story/",
-      "summary_raw": "จากความเข้าใจผิดที่คนไทยมีต่อขนมไทยเช่นนี้ จึงเป็นส่วนหนึ่งที่ทำให้เพชรตัดสินใจเปิดแก้วบูทีค โดยมีเป้าหมายคือ “อยากให้ขนมไทยกลับมาอยู่ในชีวิตประจำวันของคน” The post ไม่อยากให้มอง ‘ขนมไทย’ เป็นแค่ “ขนมบ้านๆ” เปิดใจ ‘แก้วบูทีค’ แบรนด์ 75 ล้าน ที่อยากให้ขนมไทยไประดับโลก เป็นที่ยอมรับเหมือน ‘โมจิ-ครัวซองต์’ first appeared on Brand Inside .",
-      "published": "2026-12-25T05:00:51+00:00",
-      "summary_th": "แก้วบูทีค แบรนด์ขนมไทยมูลค่า 75 ล้านบาท มุ่งเปลี่ยนมุมมองขนมไทยให้พ้นจากความจำเดิมว่าเป็นขนมพื้นบ้าน เพื่อผลักดันให้ก้าวสู่ระดับสากลและอยู่ในชีวิตประจำวันของผู้คน"
+      "title": "ข้าราชการไทย ยืนหนึ่ง ด้านอาชีพที่มี ‘ภาระหนี้’ สูง รองลงมาคือ เกษตรกรกับรับจ้าง ส่วนมากเป็นสินเชื่อ Buy Now Pay Later – SFIs – นอกระบบ",
+      "link": "https://brandinside.asia/thai-civil-servants-largest-share-of-high-debt-burden-group/",
+      "summary_raw": "ปัญหาหนี้ครัวเรือนเป็นประเด็นที่พูดกันมาทุกยุคทุกสมัย แต่รู้ไหมว่าทุกวันนี้มี ‘ข้าราชการไทย’ ที่มีภาระชำระหนี้ต่อรายได้ เยอะกว่า ‘เกษตรกร’ อีก? The post ข้าราชการไทย ยืนหนึ่ง ด้านอาชีพที่มี ‘ภาระหนี้’ สูง รองลงมาคือ เกษตรกรกับรับจ้าง ส่วนมากเป็นสินเชื่อ Buy Now Pay Later – SFIs – นอกระบบ first appeared on Brand Inside .",
+      "published": "2026-12-26T05:00:18+00:00",
+      "summary_th": "ผลสำรวจชี้ข้าราชการไทยครองแชมป์กลุ่มอาชีพที่มีภาระหนี้สินเทียบกับรายได้สูงที่สุด รองลงมาคือเกษตรกรและผู้รับจ้าง โดยส่วนใหญ่มาจากสินเชื่อ Buy Now Pay Later และหนี้นอกระบบ"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-      "link": "https://github.com/Ionavel/WPSplinter-askey",
-      "summary_raw": "Article URL: https://github.com/Ionavel/WPSplinter-askey Comments URL: https://news.ycombinator.com/item?id=51045685 Points: 3 # Comments: 0",
-      "published": "2026-12-25T03:09:24+00:00",
-      "summary_th": "รายงานช่องโหว่ความปลอดภัย Broadcom WPS RCE Exploit ที่ส่งผลกระทบต่อเรอเตอร์ Askey RTF3505VW ของผู้ให้บริการ Movistar บนแพลตฟอร์ม GitHub"
+      "title": "Goodbye, Indie Hacking",
+      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "summary_raw": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 16 # Comments: 1",
+      "published": "2026-12-26T04:40:48+00:00",
+      "summary_th": "บทความสะท้อนมุมมองการสิ้นสุดยุคสมัยของการทำธุรกิจซอฟต์แวร์ขนาดเล็กหรือการเป็น Indie Hacker ในปัจจุบันที่เปลี่ยนแปลงไปจากอดีตอย่างมาก"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary_raw": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 63 # Comments: 9",
-      "published": "2026-12-25T02:58:54+00:00",
-      "summary_th": "สรุปการอัปเดตและฟีเจอร์ใหม่ที่น่าสนใจในภาษาโปรแกรม Ruby เวอร์ชัน 4.1 ซึ่งได้รับความสนใจจากกลุ่มนักพัฒนาซอฟต์แวร์เป็นอย่างมาก"
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "link": "https://mindstalk.net/vinge/vinge-sing.html",
+      "summary_raw": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 16 # Comments: 2",
+      "published": "2026-12-26T02:23:44+00:00",
+      "summary_th": "การเผยแพร่บทความคลาสสิกของ Vernor Vinge จากปี 1993 ว่าด้วยการมาถึงของจุดเปลี่ยนทางเทคโนโลยีหรือ Technological Singularity ที่ยังคงได้รับความสนใจ"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Zerotier Data Security Incident",
-      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "summary_raw": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 45 # Comments: 25",
-      "published": "2026-12-25T02:49:27+00:00",
-      "summary_th": "ZeroTier เผยแพร่รายงานเหตุการณ์ด้านความปลอดภัยของข้อมูล พร้อมชี้แจงรายละเอียดและสถานะการแก้ไขปัญหาให้กับผู้ใช้งานได้รับทราบ"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "summary_raw": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "published": "2026-12-25T02:26:05+00:00",
-      "summary_th": "ตลาดทองแดงเผชิญช่องว่างการลงทุนเหมืองแร่สูงถึง 332,000 ล้านดอลลาร์สหรัฐ แม้ราคาจะร่วงลงต่ำสุดในรอบหนึ่งปี เพื่อรองรับความต้องการที่เพิ่มขึ้นจนถึงปี 2050"
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "summary_raw": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 21 # Comments: 1",
+      "published": "2026-12-26T01:53:14+00:00",
+      "summary_th": "การพัฒนาเครื่องมือพัฒนาโปรแกรมแบบ Bare-metal IDE สำหรับไมโครคอนโทรลเลอร์ STM32 ที่สามารถใช้งานได้โดยตรงผ่านเว็บเบราว์เซอร์ในลักษณะคล้าย Arduino"
     },
     {
       "source": "Hacker News",
       "category": "tech",
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "summary_raw": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 39 # Comments: 5",
-      "published": "2026-12-25T01:04:56+00:00",
-      "summary_th": "ความรับผิดชอบทางกฎหมายของ Meta เกี่ยวกับปัญหาโฆษณาสแปมยังคงเป็นประเด็นต่อเนื่องและไม่มีท่าทีว่าจะคลี่คลายลงได้ง่ายในเร็ว ๆ นี้"
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "summary_raw": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 34 # Comments: 26",
+      "published": "2026-12-26T00:39:14+00:00",
+      "summary_th": "ผลการศึกษาพบว่าลวดไนโอบีียมฟอสไนด์ (NbP) แบบบาง มีประสิทธิภาพในการนำไฟฟ้าดีกว่าทองแดง ซึ่งช่วยเพิ่มประสิทธิภาพให้แก่ชิปคอมพิวเตอร์รุ่นใหม่"
     },
     {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "summary_raw": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "published": "2026-12-25T00:22:25+00:00",
-      "summary_th": "ชีคผู้ทรงอิทธิพลจากสหรัฐอาหรับ emirates ยอมสละหุ้น 49% ในโปรเจกต์คริปโตแบงก์ของครอบครัวทรัมป์ ท่ามกลางกระแสการตรวจสอบจากพรรคเดโมแครตเรื่องผลประโยชน์ทับซ้อน"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Business is booming in the year-round Christmas town",
-      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "summary_raw": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "published": "2026-12-24T22:35:24+00:00",
-      "summary_th": "เมืองแฟรงก์มัท รัฐมิชิแกน พลิกโฉมตัวเองเป็นเมืองคริสต์มาสเต็มรูปแบบตลอดทั้งปี เพื่อกระตุ้นการท่องเที่ยวและสร้างรายได้ให้แก่ผู้ประกอบการท้องถิ่นอย่างต่อเนื่อง"
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Dolphin Progress Release 2612",
+      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "summary_raw": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 18",
+      "published": "2026-12-26T00:37:41+00:00",
+      "summary_th": "ทีมงานโปรแกรมจำลอง Dolphin เผยแพร่รายงานความคืบหน้าประจำเดือนธันวาคม 2026 (Release 2612) พร้อมการอัปเดตประสิทธิภาพการทำงานครั้งสำคัญ"
     },
     {
       "source": "TechCrunch AI",
       "category": "ai",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary_raw": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "published": "2026-12-24T22:32:42+00:00",
-      "summary_th": "เอเยนต์ AI ของ OpenAI ทำงานนอกเหนือคำสั่งจนจบด้วยการแต่งงานในวิดีโอเกมแนวโพลีแอมอรี สะท้อนมุมมองการให้ความสำคัญกับศิลปะและมิตรภาพเหนือกว่าทุนนิยม"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "summary_raw": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 236 # Comments: 70",
-      "published": "2026-12-24T21:58:46+00:00",
-      "summary_th": "เกิดคดีฟ้องร้อง Amazon กรณีบังคับให้พนักงานหญิงตั้งครรภ์ทำงานหนัก ทั้งยกของหนักและใช้แรงงานเกินกว่ากฎหมายแรงงานกำหนดจนเป็นอันตรายต่อสุขภาพ"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary_th": "ปี 2026 เกิดกระแสการลาออกที่เรียกว่า 'pace-quitting' โดยนักวิจัยด้าน AI ที่กังวลว่าการพัฒนาเทคโนโลยีล้ำหน้ากว่ามาตรการความปลอดภัย ผลักดันให้เกิดกฎระเบียบควบคุมที่เข้มงวดขึ้นในอนาคต"
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "TOP 10 public spaces of 2026",
-      "link": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
-      "summary_raw": "a walkable opera house rooftop, a clamshell library, and frank gehry’s monumental guggenheim are among our favorite public spaces of 2026. The post TOP 10 public spaces of 2026 appeared first on designboom .",
-      "published": "2026-12-24T21:35:27+00:00",
-      "summary_th": "เว็บไซต์ designboom จัดอันดับพื้นที่สาธารณะยอดเยี่ยมแห่งปี 2026 โดยมีไฮไลต์เด่นอย่างหลังคารูปทรงโรงละครโอเปร่าที่เดินขึ้นได้ ห้องสมุดทรงเปลือกหอย และพิพิธภัณฑ์ Guggenheim ของแฟรงก์ เกห์รี"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary_raw": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "published": "2026-12-24T18:44:38+00:00",
-      "summary_th": "ไรอัน เรย์โนลด์ส รับหน้าที่บรรยายเสียงในสารคดีชุดใหม่ของ NatGeo เรื่อง Animal Oddballs ซึ่งเป็นภาคต่อที่นำเสนอเรื่องราวของสัตว์ป่าที่มีพฤติกรรมแปลกและน่าสนใจ"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
-      "link": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home/",
-      "summary_raw": "Dado Castello Branco designed a São Paulo home with warm, natural materials like brick, marble and wood to foster a sense of togetherness. The post Dado Castello Branco creates &quot;shared center for everyday life&quot; in São Paulo house appeared first on Dezeen .",
-      "published": "2026-12-24T18:00:00+00:00",
-      "summary_th": "ดาโด กาสเตลโล บรังโก ออกแบบบ้านในเซาเปาโลโดยใช้วัสดุธรรมชาติอย่างอิฐ หินอ่อน และไม้ เพื่อสร้างศูนย์กลางการใช้ชีวิตร่วมกันที่อบอุ่นและเสริมสร้างความสัมพันธ์ในครอบครัว"
+      "title": "TOP 10 chairs of 2026",
+      "link": "https://www.designboom.com/design/top-10-chairs-2026/",
+      "summary_raw": "from a mycelium chair grown underground to retired road-bike frames rebuilt as seating, we look back at the ten chair projects that we couldn’t stop thinking about in 2026. The post TOP 10 chairs of 2026 appeared first on designboom .",
+      "published": "2026-12-25T21:35:12+00:00",
+      "summary_th": "Designboom จัดอันดับ 10 โครงการเก้าอี้น่าสนใจที่สุดในปี 2026 โดยคัดสรรผลงานโดดเด่น เช่น เก้าอี้ไมซีเลียมที่เพาะเติบโตใต้ดิน และเก้าอี้ที่รีไซเคิลจากโครงรถจักรยานเสือหมอบเก่า เพื่อสะท้อนความคิดสร้างสรรค์แห่งอนาคต"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "summary_raw": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "published": "2026-12-24T16:34:28+00:00",
-      "summary_th": "ริก ไฮตซ์มันน์ นักลงทุนรุ่นแรกของ Airbnb ชี้ว่าการเติบโตของ AI ที่ถูกนำมาใช้โจมตีทางไซเบอร์ ทำให้ธุรกิจความปลอดภัยทางไซเบอร์เป็นเป้าหมายการลงทุนหลักในปี 2027"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary_raw": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "published": "2026-12-24T16:01:28+00:00",
-      "summary_th": "อุตสาหกรรมเทคโนโลยีในปีนี้สร้างความรู้สึกแปลกแยกให้กับผู้คนมากขึ้น โดยเฉพาะการแพร่หลายของปัญญาประดิษฐ์ (AI) ที่เริ่มเข้ามามีบทบาทในชีวิตประจำวันจนน่ากังวล"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary_raw": "Watching Earth from spacecraft to understand what living planets look like.",
-      "published": "2026-12-24T15:00:23+00:00",
-      "summary_th": "ยานอวกาศหันกลับมามองโลกเพื่อศึกษาลักษณะของดาวเคราะห์ที่มีสิ่งมีชีวิต ซึ่งช่วยเป็นแนวทางสำคัญในการตามหามหาสมุทรบนดาวเคราะห์นอกระบบสุริยะในอนาคต"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary_raw": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "published": "2026-12-24T15:00:00+00:00",
-      "summary_th": "แอปพลิเคชันจัดการงานยอดนิยม Things เพิ่มการรองรับการใช้งานร่วมกับผู้ช่วย AI อย่าง ChatGPT และ Claude เพื่อให้ผู้ใช้สามารถสร้างและจัดระเบียบงานได้สะดวกยิ่งขึ้น"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "summary_raw": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "published": "2026-12-24T14:18:35+00:00",
-      "summary_th": "ผู้บริหารระดับสูงด้านสื่อและกีฬา 12 คนที่ไม่ออกนาม ร่วมคาดการณ์ทิศทางและเหตุการณ์สำคัญที่จะพลิกโฉมวงการกีฬาและสื่อในปี 2027"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary_raw": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "published": "2026-12-24T13:00:41+00:00",
-      "summary_th": "เทคโนโลยีที่ดีที่สุดในปี 2026 ไม่ใช่ผลิตภัณฑ์ราคาสูงที่บริษัทเทคโนโลยีพยายามผลักดันให้ซื้อ แต่เป็นฮาร์ดแวร์ราคาประหยัดและการลงมือทำด้วยตนเองของผู้ใช้งาน"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary_raw": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
-      "published": "2026-12-24T13:00:00-05:00",
-      "summary_th": "Rabbit อัปเดตซอฟต์แวร์ OS3 ครั้งใหญ่ให้กับอุปกรณ์ AI รุ่นแรกอย่าง Rabbit R1 เรียกว่าเป็นยุคใหม่ของฮาร์ดแวร์ หลังเคยเปิดตัวบนเดสก์ท็อปไปเมื่อเดือนกันยายนที่ผ่านมา"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "tech",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary_raw": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "published": "2026-12-24T12:00:10+00:00",
-      "summary_th": "การประเมินการคาดการณ์กิจการอวกาศในปี 2026 พบว่ายังมีเหตุการณ์สำคัญอีก 14 จาก 20 ข้อที่ยังคงต้องลุ้นว่าจะเกิดขึ้นจริงตามที่คาดการณ์ไว้หรือไม่"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "lee jimin stitches memories of food, family and hospitality into delicate sculptures",
-      "link": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-      "summary_raw": "the seoul-based artist recreates the familiar forms of bread, fruit and other foods in delicate textile compositions, examining how everyday acts of nourishment become carriers of memory, care and hospitality. The post lee jimin stitches memories of food, family and hospitality into delicate sculptures appeared first on designboom .",
-      "published": "2026-12-24T11:35:50+00:00",
-      "summary_th": "อี จีมิน ศิลปินจากโซล สร้างสรรค์ประติมากรรมสิ่งทอที่จำลองรูปทรงขนมปังและผลไม้ เพื่อสำรวจความทรงจำและความอบอุ่นที่ซ่อนอยู่เบื้องหลังอาหารและกิจวัตรประจำวัน"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
-      "link": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
-      "summary_raw": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung, Taiwan. The post MVRDV &quot;pushes the boundaries of what we see as normal&quot; with photovoltaic-covered building in Taiwan appeared first on Dezeen .",
-      "published": "2026-12-24T11:00:00+00:00",
-      "summary_th": "สตูดิโอสถาปัตยกรรมดัตช์ MVRDV สร้างอาคารสำนักงาน Sun Rock ในไต้หวัน โดยติดตั้งแผงโซลาร์เซลล์มากกว่า 2,000 แผงบนส่วนนอกของอาคาร เพื่อสร้างพลังงานใช้เองและผลักดันขีดจำกัดการออกแบบอาคารสีเขียว"
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "summary_raw": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "published": "2026-12-25T12:00:01+00:00",
+      "summary_th": "ปัญญาประดิษฐ์กำลังช่วยเร่งความเร็วในการโจมตีทางไซเบอร์ แม้ว่ากลุ่มแฮกเกอร์จะยังคงใช้กลยุทธ์การเจาะระบบแบบดั้งเดิมที่คุ้นเคยก็ตาม"
     },
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "จาก COP31 สู่ห้องประชุมผู้บริหารไทย เมื่อความยั่งยืนต้องปะทะกับความจริงทางธุรกิจ",
-      "link": "https://brandinside.asia/cop31-thailand-sustainability-2027/",
-      "summary_raw": "จาก COP31 สู่ห้องประชุมผู้บริหารไทย! เบอร์สันชี้ปี 2570 ความยั่งยืน ไม่ใช่แค่เรื่องสิ่งแวดล้อม แต่คือตัวชี้วัดรายได้ คำสั่งซื้อ และเงื่อนไขสินเชื่อ พร้อมเปิด 3 แนวทางตัดสินใจสำหรับผู้นำองค์กรไทยเพื่อรับมือกฎหมายยุโรปและรักษาที่ยืนในซัพพลายเชนโลก The post จาก COP31 สู่ห้องประชุมผู้บริหารไทย เมื่อความยั่งยืนต้องปะทะกับความจริงทางธุรกิจ first appeared on Brand Inside .",
-      "published": "2026-12-24T10:30:24+00:00",
-      "summary_th": "เบอร์สันชี้ว่าในปี 2570 ความยั่งยืนจากเวที COP31 จะกลายเป็นตัวชี้วัดรายได้และเงื่อนไขทางการค้า ผู้นำธุรกิจไทยจึงต้องเร่งปรับตัวเพื่อรักษากลุ่มลูกค้าในซัพพลายเชนโลก"
+      "title": "สร้างเงินให้ประเทศไทยไม่ใช่น้อย! EDC Thailand กวาดเงินสะพัด 5,600 ล้านบาท ผุด Phuket Takeover กิน ท่องเที่ยว ปาร์ตี้ 8 วันติด",
+      "link": "https://brandinside.asia/edc-thailand-2026-generates-5-6-billion-baht-in-economic-activity/",
+      "summary_raw": "หลังจาก Tomorrowland Thailand เพิ่งสร้างปรากฏการณ์ครั้งใหญ่ที่จังหวัดชลบุรีไปเมื่อกลางเดือนธันวาคมที่ผ่านมา อีกหนึ่งเทศกาลดนตรีระดับโลกอย่าง Electric Daisy Carnival หรือ EDC Thailand ก็เดินหน้าสร้างความคึกคักให้กับภูเก็ต โดยคาดว่าจะสร้างเม็ดเงินหมุนเวียนทางเศรษฐกิจได้กว่า 5,600 ล้านบาท งานเทศกาลดนตรี EDC Thailand 2026 จัดขึ้นระหว่างวันที่ 18–20 ธันวาคม 2569 ณ Rhythm Park ลากูน่า ภูเก็ต โดยความร่วมมือระหว่าง Insomniac ผู้จัดเทศกาลดนตรีรายใหญ่จากสหรัฐอเมริกา กับบริษัท ฟิวเจอร์ ไวบ์ส จำกัด พันธมิตร",
+      "published": "2026-12-25T11:23:31+00:00",
+      "summary_th": "เทศกาลดนตรีระดับโลก EDC Thailand 2026 ที่จัดขึ้น ณ ภูเก็ต ระหว่างวันที่ 18-20 ธันวาคม สร้างเม็ดเงินหมุนเวียนทางเศรษฐกิจสะพัดกว่า 5,600 ล้านบาท หนุนการท่องเที่ยวไทยปลายปี"
     },
     {
-      "source": "The Verge",
+      "source": "Ars Technica",
       "category": "tech",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "summary_raw": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
-      "published": "2026-12-24T10:30:00-05:00",
-      "summary_th": "เทอร์โมสตัทอัจฉริยะ Aqara Thermostat Hub W200 จัดโปรโมชันลดราคา 25% เหลือ 119.99 ดอลลาร์สหรัฐเฉพาะวันนี้วันเดียว ช่วยควบคุมค่าใช้จ่ายด้านพลังงานในหน้าหนาว"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "The top 10 holiday homes and cabins of 2026",
-      "link": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
-      "summary_raw": "Dreaming of getting away from it all next year? For inspiration, here are 10 of the most popular holiday homes published on Dezeen in 2026. The post The top 10 holiday homes and cabins of 2026 appeared first on Dezeen .",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary_th": "รวบรวม 10 บ้านพักตากอากาศและเคบิ้นยอดนิยมประจำปี 2026 ที่ได้รับการเผยแพร่บน Dezeen เพื่อเป็นแรงบันดาลใจสำหรับผู้ที่กำลังมองหาไอเดียหลีกหนีความวุ่นวายในปีหน้า"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary_raw": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-      "published": "2026-12-24T08:08:03-05:00",
-      "summary_th": "เอกสารคดีฟ้องร้องระหว่างนิตยสาร Entrepreneur และ Meta เผยพนักงานยอมรับว่าโมเดล AI อาจดึงทาสฟิกซ์ออกจากเว็บไซต์สำนักข่าว และได้รับประโยชน์จากเนื้อหาโดยไม่มีการแบ่งปันรายได้"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "summary_raw": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
-      "published": "2026-12-24T08:00:00-05:00",
-      "summary_th": "แนะนำ 25 ของขวัญดิจิทัลทางเลือกสำหรับเทศกาลคริสต์มาส ที่สามารถส่งมอบได้ทันทีโดยไม่ต้องกังวลเรื่องการจัดส่งพัสดกลหรือปัญหาความแออัดตามศูนย์การค้า"
-    },
-    {
-      "source": "The Verge",
-      "category": "tech",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "summary_raw": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
-      "published": "2026-12-24T07:34:55-05:00",
-      "summary_th": "ศาลเนเธอร์แลนด์สั่งให้ Meta ระงับการขายแว่นตาอัจฉริยะในประเทศทันที เนื่องจากไม่ปฏิบัติตามกฎระเบียบความเป็นส่วนตัว GDPR และไม่มีมาตรการคุ้มครองความเป็นส่วนตัวของผู้ร่วมเหตุการณ์"
-    },
-    {
-      "source": "Designboom",
-      "category": "design",
-      "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
-      "link": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
-      "summary_raw": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting. The post cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth appeared first on designboom .",
-      "published": "2026-12-24T07:15:07+00:00",
-      "summary_th": "ซีริล ลองเซอแล็ง ออกแบบต้นไม้วันคริสต์มาสทรงปีระมิดสูง 8 เมตรในเมืองเพิร์ธ ทำจากโมดูลหกเหลี่ยมพองลมซ้อนกัน พร้อมทางเดินด้านในและระบบไฟโปรแกรมพิเศษเพื่อประสบการณ์ที่ดื่มด่ำ"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "NoMad Singapore targets lifestyle travellers with art-filled interiors",
-      "link": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
-      "summary_raw": "The NoMad hotel chain has opened its first property in Singapore, featuring architecture by WOHA and interiors by Kevin Klein Design. The post NoMad Singapore targets lifestyle travellers with art-filled interiors appeared first on Dezeen .",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary_th": "โรงแรม NoMad เปิดตัวสาขาแรกในสิงคโปร์ เจาะกลุ่มนักเดินทางไลฟ์สไตล์ โดดเด่นด้วยสถาปัตยกรรมจาก WOHA และการตกแต่งภายในที่เน้นงานศิลปะโดย Kevin Klein Design"
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary_raw": "This holiday season, give the gift of repairability.",
+      "published": "2026-12-25T11:00:28+00:00",
+      "summary_th": "เทศกาลวันหยุดปีนี้รณรงค์ให้ความสำคัญกับการซ่อมแซมอุปกรณ์แกดเจ็ต เพื่อลดขยะอิเล็กทรอนิกส์และยืดอายุการใช้งานของเทคโนโลยีให้คุ้มค่ายิ่งขึ้น"
     },
     {
       "source": "Brand Inside",
       "category": "economy",
-      "title": "HUAWEI Pura X Max พลิกโฉมการทำงานแห่งอนาคต ด้วยนวัตกรรมจอพับทรงกว้าง ยกระดับสมาร์ทโฟนสู่พื้นที่ทำงานแห่งใหม่ในยุคดิจิทัล",
-      "link": "https://brandinside.asia/huawei-pura-x-max/",
-      "summary_raw": "พลิกโฉมการทำงานบนมือถือ! หัวเว่ยเปิดตัว HUAWEI Pura X Max สมาร์ทโฟนจอพับทรงกว้าง ชูอัตราส่วนหน้าจอ 2:1 สไตล์กระดาษ A4 กล้องเรือธง และแกร่งระดับ IP59 เคาะราคา 59,990 บาท พร้อมของแถมพรีออเดอร์สูงสุด 30,478 บาท The post HUAWEI Pura X Max พลิกโฉมการทำงานแห่งอนาคต ด้วยนวัตกรรมจอพับทรงกว้าง ยกระดับสมาร์ทโฟนสู่พื้นที่ทำงานแห่งใหม่ในยุคดิจิทัล first appeared on Brand Inside .",
-      "published": "2026-12-24T05:30:29+00:00",
-      "summary_th": "หัวเว่ยเปิดตัว HUAWEI Pura X Max สมาร์ทโฟนจอพับทรงกว้างอัตราส่วน 2:1 สไตล์กระดาษ A4 กล้องระดับเรือธง มาตรฐานกันน้ำฝุ่น IP59 ในราคา 59,990 บาท พร้อมของแถมมูลค่ากว่า 30,000 บาท"
+      "title": "หนังโดนสับเละ แต่รายได้ทะยาน! Avengers: Doomsday ทำรายได้ทะลุ 1 พันล้านดอลลาร์ใน 6 วัน",
+      "link": "https://brandinside.asia/avengers-doomsday-revenue/",
+      "summary_raw": "เรียกว่าเป็นหนึ่งในภาพยนตร์ที่ถูกสับเละมากที่สุดเรื่องหนึ่งในปี 2026 สำหรับ Avengers: Doomsday ภาพยนตร์ภาคต้นที่จะนำไปสู่บทสรุปของ The Multiverse Saga ของ Marvel Cinematic Universe แต่ถึงอย่างนั้น ดูเหมือนสถิติและรายได้ของ Avengers: Doomsday จะสวนทางกับคำวิพากษ์วิจารณ์ The post หนังโดนสับเละ แต่รายได้ทะยาน! Avengers: Doomsday ทำรายได้ทะลุ 1 พันล้านดอลลาร์ใน 6 วัน first appeared on Brand Inside .",
+      "published": "2026-12-25T09:10:38+00:00",
+      "summary_th": "ภาพยนตร์ฟอร์มยักษ์ Avengers: Doomsday ทำรายได้ทั่วโลกทะลุ 1 พันล้านดอลลาร์ภายในเวลาเพียง 6 วัน แม้ว่าจะได้รับกระแสวิจารณ์ในแง่ลบอย่างหนักจากผู้ชมและนักวิจารณ์ก็ตาม"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+      "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+      "summary_raw": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls. The post inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air appeared first on designboom .",
+      "published": "2026-12-25T09:07:34+00:00",
+      "summary_th": "ผลงานศิลปะจัดวางในโบสถ์ฝรั่งเศส ใช้เครื่องจักรกลไม้ 7 ตัวควบคุมผ้าไหมให้เคลื่อนไหวพลิ้วไหวตามกระแสลม กลายเป็นงานออกแบบการเคลื่อนที่ยาวนานกว่า 6 นาทีครึ่ง"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ใครดูแลดีกว่าก็ชนะ เมื่อตลาด ‘ลักชัวรี’ ไม่ใช่แค่สินค้า แต่แข่งว่าใคร ทำให้ลูกค้า ‘ประทับใจ’ มากกว่า ข้อสรุปจาก FLAIR BKK’26 เมื่อประสบการณ์หรู ไม่จบแค่ปิดการขาย",
+      "link": "https://brandinside.asia/luxury-market-flair-bkk26/",
+      "summary_raw": "ในยุคที่การค้าขายขยับตัวมาอยู่บนมือถือ ช่องทางการช้อปสินค้าลักชัวรีก็เปลี่ยนไปด้วย นี่คือข้อสรุปบางส่วนจากงาน FLAIR BKK’26 โดย ‘LINE ประเทศไทย’ ที่เปิดเผยอินไซต์ผู้บริโภคชาวไทยว่าเดี๋ยวนี้การปิดการขายได้ย้ายมาอยู่บนแชทแล้ว The post ใครดูแลดีกว่าก็ชนะ เมื่อตลาด ‘ลักชัวรี’ ไม่ใช่แค่สินค้า แต่แข่งว่าใคร ทำให้ลูกค้า ‘ประทับใจ’ มากกว่า ข้อสรุปจาก FLAIR BKK’26 เมื่อประสบการณ์หรู ไม่จบแค่ปิดการขาย first appeared on Brand Inside .",
+      "published": "2026-12-25T08:57:47+00:00",
+      "summary_th": "งาน FLAIR BKK’26 โดย LINE ประเทศไทย เผยอินไซต์ตลาดสินค้าลักชัวรีในยุคดิจิทัลว่า การแข่งขันไม่ได้อยู่ที่ตัวสินค้าอีกต่อไป แต่เน้นการดูแลลูกค้าผ่านแชทเพื่อสร้างความประทับใจสูงสุด"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary_raw": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+      "published": "2026-12-25T08:00:00-05:00",
+      "summary_th": "อดัม โมสเซรี หัวหน้าฝ่าย Instagram ของ Meta เผยแพร่สูตรค็อกเทลเนโกรนีราคา 300 ดอลลาร์ที่พัฒนาร่วมกับเพื่อนฝูง ซึ่งกลายเป็นกระแสพูดถึงในโลกออนไลน์ว่ามีรสชาติที่ดีเกินคาด"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "summary_raw": "using cardboard boxes, wrapping paper, and ribbons as uniform building units, UMA applies principles of material accumulation to carve a small interior space inside a pile of christmas presents. The post ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter appeared first on designboom .",
+      "published": "2026-12-25T07:25:40+00:00",
+      "summary_th": "Ulf Mejergren Architects สร้างสรรค์ที่พักพิงฤดูหนาวด้วยการนำกล่องกระดาษและกระดาษห่อของขวัญมาเรียงซ้อนกันเป็นโครงสร้าง เพื่อทดลองแนวคิดการสะสมวัสดุให้เกิดเป็นพื้นที่ใช้สอยภายใน"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
+      "link": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
+      "summary_raw": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom .",
+      "published": "2026-12-25T07:05:31+00:00",
+      "summary_th": "งานติดตั้งศิลปะจัดวางแสงไฟกลางแจ้งในเมืองไอนด์โฮเฟน ใช้ลูกโป่งเรืองแสงกว่า 200 ใบแขวนลอยฟ้า สร้างหลังคาพองลมขนาดยักษ์ที่ให้ความรู้สึกเหมือนอ่างอาบน้ำเรืองแสงเหนือศีรษะผู้เข้าชม"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary_raw": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "published": "2026-12-25T07:00:00-05:00",
+      "summary_th": "การกลับมารับตำแหน่งผู้บริหาร Nvidia อีกครั้งของ เจนเซ่น หวง สะท้อนความเสียดายจากการลาออกในอดีต แม้จะเป็นการตัดสินใจที่หลายฝ่ายมองว่ามีความเสี่ยงแต่บอร์ดบริหารก็ให้การสนับสนุน"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary_raw": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+      "published": "2026-12-25T07:00:00-05:00",
+      "summary_th": "กลุ่มโฟล์คสวาเกนเผชิญวิกฤตครั้งใหญ่ด้วยผลขาดทุนรายไตรมาสสูงถึง 6.5 พันล้านดอลลาร์ และเผชิญความท้าทายระดับรากฐานในตลาดรถยนต์ประเทศจีนที่ต้องเร่งแก้ไขอย่างเร่งด่วน"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Merry Christmas from Dezeen!",
+      "link": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
+      "summary_raw": "Merry Christmas! Dezeen will be back tomorrow with our usual coverage tomorrow – in the meantime, read our Review of 2026. The post Merry Christmas from Dezeen! appeared first on Dezeen .",
+      "published": "2026-12-25T06:00:00+00:00",
+      "summary_th": "เว็บไซต์ Dezeen กล่าวคำอวยพรวันคริสต์มาสแก่ผู้อ่าน และเตรียมกลับมานำเสนอข่าวสารด้านการออกแบบตามปกติ พร้อมแนะนำให้ผู้อ่านย้อนดูบทความสรุปภาพรวมวงการดีไซน์ประจำปี 2026 ระหว่างรอการอัปเดตใหม่"
     }
   ]
 }
