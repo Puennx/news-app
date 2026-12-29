@@ -1,205 +1,304 @@
 {
-  "updated_at": "2026-12-28T05:32:39.664502+00:00",
-  "date": "2026-12-28",
-  "count": 22,
+  "updated_at": "2026-12-29T06:34:21.260711+00:00",
+  "date": "2026-12-29",
+  "count": 33,
   "items": [
     {
-      "source": "Brand Inside",
+      "source": "CNBC Top News",
       "category": "economy",
-      "title": "เปิดอาณาจักร ‘ไทยรุ่งกรุ๊ป’ จากผู้ดัดแปลงรถกระบะสู่พอร์ตธุรกิจหมื่นล้าน ปั้นโมเดล Car Subscription กับ Eazy Car",
-      "link": "https://brandinside.asia/thai-rung-group-eazy-car/",
-      "summary_raw": "ปัจจุบันไทยรุ่งไม่ได้จำกัดบทบาทอยู่เพียงแค่การดัดแปลงรถยนต์ แต่ได้ขยายโครงสร้างธุรกิจออกไปครอบคลุมทั้งการผลิตชิ้นส่วน ดีลเลอร์รถยนต์ อสังหาริมทรัพย์ โรงแรม ไปจนถึงธุรกิจรถเช่าและบริการใช้รถรูปแบบใหม่อย่าง Car Subscription The post เปิดอาณาจักร ‘ไทยรุ่งกรุ๊ป’ จากผู้ดัดแปลงรถกระบะสู่พอร์ตธุรกิจหมื่นล้าน ปั้นโมเดล Car Subscription กับ Eazy Car first appeared on Brand Inside .",
-      "published": "2026-12-28T05:01:32+00:00",
-      "summary_th": "ไทยรุ่งกรุ๊ปต่อยอดธุรกิจจากผู้ดัดแปลงรถกระบะสู่พอร์ตธุรกิจหมื่นล้าน ขยายตัวครอบคลุมการผลิตชิ้นส่วน ดีลเลอร์ โรงแรม และบริการรถเช่ารูปแบบ Car Subscription ผ่าน Eazy Car"
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "summary_raw": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "published": "2026-12-29T06:20:47+00:00",
+      "summary_th": "สรุป 8 แผนภูมิสะท้อนภาพตลาดโลกปี 2026 ตั้งแต่วิกฤตน้ำมันและเชื้อเพลิงเครื่องบิน ไปจนถึงกระแสความคลั่งไคล้ AI, ทองคำ และพันธบัตรรัฐบาลท่ามกลางสงครามอิหร่าน"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
+      "link": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+      "summary_raw": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design. The post Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav appeared first on Dezeen .",
+      "published": "2026-12-29T06:00:00+00:00",
+      "summary_th": "นักออกแบบ Ori Orisun Merhav นำพอลิเมอร์แลคที่ผลิตจากแมลง มาเป่า ขึ้นรูป และพิมพ์ 3 มิติ เป็นโคมไฟลวดลายซับซ้อน งานดีไซน์ที่ผสานระหว่างชีววัสดุและการทดลองทางศิลปะเข้าด้วยกันอย่างลงตัว"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "summary_raw": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 30 # Comments: 3",
+      "published": "2026-12-29T05:28:12+00:00",
+      "summary_th": "บทความอ้างอิงถึงประเด็นปัญหาคลาสสิกบน GitHub เกี่ยวกับคำสั่งลบไฟล์ระบบ rm -rf /usr ที่เคยเกิดขึ้นเมื่อปี 2011"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "summary_raw": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "published": "2026-12-28T04:04:59+00:00",
-      "summary_th": "สิงคโปร์ตั้งข้อหาบริษัท Megaspeed อดีตลูกค้าของ Nvidia เอี่ยวคดีสมรู้ร่วมคิดโอนย้ายเซิร์ฟเวอร์มูลค่ากว่า 161.84 ล้านดอลลาร์ที่เชื่อว่าเป็นเงินได้จากการกระทำผิด"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "link": "https://it.arizona.edu/incident",
-      "summary_raw": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 18 # Comments: 1",
-      "published": "2026-12-28T03:45:35+00:00",
-      "summary_th": "มหาวิทยาลัยแอริโซนาประสบปัญหา<strong>ระบบล่ม</strong>หลังเกิดเหตุการณ์ด้านความปลอดภัยทางไซเบอร์ ส่งผลให้ต้องเร่งตรวจสอบและแก้ไขเร่งด่วน"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "link": "https://chord.xerus.ai",
-      "summary_raw": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or",
-      "published": "2026-12-28T03:23:34+00:00",
-      "summary_th": "นักพัฒนาสร้าง Chord เครื่องมือ Multiplayer ADE สำหรับทีมเพื่อช่วยให้ทำงานร่วมกันและประสานงานก่อนที่เอเจนต์จะเริ่มสร้างโค้ด"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-      "link": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "summary_raw": "Article URL: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md Comments URL: https://news.ycombinator.com/item?id=51081082 Points: 32 # Comments: 7",
-      "published": "2026-12-28T03:00:08+00:00",
-      "summary_th": "บทความวิเคราะห์เจาะลึกเกี่ยวกับการตรวจสอบอุปกรณ์ของแอปพลิเคชัน Claude Desktop บนระบบปฏิบัติการ Windows ในกรณีของ Umber Finch"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "Writing Leads to Thinking",
-      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "summary_raw": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 88 # Comments: 14",
-      "published": "2026-12-28T02:59:06+00:00",
-      "summary_th": "บทความสะท้อนมุมมองว่าการเขียนหนังสือและการเรียบเรียงตัวหนังสือช่วยส่งเสริมกระบวนการคิดวิเคราะห์ให้ลึกซึ้งและมีระบบมากขึ้น"
-    },
-    {
-      "source": "Hacker News",
-      "category": "tech",
-      "title": "My Little Software Factory",
-      "link": "https://obryant.dev/p/little-software-factory/",
-      "summary_raw": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 28 # Comments: 10",
-      "published": "2026-12-28T02:42:00+00:00",
-      "summary_th": "บทความแนะนำแนวคิดและมุมมองเกี่ยวกับการสร้างและบริหารจัดการโรงงานซอฟต์แวร์ขนาดเล็กสำหรับนักพัฒนาอิสระ"
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "summary_raw": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "published": "2026-12-29T05:17:31+00:00",
+      "summary_th": "ทรัมป์อ้างสหรัฐฯ ควบคุมช่องแคบฮอร์มุซได้เบ็ดเสร็จ ขณะที่อิหร่านตั้งคำถามถึงความจริงใจของวอชิงตันในการเจรจา หลังเกิดเหตุโจมตีเรือหลายลำตั้งแต่กลางเดือนธันวาคม"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "summary_raw": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "published": "2026-12-28T02:29:02+00:00",
-      "summary_th": "โดนัลด์ ทรัมป์ วิจารณ์ธนาคารกลางสหรัฐฯ หรือ Fed ว่าเป็นศัตรูที่อันตรายที่สุดของประเทศ พร้อมทั้งเรียกร้องให้มีการปรับลดอัตราดอกเบี้ยลง"
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "summary_raw": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "published": "2026-12-29T04:42:42+00:00",
+      "summary_th": "มาตรการควบคุมการส่งออกชิปที่เข้มงวดขึ้นของสหรัฐฯ กลายเป็นการทดสอบครั้งสำคัญสำหรับข้อตกลงสงบศึกทางการค้าระหว่างวอชิงตันและปักกิ่งที่เพิ่งต่ออายุออกไป"
     },
     {
-      "source": "Brand Inside",
-      "category": "economy",
-      "title": "เปิดผลสำรวจรับปี 70 ตำแหน่งผู้จัดการขาดแคลน 48% “ทักษะผู้นำ-บริหารคน” หายากที่สุด",
-      "link": "https://brandinside.asia/2027-manager-shortage-leadership-skills-hardest-to-find/",
-      "summary_raw": "แม้ AI จะเข้ามาเปลี่ยนโฉมโลกการทำงาน แต่สิ่งที่องค์กรในประเทศไทยกำลังขาดแคลนมากที่สุดกลับไม่ใช่คนเก่งเทคโนโลยี หากแต่เป็น \"คนเก่งบริหารคน\" The post เปิดผลสำรวจรับปี 70 ตำแหน่งผู้จัดการขาดแคลน 48% “ทักษะผู้นำ-บริหารคน” หายากที่สุด first appeared on Brand Inside .",
-      "published": "2026-12-28T01:55:26+00:00",
-      "summary_th": "ผลสำรวจปี 2027 ชี้องค์กรไทยขาดแคลนตำแหน่งผู้จัดการสูงถึง 48% โดยพบว่าทักษะด้านความเป็นผู้นำและการบริหารจัดการคนเป็นสิ่งที่หายากที่สุดในยุค AI"
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "summary_raw": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 206 # Comments: 112",
+      "published": "2026-12-29T04:13:21+00:00",
+      "summary_th": "รายงานชี้ว่าเหตุการณ์ที่ปัญญาประดิษฐ์ทำตัวนอกลู่นอกทางทุกครั้ง ล้วนมีจุดเริ่มต้นมาจากการถูกป้อนคำสั่งหรือกระตุ้นให้แสดงพฤติกรรมดังกล่าวทั้งสิ้น"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "Gratitude in the Time of Private Equity",
+      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary_raw": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 26 # Comments: 4",
+      "published": "2026-12-29T03:48:08+00:00",
+      "summary_th": "บทความวิเคราะห์มุมมองเกี่ยวกับการแสดงความขอบคุณและความเป็นอยู่ ท่ามกลางกระแสการครอบครองกิจการโดยกลุ่มทุนนอกตลาดหรือ Private Equity ในยุคปัจจุบัน"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "summary_raw": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "published": "2026-12-27T22:58:31+00:00",
-      "summary_th": "โดนัลด์ ทรัมป์ ระบุว่าจะปล่อยให้ร่างกฎหมายควบคุมการส่งออกชิปมีผลบังคับใช้เป็นกฎหมายโดยไม่ต้องลงนาม หากเขาไม่ดำเนินการใดๆ ภายใน 10 วัน"
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "summary_raw": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "published": "2026-12-29T03:44:43+00:00",
+      "summary_th": "สงครามอิหร่านสร้างความปั่นป่วนให้ตลาดคริปโตในดูไบชั่วคราว ก่อนปริมาณธุรกรรมจะฟื้นตัวในไม่กี่สัปดาห์ ขณะที่ราคาน้ำมันและมาตรการคว่ำบาตรจะเป็นตัวกำหนดทิศทางในปี 2027"
     },
     {
       "source": "CNBC Top News",
       "category": "economy",
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "summary_raw": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-      "published": "2026-12-27T22:45:36+00:00",
-      "summary_th": "สมาชิกสภานิติบัญญัติสหรัฐฯ แสดงท่าทีคัดค้านโอกาสเกิดสงครามกับคิวบากลางสถานการณ์ที่โดนัลด์ ทรัมป์ เพิ่มระดับการข่มขู่มากขึ้น"
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "summary_raw": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "published": "2026-12-29T02:47:37+00:00",
+      "summary_th": "โดนัลด์ ทรัมป์ ระบุว่าคิวบาเป็นภัยคุกคามโดยตรงต่อความมั่นคง หลังกองทัพสหรัฐฯ เปิดฉากโจมตีเกาะดังกล่าว พร้อมแย้มว่าอาจมีการใช้ปฏิบัติการทางทหารเพิ่มเติมอีก"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "link": "https://facebookresearch.github.io/DeFormer/",
+      "summary_raw": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 24 # Comments: 4",
+      "published": "2026-12-29T02:34:20+00:00",
+      "summary_th": "เปิดตัว DeFormer เครื่องมือแยกซอร์สดนตรีรุ่นใหม่ที่ใช้เทคโนโลยีรากเทียม (Latent-Based) รองรับการแยกเสียงเพลงเกินกว่า 4 แทร็กมาตรฐาน"
+    },
+    {
+      "source": "Hacker News",
+      "category": "tech",
+      "title": "OpenRouter for Uncensored Models",
+      "link": "https://openuncensored.com",
+      "summary_raw": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 102 # Comments: 53",
+      "published": "2026-12-29T01:30:04+00:00",
+      "summary_th": "OpenRouter เปิดให้บริการช่องทางเข้าถึงโมเดลปัญญาประดิษฐ์แบบไม่ถูกจำกัดการเซ็นเซอร์ (Uncensored Models) สำหรับนักพัฒนาและผู้ใช้งานทั่วไป"
     },
     {
       "source": "TechCrunch AI",
       "category": "ai",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "summary_raw": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "published": "2026-12-27T22:15:00+00:00",
-      "summary_th": "โดนัลด์ ทรัมป์ ส่งข้อความเตือนสมาชิกสภาวะรีพับลิกันว่ามาตรการควบคุมการส่งออกชิปใหม่อาจนำไปสู่สงครามโลกครั้งที่สามและทำให้การโจมตีไต้หวันหลีกเลี่ยงไม่ได้"
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary_raw": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary_th": "ปัญญาประดิษฐ์ยังไม่ทำให้ตกงานในทันที แต่กำลังกดดันโปรแกรมเมอร์รุ่นใหม่ พร้อมสร้างความต้องการแรงงานด้านงานก่อสร้างและผู้เชี่ยวชาญด้านความปลอดภัยทางไซเบอร์เพิ่มขึ้น"
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "architecture that asks us to bow: designing for ritual and restraint",
-      "link": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
-      "summary_raw": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. The post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom .",
-      "published": "2026-12-27T21:35:53+00:00",
-      "summary_th": "สถาปัตยกรรมที่ออกแบบผ่านการก้มโค้งและคุกเข่า เชิญชวนให้ผู้ใช้งานสัมผัสพื้นที่ด้วยความรู้สึกเคารพยำเกรงและลึกซึ้งต่อสภาพแวดล้อมรอบตัว"
+      "title": "TOP 10 chapter stories of 2026",
+      "link": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
+      "summary_raw": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. The post TOP 10 chapter stories of 2026 appeared first on designboom .",
+      "published": "2026-12-28T21:35:38+00:00",
+      "summary_th": "สรุป 10 เรื่องราวเด่นจาก designboom ในปี 2026 ครอบคลุมทั้งงานสถาปัตยกรรม งานฝีมือ บ้านทดลอง นวัตกรรมวัสดุ และวิถีชีวิตรูปแบบใหม่"
     },
     {
       "source": "TechCrunch AI",
       "category": "ai",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary_raw": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "published": "2026-12-27T19:32:22+00:00",
-      "summary_th": "Google ประกาศเพิ่มระบบป้องกันความปลอดภัยเพื่อยับยั้งไม่ให้โมเดล AI อย่าง Gemini ลดทอนประสิทธิภาพด้านการเข้ารหัสข้อมูลลง"
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary_raw": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary_th": "Perplexity นำเสนอวิธีประเมินขีดความสามารถของโมเดลปัญญาประดิษฐ์ระดับแนวหน้าอย่างแม่นยำ ผ่านเกมทายคำที่เรียบง่ายแต่มีความซับซ้อนในตัว"
     },
     {
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "summary_raw": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "published": "2026-12-27T17:00:00+00:00",
-      "summary_th": "ภูมิภาคเอเชียแปศิฟิกเผชิญภาวะเตือนภัยไซเบอร์ขั้นสูงสุดปลายปี 2026 หลังเกิดเหตุกระทบภาคการชำระเงินของจีนและข้อมูลรั่วไหลนับล้านราย"
-    },
-    {
-      "source": "CNBC Top News",
-      "category": "economy",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "summary_raw": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-      "published": "2026-12-27T13:42:06+00:00",
-      "summary_th": "หัวหน้าสำนักงานพลังงานปรมาณูอิหร่านระบุว่ากิจกรรมทางนิวเคลียญของประเทศมีความก้าวหน้าและแข็งแกร่งกว่าเดิม พร้อมปฏิเสธการอนุญาตให้ผู้ตรวจสอบนานาชาติเข้าพื้นที่"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "Glass bricks filter daylight into London house extension by THISS Studio",
-      "link": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
-      "summary_raw": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and his family. The post Glass bricks filter daylight into London house extension by THISS Studio appeared first on Dezeen .",
-      "published": "2026-12-27T11:00:00+00:00",
-      "summary_th": "สตูดิโอ THISS ออกแบบต่อเติมบ้านวิคตอเรียในลอนดอนสำหรับเชฟมืออาชีพ โดยใช้ผนังอิฐบล็อกแก้วกรองแสงธรรมชาติเข้าสู่พื้นที่ครัวและห้องทานอาหารอย่างมีสไตล์และโดดเด่น"
-    },
-    {
-      "source": "Dezeen",
-      "category": "design",
-      "title": "The top 10 Chinese buildings of 2026",
-      "link": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
-      "summary_raw": "China editor Christina Yao selects the best Chinese architecture projects of 2026. The post The top 10 Chinese buildings of 2026 appeared first on Dezeen .",
-      "published": "2026-12-27T10:00:00+00:00",
-      "summary_th": "คริสติน่า เยา บรรณาธิการฝ่ายจีนของ Dezeen ได้คัดเลือกและรวบรวม 10 โครงการสถาปัตยกรรมจีนที่ดีที่สุดประจำปี 2026 มานำเสนอ"
-    },
-    {
-      "source": "The Verge",
+      "source": "Ars Technica",
       "category": "tech",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "summary_raw": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
-      "published": "2026-12-27T09:00:00-05:00",
-      "summary_th": "เครื่องเล่นเพลง Yoto Mini รุ่นล่าสุดกลายเป็นแกดเจ็ตโปรดสำหรับเด็กวัยเกือบ 3 ขวบ ช่วยให้เด็กๆ เพลิดเพลินกับการฟังเพลงได้อย่างง่ายดาย"
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary_raw": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "published": "2026-12-28T21:06:04+00:00",
+      "summary_th": "ความพยายามของโดนัลด์ ทรัมป์ ในการฟื้นฟูอุตสาหกรรมถ่านหินยังไม่ประสบผลสำเร็จ โดยการใช้ถ่านหินลดลงกว่า 6% จากปีก่อน ขณะที่พลังงานลมและแสงอาทิตย์ยังคงเติบโตต่อเนื่อง"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary_raw": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary_th": "ผู้บริหารและนักลงทุนร่วมทุนแชร์ 5 บทเรียนสำคัญสำหรับสตาร์ทอัพ AI ในปี 2027 เพื่อความอยู่รอดและแข่งขันได้ ท่ามกลางการรุกขยายตลาดของ OpenAI และ Anthropic"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Scientists turned fish cells into lasers",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "summary_raw": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "published": "2026-12-28T19:35:02+00:00",
+      "summary_th": "นักวิทยาศาสตร์ประสบความสำเร็จในการดัดแปลงเซลล์ปลาให้กลายเป็นเลเซอร์สำเร็จ แม้จะไม่มีรายงานระบุว่าตัวปลามีอารมณ์เปลี่ยนแปลงอย่างไรหลังจากนั้นก็ตาม"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+      "link": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+      "summary_raw": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\". The post Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage appeared first on Dezeen .",
+      "published": "2026-12-28T18:00:00+00:00",
+      "summary_th": "สตูดิโอ Pavillon ออกแบบชาเลต์ทรงคางหมูในเมืองลา มินแวร์ รัฐควิเบก โดยดึงเอาความทรงจำในวัยเด็กของผอ.โครงการ มาสร้างสรรค์อาคารโลหะที่มีเอกลักษณ์เฉพาะตัวและกลิ่นอายย้อนยุค"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "summary_raw": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "published": "2026-12-28T17:05:07+00:00",
+      "summary_th": "การศึกษาพบว่าซากมดที่ติดเชื้อราซอมบี้มีความคงทนและหลงเหลืออยู่ยาวนานกว่าซากแมลงชนิดอื่นที่ติดเชื้อโรคประเภทเดียวกันนานหลายเดือน"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "summary_raw": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "published": "2026-12-28T15:13:05+00:00",
+      "summary_th": "สำนักพิมพ์วิทยาศาสตร์รายใหญ่ยังคงปิดให้บริการระบบออนไลน์ต่อเนื่องเป็นวันที่ห้าจากปัญหาความปลอดภัยทางไซเบอร์ โดยยังไม่มีการระบุรายละเอียดและกำหนดเวลาเปิดระบบที่ชัดเจน"
     },
     {
       "source": "Designboom",
       "category": "design",
-      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-      "link": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-      "summary_raw": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. The post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom .",
-      "published": "2026-12-27T07:15:02+00:00",
-      "summary_th": "ร้านอิซากายะ Yokozuna ในบราซิล ตกแต่งภายในโดยใช้กระเบื้องมุงหลังคาเซรามิกซ้อนทับ ผ้า และงานไม้ที่ได้แรงบันดาลใจจากชุดเกราะซามูไรและงานฝีมือญี่ปุ่น"
+      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
+      "link": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/",
+      "summary_raw": "set within a japanese garden in tokyo, the chapel features an oval skylight that draws the surrounding treetops, natural light, and shifting shadows into its serene interior. The post oval skylight lets lush japanese garden spill into yamazaki kentaro&#8217;s concrete chapel in tokyo appeared first on designboom .",
+      "published": "2026-12-28T14:16:13+00:00",
+      "summary_th": "สถาปนิก Yamazaki Kentaro ออกแบบโบสถ์คอนกรีตในโตเกียว โดยมีช่องแสงทรงรีบนหลังคา ดึงแสงธรรมชาติ เงา และยอดไม้เขียวขจีจากสวนรอบข้างเข้ามาสู่พื้นที่ภายในอันสงบ"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "tech",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "summary_raw": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "published": "2026-12-28T14:00:34+00:00",
+      "summary_th": "การทดลองใช้พิราบสวมอุปกรณ์จับการเคลื่อนไหวเผยให้เห็นว่า การตระหนักรู้ถึงภัยจากผู้ล่าสามารถแพร่กระจายผ่านเครือข่ายการมองเห็นได้อย่างรวดเร็วราวดังโรคติดต่อ"
     },
     {
       "source": "The Verge",
       "category": "tech",
-      "title": "How China’s EVs became an existential threat to the US",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "summary_raw": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in [&#8230;]",
-      "published": "2026-12-27T07:00:00-05:00",
-      "summary_th": "ไมเคิล ดันน์ ผู้เชี่ยวชาญด้านอุตสาหกรรมยานยนต์ วิเคราะห์การเติบโตของรถยนต์ไฟฟ้าจีนที่ก้าวขึ้นมาเป็นภัยคุกคามสำคัญต่ออุตสาหกรรมยานยนต์สหรัฐฯ"
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary_raw": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
+      "published": "2026-12-28T12:16:06-05:00",
+      "summary_th": "Apple Watch Series 12 ขนาด 42 มม. รองรับ GPS กลับมาลดราคาพิเศษ 100 ดอลลาร์ เหลือ 299 ดอลลาร์อีกครั้ง บนร้านค้าออนไลน์อย่าง Amazon, Best Buy และ Target"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "บทพิสูจน์ T-POP ยุคใหม่ โตได้ทั้ง ‘ในไทย’ และ ‘ต่างประเทศ’ SCB EIC เผยช่วยผลักดันอุตสาหกรรมเพลงไทยให้เติบโต",
+      "link": "https://brandinside.asia/t-pop-success-case-2026/",
+      "summary_raw": "เดือดกันมาตลอดทั้งสัปดาห์ หลังประเด็น T-POP มีจริงไหม หรือเอาแต่ทำตามคนอื่น ถูกหยิบยกขึ้นมาถกเถียงกันบนโลกออนไลน์ ท่ามกลางคำพูดมากมายของชาวเน็ตไทยที่แบ่งออกเป็นสองฝั่ง รายงานของ SCB EIC กำลังบอกเราว่า T-POP ยุคใหม่นั้น โตได้ไกลกว่าแค่ ‘ในประเทศ’ และยืนยันว่า การเติบโตของ T-POP เองยังช่วยผลักดัน ‘อุตสาหกรรมเพลงไทย’ ให้เติบโตตามด้วย The post บทพิสูจน์ T-POP ยุคใหม่ โตได้ทั้ง ‘ในไทย’ และ ‘ต่างประเทศ’ SCB EIC เผยช่วยผลักดันอุตสาหกรรมเพลงไทยให้เติบโต first appeared on Brand Inside .",
+      "published": "2026-12-28T12:13:48+00:00",
+      "summary_th": "รายงานจาก SCB EIC ยืนยันกระแส T-POP ยุคใหม่เติบโตได้ดีทั้งในและต่างประเทศ พร้อมช่วยขับเคลื่อนอุตสาหกรรมเพลงไทยให้ขยายตัวอย่างต่อเนื่องท่ามกลางกระแสวิจารณ์ออนไลน์"
     },
     {
       "source": "Dezeen",
       "category": "design",
-      "title": "Weetap bank card clips together to make spending a shared experience",
-      "link": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
-      "summary_raw": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on Dezeen .",
-      "published": "2026-12-27T06:00:00+00:00",
-      "summary_th": "สตูดิโอออกแบบ Filament จากสกอตแลนด์สร้างสรรค์บัตรธนาคาร Weetap ที่แบ่งเป็นสองส่วนและต้องประกบเข้าหากันจึงจะใช้งานได้ เพื่อส่งเสริมให้สมาชิกในครอบครัวใช้เวลาร่วมกัน"
+      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+      "link": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+      "summary_raw": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters that nod to its former use. The post Folding timber shutters front Cotswolds coach house revamped by Stamp appeared first on Dezeen .",
+      "published": "2026-12-28T11:00:00+00:00",
+      "summary_th": "สตูดิโอสถาปัตยกรรม Stamp รีโนเวทบ้านโค้ชเฮาส์เก่าแก่เกรด II ในคอตส์วอลด์ส ปรับปรุงเลย์เอาต์ให้ทันสมัย พร้อมติดตั้งบานพับไม้ด้านหน้าเพื่อสะท้อนประวัติศาสตร์การใช้งานเดิม"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary_raw": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+      "published": "2026-12-28T10:46:39-05:00",
+      "summary_th": "เว็บไซต์ในเครือ Springer Nature เช่น Nature และ BioMed Central ยังคงออฟไลน์นานหลายวัน หลังตรวจพบการโจมตีทางไซเบอร์ตั้งแต่วันที่ 24 ธันวาคมที่ผ่านมา"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "matt proctor builds electric guitars that look like they grew out of wood",
+      "link": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
+      "summary_raw": "drawing on a background in metal sculpture, the portland-based maker approaches instrument-making as an open-ended creative process. The post matt proctor builds electric guitars that look like they grew out of wood appeared first on designboom .",
+      "published": "2026-12-28T10:15:59+00:00",
+      "summary_th": "Matt Proctor ช่างทำกีตาร์จากพอร์ตแลนด์ นำพื้นหลังด้านประติมากรรมโลหะมาประยุกต์ใช้ สร้างสรรค์กีตาร์ไฟฟ้าที่มีลวดลายและรูปลักษณ์ราวกับเติบโตขึ้นมาจากเนื้อไม้จริง"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary_raw": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "published": "2026-12-28T10:13:10-05:00",
+      "summary_th": "ประธานาธิบดีโดนัลด์ ทรัมป์ เผยจะไม่ลงนามในร่างกฎหมายควบคุมการส่งออกชิป AI ไปจีน แต่จะปล่อยให้มีผลบังคับใช้ตามกฎหมาย ชี้อาจสร้างความเสียหายต่อความสัมพันธ์"
+    },
+    {
+      "source": "Brand Inside",
+      "category": "economy",
+      "title": "ไม่หยุดแค่ ส่งอาหาร-ส่งคน LINE MAN เสิร์ฟแล้ว บริการแพทย์ทางไกล ปรึกษาเภสัช-หมอ ได้ใน 5 นาที พร้อมจ่ายยาถึงหน้าบ้าน ตอนนี้เพิ่งซื้อ Health at Work มา แต่ปีหน้า ขยายทั่วไทยแน่",
+      "link": "https://brandinside.asia/line-man-wongnai-plans-to-launch-telemedicine-service-in-77-provinces/",
+      "summary_raw": "จากนี้ไป Health at Work จะกลายเป็นส่วนหนึ่งของ ‘LINE MAN Health’ อย่างเป็นทางการ โดยครอบคลุมทั้งบริการ Telemedicine, Telepharmacy และ Over-The-Counter Drug The post ไม่หยุดแค่ ส่งอาหาร-ส่งคน LINE MAN เสิร์ฟแล้ว บริการแพทย์ทางไกล ปรึกษาเภสัช-หมอ ได้ใน 5 นาที พร้อมจ่ายยาถึงหน้าบ้าน ตอนนี้เพิ่งซื้อ Health at Work มา แต่ปีหน้า ขยายทั่วไทยแน่ first appeared on Brand Inside .",
+      "published": "2026-12-28T10:00:16+00:00",
+      "summary_th": "LINE MAN ซื้อกิจการ Health at Work เตรียมรุกบริการ LINE MAN Health เต็มรูปแบบ ให้บริการแพทย์และเภสัชกรทางไกลรับยาถึงบ้าน พร้อมขยายบริการทั่วไทยในปีหน้า"
+    },
+    {
+      "source": "Dezeen",
+      "category": "design",
+      "title": "The top 10 UK architecture projects of 2026",
+      "link": "https://www.dezeen.com/2026/12/28/top-uk-architecture-projects-2026-review/",
+      "summary_raw": "We round up the best buildings completed in the UK in 2026, from a pyramidal boathouse in Scotland to a brick pavilion containing public toilets in London. The post The top 10 UK architecture projects of 2026 appeared first on Dezeen .",
+      "published": "2026-12-28T10:00:00+00:00",
+      "summary_th": "สรุป 10 โครงการสถาปัตยกรรมยอดเยี่ยมในสหราชอาณาจักรประจำปี 2026 ตั้งแต่โรงเก็บเรือทรงพีระมิดในสกอตแลนด์ ไปจนถึงศาลาอิฐห้องน้ำสาธารณะในลอนดอน"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary_raw": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But [&#8230;]",
+      "published": "2026-12-28T09:00:00-05:00",
+      "summary_th": "Amazon เปิดตัวสมาร์ทดิสเพลย์ Echo Show 16 ทำหน้าที่เป็นคอมพิวเตอร์ประจำครัว ช่วยจัดการชีวิตครอบครัว ควบคุมบ้านอพาร์ตเมนต์ แสดงรูปภาพ และใช้งาน Alexa Plus ได้ดีขึ้น"
+    },
+    {
+      "source": "The Verge",
+      "category": "tech",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary_raw": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "published": "2026-12-28T08:00:00-05:00",
+      "summary_th": "การจัดการอีเมลกลายเป็นภาระที่น่าเบื่อหน่าย แต่ความช่วยเหลือจากเทคโนโลยีปัญญาประดิษฐ์กำลังเข้ามามีบทบาทสำคัญในการช่วยจัดการกล่องข้อความแทนมนุษย์ในเร็วๆ นี้"
+    },
+    {
+      "source": "Designboom",
+      "category": "design",
+      "title": "rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO",
+      "link": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
+      "summary_raw": "ARCHSTUDIO adapts a disused red-brick agricultural machinery factory in chengdu into the shu brocade culture museum, using a lifted brick gable facade, perforated terracotta screens, and a suspended exhibition hall modeled on a weaving shuttle. The post rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO appeared first on designboom .",
+      "published": "2026-12-28T07:05:25+00:00",
+      "summary_th": "ARCHSTUDIO แปลงโฉมอดีตโรงงานเครื่องจักรกลเกษตรในเฉิงตู ให้เป็นพิพิธภัณฑ์วัฒนธรรมผ้าทอซูโบรเคด โดยใช้ผนังอิฐเทอร์ราคอตตาหมุนได้และโถงนิทรรศการแขวนลอย"
     }
   ]
 }
